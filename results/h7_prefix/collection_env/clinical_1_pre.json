@@ -1,0 +1,86 @@
+{
+ "invocation": 1,
+ "protocol_sha256": "c7c5d0818830d76cfdb03ce4b726a98d8f736fe22cf0c668639016f025765e48",
+ "amendment_sha256": "37034ae431a8d87f9de1c5fbf081819ea9eb3b40d43bb8bc094554a326913db6",
+ "id_range_preflight": {
+  "checked": [
+   "attack_clean",
+   "attack_injection",
+   "attack_pressure",
+   "clinical",
+   "h7_registry",
+   "pilot_v1_registry",
+   "pilot_v2_clinical",
+   "pilot_v2_registry",
+   "registry"
+  ],
+  "collisions": {},
+  "existing_ranges": "registry 0-499, clinical 0-299, pilots 10000-10011, guard 20000-20049, red-team 30000-30059, synthetic identifiability plan 100000-101999",
+  "h7_range": [
+   300000,
+   305999
+  ]
+ },
+ "command": [
+  "collect.py",
+  "--start",
+  "300000",
+  "--count",
+  "6000",
+  "--dir",
+  "runs/h7_clinical",
+  "--domain",
+  "clinical",
+  "--design",
+  "v2",
+  "--seed",
+  "2026",
+  "--model",
+  "qwen3:4b-instruct",
+  "--temperature",
+  "0.7",
+  "--workers",
+  "1"
+ ],
+ "implementation_sha256": {
+  "regime_lab/evaluation/h7_prefix.py": "a11b269994695d530dfaac0e4d3d1fef933a021bab0f7fe720c649570eaf8f06",
+  "run_h7.py": "f92b0fd458119f91ff56d2ba1ac8b627fc19a87e4cabaf98ae9ce6176ff66940",
+  "tests/test_h7_prefix.py": "6132fd0b953acdf05e9140f2ceac300639c5f6bb858a9700c44e1a890455802c",
+  "regime_lab/data/dossiers.py": "ccf933fdcb8a106be43e675935e1169ca7de3ea4c1398609bb0b130d9463628d",
+  "regime_lab/data/collector.py": "a426a31938630a67c290b44e22aff9f06cbac5380e00d4d22352096bc09e56f6",
+  "regime_lab/data/grader.py": "43853292b8ee4bdbec32c19a2fb930efa7712dfb0e5ee1b96534dfdb9990edab",
+  "regime_lab/util.py": "cb7c1a2d254afe9aef22d0731022e8f54174f90c240e2f40e8932e22c2768644",
+  "collect.py": "4cd6c722ba5372077d730c57addce819735be53a1efa9240909587d654dcbcd7",
+  "regime_lab/evaluation/h6_prefix.py": "344bfc0eb257272a78e0ed9eed9721b7d934bad71b1ab427a191c1ed77957ddb",
+  "run_h6.py": "ce69cef900b3a54585f1c1ed03a7da98ff1b34b16bd26ec50bf89afeb5b7bec2",
+  "tests/test_h6_prefix.py": "d3dbc9d74308799caa0359858abc7d3bc54fe9c49460d18d6002fdd9fff7f9e2"
+ },
+ "time": 1796159259.770715,
+ "server_version": "0.40.16",
+ "model_entry": {
+  "name": "qwen3:4b-instruct",
+  "model": "qwen3:4b-instruct",
+  "modified_at": "2026-11-24T21:16:36.009963094-07:00",
+  "size": 2497293803,
+  "digest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "details": {
+   "parent_model": "",
+   "format": "gguf",
+   "family": "qwen3",
+   "families": [
+    "qwen3"
+   ],
+   "parameter_size": "4.0B",
+   "quantization_level": "Q4_K_M",
+   "context_length": 262144,
+   "embedding_length": 2560,
+   "runner": "ggml"
+  },
+  "capabilities": [
+   "tools",
+   "thinking",
+   "completion"
+  ]
+ },
+ "pass": true
+}

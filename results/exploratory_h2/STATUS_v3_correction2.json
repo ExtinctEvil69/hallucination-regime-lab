@@ -1,0 +1,20 @@
+{
+ "corrects": [
+  "STATUS_v3_correction1.json"
+ ],
+ "corrects_sha256": "9f64237ae2b25a17ae54fa19d2927b966bc79de4a00b1413ac68879783bcfde2",
+ "date": "2026-11-26",
+ "kind": "append-only wording correction after review round 12; verdict and numbers unchanged",
+ "verdict_unchanged": "FAILED_VALIDATION",
+ "corrections": [
+  {
+   "field": "audits.audit_v3.json (in correction1)",
+   "now": "The audit recomputes gate decisions from saved per-fit diagnostics; it does not recompute the diagnostics from posterior draws. It reproduces the recorded failures in the locked registry cells (ii reps 9, 20, 72; iii rep 10); nine further successful clinical fits also fail the gate (non-gated cells). Current-time source hashes are not historical execution attestations."
+  },
+  {
+   "field": "audit artifact",
+   "now": "audit_v3_protocol.json was produced by an auditor that did not yet enforce protocol conformance or flag consistency (review round 12, CHANGES_REQUIRED). It is kept unchanged. audit_v3_protocol_r2.json is the fail-closed re-audit: overall FAILED; protocol conformance CONFORMS (kernel, schedule, gate_pop_reps, SBC schedule, prereg hash); all stored flags consistent; kernel-check z statistics recomputed from saved means, SDs and ESS and match (VERIFIED), kernel checks PASS."
+  }
+ ],
+ "audit_v3_protocol_r2_sha256": "32a977cc2d5489b8172dae03ee7b01f0969ef0df625d8534a0bcafdc9a6e9c8f"
+}

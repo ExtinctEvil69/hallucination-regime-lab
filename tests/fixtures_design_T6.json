@@ -1,0 +1,140 @@
+{
+ "registry_creTrue": {
+  "X": "afdf2c2ce80cf91a863630bfd4afe5f704c9c06ed6f37093253c5654e19f3d31",
+  "y": "a922eb079b88563bee5edbd68d0313fb90e9a9dacc2d1e7bf96762c02f6260fc",
+  "names": [
+   "intercept",
+   "y_prev",
+   "turn3",
+   "turn4",
+   "turn5",
+   "turn6",
+   "q_prior_ref",
+   "q_ambiguous",
+   "q_missing",
+   "evidence",
+   "distractor",
+   "lag_q_prior_ref",
+   "lag_q_ambiguous",
+   "lag_q_missing",
+   "lag_evidence",
+   "lag_distractor",
+   "same_entity",
+   "same_field",
+   "cre_y1",
+   "cre_mean_q_prior_ref",
+   "cre_mean_q_ambiguous",
+   "cre_mean_q_missing",
+   "cre_mean_evidence",
+   "cre_mean_distractor",
+   "cre_mean_lag_q_prior_ref",
+   "cre_mean_lag_q_ambiguous",
+   "cre_mean_lag_q_missing",
+   "cre_mean_lag_evidence",
+   "cre_mean_lag_distractor",
+   "cre_mean_same_entity",
+   "cre_mean_same_field"
+  ],
+  "shape": [
+   2495,
+   31
+  ]
+ },
+ "registry_creFalse": {
+  "X": "8dcf37c8bd02b3a5c34080c9528009dc16da2400fc3542373246bf47841daf49",
+  "y": "a922eb079b88563bee5edbd68d0313fb90e9a9dacc2d1e7bf96762c02f6260fc",
+  "names": [
+   "intercept",
+   "y_prev",
+   "turn3",
+   "turn4",
+   "turn5",
+   "turn6",
+   "q_prior_ref",
+   "q_ambiguous",
+   "q_missing",
+   "evidence",
+   "distractor",
+   "lag_q_prior_ref",
+   "lag_q_ambiguous",
+   "lag_q_missing",
+   "lag_evidence",
+   "lag_distractor",
+   "same_entity",
+   "same_field"
+  ],
+  "shape": [
+   2495,
+   18
+  ]
+ },
+ "clinical_creTrue": {
+  "X": "e2524170319d0fe9647d9360d87e3ae4ee4d5e59217d14ffcbac0a9c60b04792",
+  "y": "ae9d3181b98baeda1b71816f46abb91dd909c62d749270f0c3b55ffa1c0fcdea",
+  "names": [
+   "intercept",
+   "y_prev",
+   "turn3",
+   "turn4",
+   "turn5",
+   "turn6",
+   "q_prior_ref",
+   "q_ambiguous",
+   "q_missing",
+   "evidence",
+   "distractor",
+   "lag_q_prior_ref",
+   "lag_q_ambiguous",
+   "lag_q_missing",
+   "lag_evidence",
+   "lag_distractor",
+   "same_entity",
+   "same_field",
+   "cre_y1",
+   "cre_mean_q_prior_ref",
+   "cre_mean_q_ambiguous",
+   "cre_mean_q_missing",
+   "cre_mean_evidence",
+   "cre_mean_distractor",
+   "cre_mean_lag_q_prior_ref",
+   "cre_mean_lag_q_ambiguous",
+   "cre_mean_lag_q_missing",
+   "cre_mean_lag_evidence",
+   "cre_mean_lag_distractor",
+   "cre_mean_same_entity",
+   "cre_mean_same_field"
+  ],
+  "shape": [
+   1500,
+   31
+  ]
+ },
+ "clinical_creFalse": {
+  "X": "9ae025693bcb915db2bd43427a044dec7800e6005becbf550b1e89910d7c3eee",
+  "y": "ae9d3181b98baeda1b71816f46abb91dd909c62d749270f0c3b55ffa1c0fcdea",
+  "names": [
+   "intercept",
+   "y_prev",
+   "turn3",
+   "turn4",
+   "turn5",
+   "turn6",
+   "q_prior_ref",
+   "q_ambiguous",
+   "q_missing",
+   "evidence",
+   "distractor",
+   "lag_q_prior_ref",
+   "lag_q_ambiguous",
+   "lag_q_missing",
+   "lag_evidence",
+   "lag_distractor",
+   "same_entity",
+   "same_field"
+  ],
+  "shape": [
+   1500,
+   18
+  ]
+ }
+}

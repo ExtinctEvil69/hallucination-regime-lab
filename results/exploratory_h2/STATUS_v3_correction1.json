@@ -1,0 +1,29 @@
+{
+ "corrects": "STATUS_v3.json",
+ "corrects_sha256": "570a0e6879b3f35b6d3298069c6be45562fbb5b3c96947a7607ef9f4f9299de4",
+ "date": "2026-11-26",
+ "kind": "append-only wording correction after review; verdict and numbers unchanged",
+ "verdict_unchanged": "FAILED_VALIDATION",
+ "corrections": [
+  {
+   "field": "convergence.note",
+   "was": "tau bulk ESS >= 487 in all of them",
+   "now": "tau bulk ESS >= 486.6 in all of them (minimum 486.6169; the earlier figure was rounded up)"
+  },
+  {
+   "field": "conclusion",
+   "was": "Because the same datasets now have well-mixed posteriors, MCMC error is very unlikely to be the main explanation of the bias: it is a property of the posterior mean under this design (few H->H events, 31 coefficients, priors). The exact mechanism is not established.",
+   "now": "Because 396/400 locked fits meet the prespecified gate and the v3-minus-v2 bias changes on the identical datasets are only -0.0010, -0.0024, +0.0008 and +0.0027, material MCMC error associated with v2's poor mixing is very unlikely to be the main explanation of the repeated-sample bias. The bias is a feature of the posterior-mean procedure under this fixed design and prior specification; its mechanism has not been established. Few H->H events, 31 coefficients and the priors are candidate design features, not established causes."
+  },
+  {
+   "field": "audits.audit_v3.json",
+   "was": "Independent audit agrees: status FAILED, real_data_authorized false.",
+   "now": "audit_v3.json (kept unchanged for provenance) is the v2-specific audit: it agrees on the verdict and on real-data authorisation only; its schedule, population-APE, kernel-check and five-estimand machinery is v2-specific. The protocol-bound audit is audit_v3_protocol.json (audit_h2.py --protocol v3): prereg hash, kernel, schedule, gate_pop_reps and SBC schedule all MATCH; the five-estimand gate is recomputed from saved diagnostics and reproduces exactly the recorded failures (registry ii reps 9, 20, 72; iii rep 10) with no contradictions; kernel checks PASS."
+  },
+  {
+   "field": "fits_failed_before_diagnostics",
+   "addition": "The 16 rank-deficient clinical fits are in non-gated cells but remain failed replicates within the 1,200 attempted fits; they are not convergence failures."
+  }
+ ],
+ "audit_v3_protocol_sha256": "1604ac9dfe944aebb0d46e841a9138cfaa094cb4dc51dc4a1d9bc7fd7510040c"
+}

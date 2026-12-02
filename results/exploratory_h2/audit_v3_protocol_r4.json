@@ -1,0 +1,623 @@
+{
+  "audit_version": 2,
+  "exploratory": true,
+  "synthetic": true,
+  "real_data_authorized": false,
+  "real_data_readiness": "UNKNOWN",
+  "protocol": {
+    "name": "v3",
+    "prereg": "results/exploratory_h2/PREREG_v3.1.md",
+    "prereg_sha256_check": "MATCH"
+  },
+  "artifacts": {
+    "validation": {
+      "path": "results/exploratory_h2/validation_v3.json",
+      "sha256": "fd065c817e014cee276b0e4a937c361994d1f9f346c3bc68d3d44ac583b95eed",
+      "status": "AVAILABLE"
+    },
+    "kernel_checks": {
+      "path": "results/exploratory_h2/v3_kernel_checks.json",
+      "sha256": "1f0ca36f2f54f4436d5b902906b855878e02c9e52a681a9aa4da63df80584b3e",
+      "status": "AVAILABLE"
+    }
+  },
+  "sources": {
+    "audit_h2.py": {
+      "sha256": "182312bcdde729b597d43ea08317befebfa2052400814af6af97305fcaa63fdf",
+      "status": "AVAILABLE"
+    },
+    "regime_lab/evaluation/dynamic_logit.py": {
+      "sha256": "bd12e2df239789bcfe1a0f3cb91fe7e355f29e97596f8f0963873a00870c9938",
+      "status": "AVAILABLE"
+    },
+    "regime_lab/evaluation/dynamic_validation.py": {
+      "sha256": "778aa4ace909f47bdd68474c90f1f3731d926ad81cbf92b709c7554203c2f1b6",
+      "status": "AVAILABLE"
+    },
+    "regime_lab/evaluation/dynamic_reference.py": {
+      "sha256": "ab56f30b68aa8f0c3635731901a8731948c4b89e517d5576b071388fb8e436b3",
+      "status": "AVAILABLE"
+    },
+    "regime_lab/models/diagnostics.py": {
+      "sha256": "6499edbdb2003edb47d9e4edcb234112671e6f7c8baf1ae62d29b0f7635682f2",
+      "status": "AVAILABLE"
+    },
+    "regime_lab/models/polyagamma.py": {
+      "sha256": "ece203779855d9bc374cadadf7f52501e04615801137ff689c190b327f005db2",
+      "status": "AVAILABLE"
+    },
+    "validate_h2.py": {
+      "sha256": "492261e05bfc2d48a15fb470511e64d7fe2a2cf103131a5bc3ca5b94d1a106a7",
+      "status": "AVAILABLE"
+    },
+    "kernel_checks_h2.py": {
+      "sha256": "d0c79f15f8525efe485d71a758c6b1484e791172483d1872868dcb49df891b38",
+      "status": "AVAILABLE"
+    },
+    "reviews/consult/maintainer-response-and-prereg.md": {
+      "sha256": "832350be966b498e7ee518c2cf80ba3d940849f783d842b9d5527f6427fb446d",
+      "status": "AVAILABLE"
+    },
+    "results/exploratory_h2/PREREG_v2.md": {
+      "sha256": "331b7e8bfc813329283ffef5ff37cd10f051f8985b91d3626d544529c27b69cb",
+      "status": "AVAILABLE"
+    },
+    "results/exploratory_h2/PREREG_v3.1.md": {
+      "sha256": "43257efdeceb1b6f53745f4d8508d857e740a71c4a6cbf2d123c121dd65a90b2",
+      "status": "AVAILABLE"
+    }
+  },
+  "validation": {
+    "status": "FAILED",
+    "numeric_status": "FAILED",
+    "protocol_conformance": "CONFORMS",
+    "real_data_authorized": false,
+    "real_data_readiness": "UNKNOWN",
+    "metadata": {
+      "protocol": "v3",
+      "kernel": "v3",
+      "schedule": [
+        4,
+        1000,
+        8000
+      ],
+      "schedule_status": "MATCH",
+      "note": "Absent metadata is unknown; filename is not evidence of a schedule or kernel.",
+      "kernel_status": "MATCH",
+      "gate_pop_reps": 20,
+      "gate_pop_reps_status": "MATCH",
+      "sbc_schedule": [
+        1000,
+        3960,
+        40
+      ],
+      "sbc_schedule_status": "MATCH",
+      "prereg_sha256_check": "MATCH"
+    },
+    "cells": {
+      "registry/i_difficulty_only": {
+        "status": "FAILED",
+        "numeric_status": "FAILED",
+        "consistency": "CONSISTENT",
+        "complete": true,
+        "reps_observed": 100,
+        "failed": 0,
+        "valid_rows": 100,
+        "missing_ids": [],
+        "duplicate_ids": [],
+        "metrics": {
+          "coverage": 0.96,
+          "bias": -0.08254200759763118,
+          "mcse": 0.03310156204264446,
+          "wrong_or_false_exclusion_rate": 0.04
+        },
+        "criteria": {
+          "coverage": true,
+          "bias": false,
+          "wrong_or_false_exclusion": true
+        },
+        "every_fit_passes_gate": true,
+        "issues": [],
+        "convergence": {
+          "recomputed_passed": 100,
+          "recomputed_failed": 0,
+          "recomputed_failed_ids": [],
+          "invalid_diagnostic_ids": [],
+          "rows_excluded_from_gate_tally": 0,
+          "contradictory_pass_ids": [],
+          "gate_decisions_recomputed_from_saved_diagnostics": true,
+          "diagnostics_recomputed_from_draws": false,
+          "note": "Gate recomputed from saved per-estimand diagnostics (R-hat <= 1.01 and bulk ESS >= 400 for alpha, gamma, tau and both APEs); absent or non-finite values fail. Impossible values (R-hat <= 0, ESS < 0) are invalid evidence, not a gate result. Recorded flags are compared, not trusted."
+        }
+      },
+      "registry/ii_position_only": {
+        "status": "FAILED",
+        "numeric_status": "FAILED",
+        "consistency": "CONSISTENT",
+        "complete": true,
+        "reps_observed": 100,
+        "failed": 0,
+        "valid_rows": 100,
+        "missing_ids": [],
+        "duplicate_ids": [],
+        "metrics": {
+          "coverage": 0.96,
+          "bias": -0.26384568798281033,
+          "mcse": 0.026916280455639922,
+          "wrong_or_false_exclusion_rate": 0.04
+        },
+        "criteria": {
+          "coverage": true,
+          "bias": false,
+          "wrong_or_false_exclusion": true
+        },
+        "every_fit_passes_gate": false,
+        "issues": [],
+        "convergence": {
+          "recomputed_passed": 97,
+          "recomputed_failed": 3,
+          "recomputed_failed_ids": [
+            9,
+            20,
+            72
+          ],
+          "invalid_diagnostic_ids": [],
+          "rows_excluded_from_gate_tally": 0,
+          "contradictory_pass_ids": [],
+          "gate_decisions_recomputed_from_saved_diagnostics": true,
+          "diagnostics_recomputed_from_draws": false,
+          "note": "Gate recomputed from saved per-estimand diagnostics (R-hat <= 1.01 and bulk ESS >= 400 for alpha, gamma, tau and both APEs); absent or non-finite values fail. Impossible values (R-hat <= 0, ESS < 0) are invalid evidence, not a gate result. Recorded flags are compared, not trusted."
+        }
+      },
+      "registry/iii_true_dependence": {
+        "status": "FAILED",
+        "numeric_status": "FAILED",
+        "consistency": "CONSISTENT",
+        "complete": true,
+        "reps_observed": 100,
+        "failed": 0,
+        "valid_rows": 100,
+        "missing_ids": [],
+        "duplicate_ids": [],
+        "metrics": {
+          "coverage": 0.96,
+          "bias": -0.1517381414579927,
+          "mcse": 0.031108540947203094,
+          "wrong_or_false_exclusion_rate": 0.0
+        },
+        "criteria": {
+          "coverage": true,
+          "bias": false,
+          "wrong_or_false_exclusion": true
+        },
+        "every_fit_passes_gate": false,
+        "issues": [],
+        "convergence": {
+          "recomputed_passed": 99,
+          "recomputed_failed": 1,
+          "recomputed_failed_ids": [
+            10
+          ],
+          "invalid_diagnostic_ids": [],
+          "rows_excluded_from_gate_tally": 0,
+          "contradictory_pass_ids": [],
+          "gate_decisions_recomputed_from_saved_diagnostics": true,
+          "diagnostics_recomputed_from_draws": false,
+          "note": "Gate recomputed from saved per-estimand diagnostics (R-hat <= 1.01 and bulk ESS >= 400 for alpha, gamma, tau and both APEs); absent or non-finite values fail. Impossible values (R-hat <= 0, ESS < 0) are invalid evidence, not a gate result. Recorded flags are compared, not trusted."
+        }
+      },
+      "registry/iv_both_nuisances": {
+        "status": "FAILED",
+        "numeric_status": "FAILED",
+        "consistency": "CONSISTENT",
+        "complete": true,
+        "reps_observed": 100,
+        "failed": 0,
+        "valid_rows": 100,
+        "missing_ids": [],
+        "duplicate_ids": [],
+        "metrics": {
+          "coverage": 0.98,
+          "bias": -0.07436157602359467,
+          "mcse": 0.03210645217652987,
+          "wrong_or_false_exclusion_rate": 0.02
+        },
+        "criteria": {
+          "coverage": true,
+          "bias": false,
+          "wrong_or_false_exclusion": true
+        },
+        "every_fit_passes_gate": true,
+        "issues": [],
+        "convergence": {
+          "recomputed_passed": 100,
+          "recomputed_failed": 0,
+          "recomputed_failed_ids": [],
+          "invalid_diagnostic_ids": [],
+          "rows_excluded_from_gate_tally": 0,
+          "contradictory_pass_ids": [],
+          "gate_decisions_recomputed_from_saved_diagnostics": true,
+          "diagnostics_recomputed_from_draws": false,
+          "note": "Gate recomputed from saved per-estimand diagnostics (R-hat <= 1.01 and bulk ESS >= 400 for alpha, gamma, tau and both APEs); absent or non-finite values fail. Impossible values (R-hat <= 0, ESS < 0) are invalid evidence, not a gate result. Recorded flags are compared, not trusted."
+        }
+      },
+      "registry/v_negative": {
+        "status": "NOT_GATED",
+        "numeric_status": "NOT_GATED",
+        "consistency": "CONSISTENT",
+        "complete": true,
+        "reps_observed": 100,
+        "failed": 0,
+        "valid_rows": 100,
+        "missing_ids": [],
+        "duplicate_ids": [],
+        "metrics": {
+          "coverage": 0.94,
+          "bias": -0.00218048612788313,
+          "mcse": 0.03711753512301625,
+          "wrong_or_false_exclusion_rate": 0.0
+        },
+        "criteria": null,
+        "every_fit_passes_gate": true,
+        "issues": [],
+        "convergence": {
+          "recomputed_passed": 100,
+          "recomputed_failed": 0,
+          "recomputed_failed_ids": [],
+          "invalid_diagnostic_ids": [],
+          "rows_excluded_from_gate_tally": 0,
+          "contradictory_pass_ids": [],
+          "gate_decisions_recomputed_from_saved_diagnostics": true,
+          "diagnostics_recomputed_from_draws": false,
+          "note": "Gate recomputed from saved per-estimand diagnostics (R-hat <= 1.01 and bulk ESS >= 400 for alpha, gamma, tau and both APEs); absent or non-finite values fail. Impossible values (R-hat <= 0, ESS < 0) are invalid evidence, not a gate result. Recorded flags are compared, not trusted."
+        }
+      },
+      "registry/vi_tau_zero": {
+        "status": "NOT_GATED",
+        "numeric_status": "NOT_GATED",
+        "consistency": "CONSISTENT",
+        "complete": true,
+        "reps_observed": 100,
+        "failed": 0,
+        "valid_rows": 100,
+        "missing_ids": [],
+        "duplicate_ids": [],
+        "metrics": {
+          "coverage": 0.89,
+          "bias": -0.3598859083601858,
+          "mcse": 0.03438751559175699,
+          "wrong_or_false_exclusion_rate": 0.11
+        },
+        "criteria": null,
+        "every_fit_passes_gate": true,
+        "issues": [],
+        "convergence": {
+          "recomputed_passed": 100,
+          "recomputed_failed": 0,
+          "recomputed_failed_ids": [],
+          "invalid_diagnostic_ids": [],
+          "rows_excluded_from_gate_tally": 0,
+          "contradictory_pass_ids": [],
+          "gate_decisions_recomputed_from_saved_diagnostics": true,
+          "diagnostics_recomputed_from_draws": false,
+          "note": "Gate recomputed from saved per-estimand diagnostics (R-hat <= 1.01 and bulk ESS >= 400 for alpha, gamma, tau and both APEs); absent or non-finite values fail. Impossible values (R-hat <= 0, ESS < 0) are invalid evidence, not a gate result. Recorded flags are compared, not trusted."
+        }
+      },
+      "clinical/i_difficulty_only": {
+        "status": "NOT_GATED",
+        "numeric_status": "NOT_GATED",
+        "consistency": "CONSISTENT",
+        "complete": true,
+        "reps_observed": 100,
+        "failed": 0,
+        "valid_rows": 100,
+        "missing_ids": [],
+        "duplicate_ids": [],
+        "metrics": {
+          "coverage": 0.98,
+          "bias": -0.01928227819253447,
+          "mcse": 0.05680904065166381,
+          "wrong_or_false_exclusion_rate": 0.02
+        },
+        "criteria": null,
+        "every_fit_passes_gate": false,
+        "issues": [],
+        "convergence": {
+          "recomputed_passed": 98,
+          "recomputed_failed": 2,
+          "recomputed_failed_ids": [
+            29,
+            59
+          ],
+          "invalid_diagnostic_ids": [],
+          "rows_excluded_from_gate_tally": 0,
+          "contradictory_pass_ids": [],
+          "gate_decisions_recomputed_from_saved_diagnostics": true,
+          "diagnostics_recomputed_from_draws": false,
+          "note": "Gate recomputed from saved per-estimand diagnostics (R-hat <= 1.01 and bulk ESS >= 400 for alpha, gamma, tau and both APEs); absent or non-finite values fail. Impossible values (R-hat <= 0, ESS < 0) are invalid evidence, not a gate result. Recorded flags are compared, not trusted."
+        }
+      },
+      "clinical/ii_position_only": {
+        "status": "NOT_GATED",
+        "numeric_status": "NOT_GATED",
+        "consistency": "CONSISTENT",
+        "complete": false,
+        "reps_observed": 100,
+        "failed": 10,
+        "valid_rows": 90,
+        "missing_ids": [],
+        "duplicate_ids": [],
+        "metrics": {
+          "coverage": 1.0,
+          "bias": -0.40610986262043397,
+          "mcse": 0.046379530675393264,
+          "wrong_or_false_exclusion_rate": 0.0
+        },
+        "criteria": null,
+        "every_fit_passes_gate": true,
+        "issues": [],
+        "convergence": {
+          "recomputed_passed": 90,
+          "recomputed_failed": 0,
+          "recomputed_failed_ids": [],
+          "invalid_diagnostic_ids": [],
+          "rows_excluded_from_gate_tally": 10,
+          "contradictory_pass_ids": [],
+          "gate_decisions_recomputed_from_saved_diagnostics": true,
+          "diagnostics_recomputed_from_draws": false,
+          "note": "Gate recomputed from saved per-estimand diagnostics (R-hat <= 1.01 and bulk ESS >= 400 for alpha, gamma, tau and both APEs); absent or non-finite values fail. Impossible values (R-hat <= 0, ESS < 0) are invalid evidence, not a gate result. Recorded flags are compared, not trusted."
+        }
+      },
+      "clinical/iii_true_dependence": {
+        "status": "NOT_GATED",
+        "numeric_status": "NOT_GATED",
+        "consistency": "CONSISTENT",
+        "complete": true,
+        "reps_observed": 100,
+        "failed": 0,
+        "valid_rows": 100,
+        "missing_ids": [],
+        "duplicate_ids": [],
+        "metrics": {
+          "coverage": 0.9,
+          "bias": -0.5205930485959447,
+          "mcse": 0.04871163564731265,
+          "wrong_or_false_exclusion_rate": 0.0
+        },
+        "criteria": null,
+        "every_fit_passes_gate": false,
+        "issues": [],
+        "convergence": {
+          "recomputed_passed": 99,
+          "recomputed_failed": 1,
+          "recomputed_failed_ids": [
+            29
+          ],
+          "invalid_diagnostic_ids": [],
+          "rows_excluded_from_gate_tally": 0,
+          "contradictory_pass_ids": [],
+          "gate_decisions_recomputed_from_saved_diagnostics": true,
+          "diagnostics_recomputed_from_draws": false,
+          "note": "Gate recomputed from saved per-estimand diagnostics (R-hat <= 1.01 and bulk ESS >= 400 for alpha, gamma, tau and both APEs); absent or non-finite values fail. Impossible values (R-hat <= 0, ESS < 0) are invalid evidence, not a gate result. Recorded flags are compared, not trusted."
+        }
+      },
+      "clinical/iv_both_nuisances": {
+        "status": "NOT_GATED",
+        "numeric_status": "NOT_GATED",
+        "consistency": "CONSISTENT",
+        "complete": false,
+        "reps_observed": 100,
+        "failed": 6,
+        "valid_rows": 94,
+        "missing_ids": [],
+        "duplicate_ids": [],
+        "metrics": {
+          "coverage": 1.0,
+          "bias": -0.030287006215506156,
+          "mcse": 0.05256370652513669,
+          "wrong_or_false_exclusion_rate": 0.0
+        },
+        "criteria": null,
+        "every_fit_passes_gate": false,
+        "issues": [],
+        "convergence": {
+          "recomputed_passed": 92,
+          "recomputed_failed": 2,
+          "recomputed_failed_ids": [
+            12,
+            68
+          ],
+          "invalid_diagnostic_ids": [],
+          "rows_excluded_from_gate_tally": 6,
+          "contradictory_pass_ids": [],
+          "gate_decisions_recomputed_from_saved_diagnostics": true,
+          "diagnostics_recomputed_from_draws": false,
+          "note": "Gate recomputed from saved per-estimand diagnostics (R-hat <= 1.01 and bulk ESS >= 400 for alpha, gamma, tau and both APEs); absent or non-finite values fail. Impossible values (R-hat <= 0, ESS < 0) are invalid evidence, not a gate result. Recorded flags are compared, not trusted."
+        }
+      },
+      "clinical/v_negative": {
+        "status": "NOT_GATED",
+        "numeric_status": "NOT_GATED",
+        "consistency": "CONSISTENT",
+        "complete": true,
+        "reps_observed": 100,
+        "failed": 0,
+        "valid_rows": 100,
+        "missing_ids": [],
+        "duplicate_ids": [],
+        "metrics": {
+          "coverage": 1.0,
+          "bias": 0.09609229953930098,
+          "mcse": 0.04940230439311437,
+          "wrong_or_false_exclusion_rate": 0.0
+        },
+        "criteria": null,
+        "every_fit_passes_gate": false,
+        "issues": [],
+        "convergence": {
+          "recomputed_passed": 97,
+          "recomputed_failed": 3,
+          "recomputed_failed_ids": [
+            46,
+            54,
+            73
+          ],
+          "invalid_diagnostic_ids": [],
+          "rows_excluded_from_gate_tally": 0,
+          "contradictory_pass_ids": [],
+          "gate_decisions_recomputed_from_saved_diagnostics": true,
+          "diagnostics_recomputed_from_draws": false,
+          "note": "Gate recomputed from saved per-estimand diagnostics (R-hat <= 1.01 and bulk ESS >= 400 for alpha, gamma, tau and both APEs); absent or non-finite values fail. Impossible values (R-hat <= 0, ESS < 0) are invalid evidence, not a gate result. Recorded flags are compared, not trusted."
+        }
+      },
+      "clinical/vi_tau_zero": {
+        "status": "NOT_GATED",
+        "numeric_status": "NOT_GATED",
+        "consistency": "CONSISTENT",
+        "complete": true,
+        "reps_observed": 100,
+        "failed": 0,
+        "valid_rows": 100,
+        "missing_ids": [],
+        "duplicate_ids": [],
+        "metrics": {
+          "coverage": 1.0,
+          "bias": -0.4659292840030595,
+          "mcse": 0.04008445846646971,
+          "wrong_or_false_exclusion_rate": 0.0
+        },
+        "criteria": null,
+        "every_fit_passes_gate": false,
+        "issues": [],
+        "convergence": {
+          "recomputed_passed": 99,
+          "recomputed_failed": 1,
+          "recomputed_failed_ids": [
+            61
+          ],
+          "invalid_diagnostic_ids": [],
+          "rows_excluded_from_gate_tally": 0,
+          "contradictory_pass_ids": [],
+          "gate_decisions_recomputed_from_saved_diagnostics": true,
+          "diagnostics_recomputed_from_draws": false,
+          "note": "Gate recomputed from saved per-estimand diagnostics (R-hat <= 1.01 and bulk ESS >= 400 for alpha, gamma, tau and both APEs); absent or non-finite values fail. Impossible values (R-hat <= 0, ESS < 0) are invalid evidence, not a gate result. Recorded flags are compared, not trusted."
+        }
+      }
+    },
+    "issues": [],
+    "sbc": {
+      "completeness": "COMPLETE",
+      "requested": 200,
+      "failed": 0,
+      "parameters": {
+        "gamma": {
+          "histogram_valid": true,
+          "count_matches": true,
+          "ranks_represented": 200,
+          "chi2_statistic": 3.6,
+          "recorded_p_value": 0.9357164109139732,
+          "p_value_verification": "NOT_INDEPENDENTLY_RECOMPUTED"
+        },
+        "tau": {
+          "histogram_valid": true,
+          "count_matches": true,
+          "ranks_represented": 200,
+          "chi2_statistic": 11.4,
+          "recorded_p_value": 0.24928389397664918,
+          "p_value_verification": "NOT_INDEPENDENTLY_RECOMPUTED"
+        },
+        "ape_existing": {
+          "histogram_valid": true,
+          "count_matches": true,
+          "ranks_represented": 200,
+          "chi2_statistic": 2.4,
+          "recorded_p_value": 0.9834529512295069,
+          "p_value_verification": "NOT_INDEPENDENTLY_RECOMPUTED"
+        }
+      },
+      "gate_role": "DIAGNOSTIC_ONLY",
+      "limitations": [
+        "Only histograms are saved; individual ranks and their independence cannot be verified.",
+        "Uniformity does not prove convergence or fixed-truth bias control.",
+        "The v2 kernel-check heading says must pass before full validation, but the original SBC specification is diagnostic-only with no cutoff. No cutoff is invented here."
+      ]
+    },
+    "limitations": [
+      "Cell PASS requires 100 successful unique replicates, every fit passing the recomputed five-estimand gate, and the three operating criteria (PREREG_v3.1 full verdict).",
+      "gate_pop_reps is read from the artifact's recorded metadata; the audit cannot re-run the APE.",
+      "SBC pop_reps=1 computes a discarded population APE; existing-dossier ranks are unaffected.",
+      "This audit neither calls nor repairs sampler code; see source_binding for the code version audited."
+    ]
+  },
+  "kernel_checks": {
+    "status": "PASS",
+    "z_arithmetic": "VERIFIED",
+    "gig": {
+      "sum_a2=0.5,N=40": {
+        "ks_p": 0.6630976078677737,
+        "status": "PASS"
+      },
+      "sum_a2=40.0,N=40": {
+        "ks_p": 0.3719755873334448,
+        "status": "PASS"
+      },
+      "sum_a2=300.0,N=499": {
+        "ks_p": 0.797916544375807,
+        "status": "PASS"
+      }
+    },
+    "kernels": {
+      "v3": {
+        "status": "PASS",
+        "checks": {
+          "tau0_gamma0/alpha": "PASS",
+          "tau0_gamma0/gamma": "PASS",
+          "tau0_gamma0/tau": "PASS",
+          "tau0.3_gamma0/alpha": "PASS",
+          "tau0.3_gamma0/gamma": "PASS",
+          "tau0.3_gamma0/tau": "PASS",
+          "tau1_gamma1/alpha": "PASS",
+          "tau1_gamma1/gamma": "PASS",
+          "tau1_gamma1/tau": "PASS",
+          "tau1.5_gamma0/alpha": "PASS",
+          "tau1.5_gamma0/gamma": "PASS",
+          "tau1.5_gamma0/tau": "PASS"
+        },
+        "max_abs_z": 2.1963415708464717,
+        "gate_role": "V3_REFERENCE_CHECK"
+      }
+    },
+    "issues": [],
+    "reference_metadata": {
+      "tau0_gamma0": {
+        "recorded_acceptance": 0.26930714285714286,
+        "mixing_verified": false
+      },
+      "tau0.3_gamma0": {
+        "recorded_acceptance": 0.22074285714285713,
+        "mixing_verified": false
+      },
+      "tau1_gamma1": {
+        "recorded_acceptance": 0.2596,
+        "mixing_verified": false
+      },
+      "tau1.5_gamma0": {
+        "recorded_acceptance": 0.2849785714285714,
+        "mixing_verified": false
+      }
+    },
+    "scope": "GIG and small-panel reference checks only; not full validation or SBC.",
+    "limitations": [
+      "Finite quadrature is approximate; quadrature-order sensitivity is not recorded.",
+      "The reference is one segmented trajectory, not four independent chains.",
+      "Agreement does not isolate the cause of full-design bias."
+    ]
+  },
+  "source_binding": "Hashes describe files at audit time, not proven versions used by historical fits.",
+  "overall": {
+    "status": "FAILED",
+    "validation": "FAILED",
+    "kernel_checks": "PASS",
+    "note": "PASS needs numeric criteria, protocol conformance (metadata and prereg hash), consistent stored flags and passing kernel checks. A matching hash file shows local consistency, not the historical locking time. Never authorises real data."
+  }
+}

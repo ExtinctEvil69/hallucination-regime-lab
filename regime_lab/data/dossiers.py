@@ -90,11 +90,13 @@ DESIGNS = {
 }
 
 
-def make_dossier(dossier_id: int, domain: str = "registry", base_seed: int = 2026, design: str = "v2"):
-    """Return (visible, gold) dicts for one dossier. Deterministic in (id, domain, seed, design)."""
+def make_dossier(dossier_id: int, domain: str = "registry", base_seed: int = 2026, design: str = "v2", n_turns=None):
+    """Return (visible, gold) dicts for one dossier. Deterministic in (id, domain, seed, design).
+    `n_turns` overrides the design's turn count (synthetic simulation plans only; the seed is unchanged)."""
     cfg = DOMAINS[domain]
     dz = DESIGNS[design]
-    n_entities, n_fields, n_turns = dz["n_entities"], dz["n_fields"], dz["n_turns"]
+    n_entities, n_fields = dz["n_entities"], dz["n_fields"]
+    n_turns = dz["n_turns"] if n_turns is None else int(n_turns)
     rng = np.random.default_rng(derive_seed(base_seed, domain, dossier_id, design))
     # entities: one shared surname pair creates referential ambiguity
     lasts = list(rng.choice(cfg["last"], n_entities - 1, replace=False))

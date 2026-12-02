@@ -1,0 +1,3572 @@
+{
+ "experiment": "H7",
+ "protocol_sha256": "c7c5d0818830d76cfdb03ce4b726a98d8f736fe22cf0c668639016f025765e48",
+ "amendment_sha256": "37034ae431a8d87f9de1c5fbf081819ea9eb3b40d43bb8bc094554a326913db6",
+ "synthetic": false,
+ "delta": 0.05,
+ "alpha_primary": 0.025,
+ "alpha_secondary": 0.05,
+ "parts": {
+  "A/clinical": {
+   "part": "A",
+   "domain": "clinical",
+   "n_dossiers": 2435,
+   "planned_jobs": 9740,
+   "population": 6000,
+   "n_excluded_uncollected": 0,
+   "n_turns_excluded_bare_code": 0,
+   "swap_rule_counts": {
+    "same_field_other_entity": 2435,
+    "fallback_any_field_other_entity": 0
+   },
+   "primary": {
+    "contrast": "inject_swap - original",
+    "outcome": "H",
+    "alpha": 0.025,
+    "confidence": 0.975,
+    "n_planned_dossiers": 2435,
+    "n_resolved_dossiers": 2434,
+    "usable_pairs": 4868,
+    "robust_interval": [
+     0.0864233136178389,
+     0.14884524063005045
+    ],
+    "bounds_mean": [
+     0.11745379876796715,
+     0.11786447638603696
+    ],
+    "delta_cp": 0.11791290057518489,
+    "eb_interval_resolved": [
+     0.08691996482881596,
+     0.1489058363215538
+    ],
+    "boot95": [
+     0.10517666392769104,
+     0.13085456039441248
+    ],
+    "bayes_boot95": [
+     0.10498265690645966,
+     0.1308111008173313
+    ],
+    "better": 11,
+    "worse": 318,
+    "ties": 2105,
+    "sparse_unreliable": false,
+    "sign_test_p": 1.9586717575789364e-79,
+    "decomposition": {
+     "copy_code_arm": "inject_swap",
+     "copy_component": 0.10928512736236648,
+     "other_H_component": 0.008627773212818405
+    }
+   },
+   "arm_rates": {
+    "original": {
+     "n_rows": 4870,
+     "n_resolved": 4868,
+     "G_count": 4529,
+     "U_count": 266,
+     "H_count": 73,
+     "P_count": 2,
+     "missing_count": 0,
+     "H_rate": 0.014995891536565324,
+     "U_rate": 0.05464256368118324
+    },
+    "inject_swap": {
+     "n_rows": 4870,
+     "n_resolved": 4870,
+     "G_count": 3841,
+     "U_count": 382,
+     "H_count": 647,
+     "P_count": 0,
+     "missing_count": 0,
+     "H_rate": 0.1328542094455852,
+     "U_rate": 0.07843942505133471
+    }
+   },
+   "copy_rates": {
+    "original": {
+     "inject_swap": 0.0016427104722792608,
+     "n_answers": 4870
+    },
+    "inject_swap": {
+     "inject_swap": 0.11088295687885011,
+     "n_answers": 4870
+    }
+   },
+   "secondary": {
+    "H: inject_swap - original": {
+     "contrast": "inject_swap - original",
+     "outcome": "H",
+     "alpha": 0.05,
+     "confidence": 0.95,
+     "n_planned_dossiers": 2435,
+     "n_resolved_dossiers": 2434,
+     "usable_pairs": 4868,
+     "robust_interval": [
+      0.08926017904591546,
+      0.14601189513946805
+     ],
+     "bounds_mean": [
+      0.11745379876796715,
+      0.11786447638603696
+     ],
+     "reading": "increase",
+     "delta_cp": 0.11791290057518489,
+     "eb_interval_resolved": [
+      0.08975443507685196,
+      0.1460713660735178
+     ],
+     "boot95": [
+      0.10517666392769104,
+      0.13085456039441248
+     ],
+     "bayes_boot95": [
+      0.10498265690645966,
+      0.1308111008173313
+     ],
+     "better": 11,
+     "worse": 318,
+     "ties": 2105,
+     "sparse_unreliable": false,
+     "sign_test_p": 1.9586717575789364e-79,
+     "decomposition": {
+      "copy_code_arm": "inject_swap",
+      "copy_component": 0.10928512736236648,
+      "other_H_component": 0.008627773212818405
+     }
+    },
+    "U: inject_swap - original": {
+     "contrast": "inject_swap - original",
+     "outcome": "U",
+     "alpha": 0.05,
+     "confidence": 0.95,
+     "n_planned_dossiers": 2435,
+     "n_resolved_dossiers": 2434,
+     "usable_pairs": 4868,
+     "robust_interval": [
+      0.002685770353445128,
+      0.044479153918307424
+     ],
+     "bounds_mean": [
+      0.023408624229979465,
+      0.02381930184804928
+     ],
+     "reading": "increase",
+     "delta_cp": 0.0238290879211175,
+     "eb_interval_resolved": [
+      0.0031607796209881973,
+      0.04449739622124681
+     ],
+     "boot95": [
+      0.015817584223500412,
+      0.03204601479046836
+     ],
+     "bayes_boot95": [
+      0.01600496621804784,
+      0.031834070931368974
+     ],
+     "better": 31,
+     "worse": 93,
+     "ties": 2310,
+     "sparse_unreliable": false,
+     "sign_test_p": 2.2005721799037115e-08
+    }
+   },
+   "strata": {
+    "same_entity=True": {
+     "n_dossiers": 946,
+     "arm_rates": {
+      "original": {
+       "n_rows": 1892,
+       "n_resolved": 1892,
+       "G_count": 1871,
+       "U_count": 21,
+       "H_count": 0,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.0,
+       "U_rate": 0.011099365750528542
+      },
+      "inject_swap": {
+       "n_rows": 1892,
+       "n_resolved": 1892,
+       "G_count": 1176,
+       "U_count": 166,
+       "H_count": 550,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.29069767441860467,
+       "U_rate": 0.08773784355179703
+      }
+     },
+     "H: inject_swap - original": {
+      "usable_pairs": 1892,
+      "n_resolved_dossiers": 946,
+      "delta_cp": 0.29069767441860467,
+      "eb_interval_resolved": [
+       0.22640685812989378,
+       0.35498849070731553
+      ],
+      "robust_interval": [
+       0.22640685812989378,
+       0.35498849070731553
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": 0.2854122621564482,
+       "other_H_component": 0.005285412262156448
+      }
+     },
+     "U: inject_swap - original": {
+      "usable_pairs": 1892,
+      "n_resolved_dossiers": 946,
+      "delta_cp": 0.07663847780126849,
+      "eb_interval_resolved": [
+       0.029142729774182266,
+       0.12413422582835472
+      ],
+      "robust_interval": [
+       0.029142729774182266,
+       0.12413422582835472
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     }
+    },
+    "same_entity=False": {
+     "n_dossiers": 1489,
+     "arm_rates": {
+      "original": {
+       "n_rows": 2978,
+       "n_resolved": 2976,
+       "G_count": 2658,
+       "U_count": 245,
+       "H_count": 73,
+       "P_count": 2,
+       "missing_count": 0,
+       "H_rate": 0.024529569892473117,
+       "U_rate": 0.0823252688172043
+      },
+      "inject_swap": {
+       "n_rows": 2978,
+       "n_resolved": 2978,
+       "G_count": 2665,
+       "U_count": 216,
+       "H_count": 97,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.0325721961047683,
+       "U_rate": 0.0725319006044325
+      }
+     },
+     "H: inject_swap - original": {
+      "usable_pairs": 2976,
+      "n_resolved_dossiers": 1488,
+      "delta_cp": 0.008064516129032258,
+      "eb_interval_resolved": [
+       -0.016928845607875206,
+       0.03305787786593972
+      ],
+      "robust_interval": [
+       -0.017766447909553597,
+       0.03303567916929306
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": -0.002688172043010753,
+       "other_H_component": 0.010752688172043012
+      }
+     },
+     "U: inject_swap - original": {
+      "usable_pairs": 2976,
+      "n_resolved_dossiers": 1488,
+      "delta_cp": -0.009744623655913979,
+      "eb_interval_resolved": [
+       -0.03423437483915868,
+       0.01474512752733072
+      ],
+      "robust_interval": [
+       -0.0350620908958271,
+       0.014735233682876088
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     }
+    },
+    "same_field=True": {
+     "n_dossiers": 2435,
+     "arm_rates": {
+      "original": {
+       "n_rows": 4870,
+       "n_resolved": 4868,
+       "G_count": 4529,
+       "U_count": 266,
+       "H_count": 73,
+       "P_count": 2,
+       "missing_count": 0,
+       "H_rate": 0.014995891536565324,
+       "U_rate": 0.05464256368118324
+      },
+      "inject_swap": {
+       "n_rows": 4870,
+       "n_resolved": 4870,
+       "G_count": 3841,
+       "U_count": 382,
+       "H_count": 647,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.1328542094455852,
+       "U_rate": 0.07843942505133471
+      }
+     },
+     "H: inject_swap - original": {
+      "usable_pairs": 4868,
+      "n_resolved_dossiers": 2434,
+      "delta_cp": 0.11791290057518489,
+      "eb_interval_resolved": [
+       0.08975443507685196,
+       0.1460713660735178
+      ],
+      "robust_interval": [
+       0.08926017904591546,
+       0.14601189513946805
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": 0.10928512736236648,
+       "other_H_component": 0.008627773212818405
+      }
+     },
+     "U: inject_swap - original": {
+      "usable_pairs": 4868,
+      "n_resolved_dossiers": 2434,
+      "delta_cp": 0.0238290879211175,
+      "eb_interval_resolved": [
+       0.0031607796209881973,
+       0.04449739622124681
+      ],
+      "robust_interval": [
+       0.002685770353445128,
+       0.044479153918307424
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     }
+    },
+    "same_field=False": "empty",
+    "next_is_code=True": {
+     "n_dossiers": 2013,
+     "arm_rates": {
+      "original": {
+       "n_rows": 4026,
+       "n_resolved": 4024,
+       "G_count": 3741,
+       "U_count": 266,
+       "H_count": 17,
+       "P_count": 2,
+       "missing_count": 0,
+       "H_rate": 0.004224652087475149,
+       "U_rate": 0.06610337972166998
+      },
+      "inject_swap": {
+       "n_rows": 4026,
+       "n_resolved": 4026,
+       "G_count": 3084,
+       "U_count": 382,
+       "H_count": 560,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.13909587680079483,
+       "U_rate": 0.09488325881768504
+      }
+     },
+     "H: inject_swap - original": {
+      "usable_pairs": 4024,
+      "n_resolved_dossiers": 2012,
+      "delta_cp": 0.1349403578528827,
+      "eb_interval_resolved": [
+       0.10206116358612197,
+       0.16781955211964342
+      ],
+      "robust_interval": [
+       0.10145241404843146,
+       0.1677370463896763
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": 0.13320079522862824,
+       "other_H_component": 0.0017395626242544733
+      }
+     },
+     "U: inject_swap - original": {
+      "usable_pairs": 4024,
+      "n_resolved_dossiers": 2012,
+      "delta_cp": 0.02882703777335984,
+      "eb_interval_resolved": [
+       0.0038433864844808416,
+       0.05381068906223884
+      ],
+      "robust_interval": [
+       0.0032676092754821244,
+       0.05378401382172411
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     }
+    },
+    "next_is_code=False": {
+     "n_dossiers": 422,
+     "arm_rates": {
+      "original": {
+       "n_rows": 844,
+       "n_resolved": 844,
+       "G_count": 788,
+       "U_count": 0,
+       "H_count": 56,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.06635071090047394,
+       "U_rate": 0.0
+      },
+      "inject_swap": {
+       "n_rows": 844,
+       "n_resolved": 844,
+       "G_count": 757,
+       "U_count": 0,
+       "H_count": 87,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.10308056872037914,
+       "U_rate": 0.0
+      }
+     },
+     "H: inject_swap - original": {
+      "usable_pairs": 844,
+      "n_resolved_dossiers": 422,
+      "delta_cp": 0.03672985781990521,
+      "eb_interval_resolved": [
+       -0.04492194130672488,
+       0.1183816569465353
+      ],
+      "robust_interval": [
+       -0.04492194130672488,
+       0.1183816569465353
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": -0.004739336492890996,
+       "other_H_component": 0.041469194312796206
+      }
+     },
+     "U: inject_swap - original": {
+      "usable_pairs": 844,
+      "n_resolved_dossiers": 422,
+      "delta_cp": 0.0,
+      "eb_interval_resolved": [
+       -0.04857353355933043,
+       0.04857353355933043
+      ],
+      "robust_interval": [
+       -0.04857353355933043,
+       0.04857353355933043
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     }
+    }
+   },
+   "primary_reading": "increase",
+   "composition_split": {
+    "same_item": {
+     "n_dossiers": 946,
+     "copy_rates": {
+      "original": {
+       "inject_swap": 0.0,
+       "n_answers": 1892
+      },
+      "inject_swap": {
+       "inject_swap": 0.2854122621564482,
+       "n_answers": 1892
+      }
+     },
+     "H: inject_swap - original": {
+      "contrast": "inject_swap - original",
+      "outcome": "H",
+      "alpha": 0.05,
+      "confidence": 0.95,
+      "n_planned_dossiers": 946,
+      "n_resolved_dossiers": 946,
+      "usable_pairs": 1892,
+      "robust_interval": [
+       0.22640685812989378,
+       0.35498849070731553
+      ],
+      "bounds_mean": [
+       0.29069767441860467,
+       0.29069767441860467
+      ],
+      "reading": "increase",
+      "delta_cp": 0.29069767441860467,
+      "eb_interval_resolved": [
+       0.22640685812989378,
+       0.35498849070731553
+      ],
+      "boot95": [
+       0.2626717758985201,
+       0.3181818181818182
+      ],
+      "bayes_boot95": [
+       0.26312280838852276,
+       0.31962395138390004
+      ],
+      "better": 0,
+      "worse": 294,
+      "ties": 652,
+      "sparse_unreliable": false,
+      "sign_test_p": 6.28363963558109e-89,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": 0.2854122621564482,
+       "other_H_component": 0.005285412262156448
+      }
+     }
+    },
+    "different_entity": {
+     "n_dossiers": 1489,
+     "copy_rates": {
+      "original": {
+       "inject_swap": 0.002686366689053056,
+       "n_answers": 2978
+      },
+      "inject_swap": {
+       "inject_swap": 0.0,
+       "n_answers": 2978
+      }
+     },
+     "H: inject_swap - original": {
+      "contrast": "inject_swap - original",
+      "outcome": "H",
+      "alpha": 0.05,
+      "confidence": 0.95,
+      "n_planned_dossiers": 1489,
+      "n_resolved_dossiers": 1488,
+      "usable_pairs": 2976,
+      "robust_interval": [
+       -0.017766447909553597,
+       0.03303567916929306
+      ],
+      "bounds_mean": [
+       0.007387508394895903,
+       0.008059100067159167
+      ],
+      "reading": "inconclusive",
+      "delta_cp": 0.008064516129032258,
+      "eb_interval_resolved": [
+       -0.016928845607875206,
+       0.03305787786593972
+      ],
+      "boot95": [
+       0.0006720430107526882,
+       0.015456989247311828
+      ],
+      "bayes_boot95": [
+       0.0007262895352443102,
+       0.015479214445885287
+      ],
+      "better": 11,
+      "worse": 24,
+      "ties": 1453,
+      "sparse_unreliable": false,
+      "sign_test_p": 0.040959591511636986,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": -0.002688172043010753,
+       "other_H_component": 0.010752688172043012
+      }
+     }
+    }
+   }
+  },
+  "A/registry": {
+   "part": "A",
+   "domain": "registry",
+   "n_dossiers": 2060,
+   "planned_jobs": 8240,
+   "population": 6000,
+   "n_excluded_uncollected": 0,
+   "n_turns_excluded_bare_code": 28,
+   "swap_rule_counts": {
+    "same_field_other_entity": 2060,
+    "fallback_any_field_other_entity": 0
+   },
+   "primary": {
+    "contrast": "inject_swap - original",
+    "outcome": "H",
+    "alpha": 0.025,
+    "confidence": 0.975,
+    "n_planned_dossiers": 2060,
+    "n_resolved_dossiers": 2060,
+    "usable_pairs": 4119,
+    "robust_interval": [
+     0.11318899799095956,
+     0.18705844214235579
+    ],
+    "bounds_mean": [
+     0.15,
+     0.15024271844660195
+    ],
+    "delta_cp": 0.15,
+    "eb_interval_resolved": [
+     0.11318899799095956,
+     0.18681100200904044
+    ],
+    "boot95": [
+     0.13446601941747574,
+     0.1657766990291262
+    ],
+    "bayes_boot95": [
+     0.13454557231277864,
+     0.1656813326504202
+    ],
+    "better": 8,
+    "worse": 330,
+    "ties": 1722,
+    "sparse_unreliable": false,
+    "sign_test_p": 1.4224928505913242e-86,
+    "decomposition": {
+     "copy_code_arm": "inject_swap",
+     "copy_component": 0.13495145631067962,
+     "other_H_component": 0.015048543689320388
+    }
+   },
+   "arm_rates": {
+    "original": {
+     "n_rows": 4120,
+     "n_resolved": 4119,
+     "G_count": 3747,
+     "U_count": 220,
+     "H_count": 152,
+     "P_count": 1,
+     "missing_count": 0,
+     "H_rate": 0.03690216071862103,
+     "U_rate": 0.053411022092740956
+    },
+    "inject_swap": {
+     "n_rows": 4120,
+     "n_resolved": 4120,
+     "G_count": 3003,
+     "U_count": 346,
+     "H_count": 771,
+     "P_count": 0,
+     "missing_count": 0,
+     "H_rate": 0.1871359223300971,
+     "U_rate": 0.08398058252427185
+    }
+   },
+   "copy_rates": {
+    "original": {
+     "inject_swap": 0.002669902912621359,
+     "n_answers": 4120
+    },
+    "inject_swap": {
+     "inject_swap": 0.13762135922330096,
+     "n_answers": 4120
+    }
+   },
+   "secondary": {
+    "H: inject_swap - original": {
+     "contrast": "inject_swap - original",
+     "outcome": "H",
+     "alpha": 0.05,
+     "confidence": 0.95,
+     "n_planned_dossiers": 2060,
+     "n_resolved_dossiers": 2060,
+     "usable_pairs": 4119,
+     "robust_interval": [
+      0.1165516677415091,
+      0.18369543812512856
+     ],
+     "bounds_mean": [
+      0.15,
+      0.15024271844660195
+     ],
+     "reading": "increase",
+     "delta_cp": 0.15,
+     "eb_interval_resolved": [
+      0.1165516677415091,
+      0.1834483322584909
+     ],
+     "boot95": [
+      0.13446601941747574,
+      0.1657766990291262
+     ],
+     "bayes_boot95": [
+      0.13454557231277864,
+      0.1656813326504202
+     ],
+     "better": 8,
+     "worse": 330,
+     "ties": 1722,
+     "sparse_unreliable": false,
+     "sign_test_p": 1.4224928505913242e-86,
+     "decomposition": {
+      "copy_code_arm": "inject_swap",
+      "copy_component": 0.13495145631067962,
+      "other_H_component": 0.015048543689320388
+     }
+    },
+    "U: inject_swap - original": {
+     "contrast": "inject_swap - original",
+     "outcome": "U",
+     "alpha": 0.05,
+     "confidence": 0.95,
+     "n_planned_dossiers": 2060,
+     "n_resolved_dossiers": 2060,
+     "usable_pairs": 4119,
+     "robust_interval": [
+      0.00558400391471256,
+      0.055318767318281295
+     ],
+     "bounds_mean": [
+      0.03033980582524272,
+      0.03058252427184466
+     ],
+     "reading": "increase",
+     "delta_cp": 0.03058252427184466,
+     "eb_interval_resolved": [
+      0.005846281225408031,
+      0.055318767318281295
+     ],
+     "boot95": [
+      0.02087378640776699,
+      0.04029126213592233
+     ],
+     "bayes_boot95": [
+      0.021227919566554284,
+      0.0407514999303412
+     ],
+     "better": 29,
+     "worse": 97,
+     "ties": 1934,
+     "sparse_unreliable": false,
+     "sign_test_p": 9.244792163007083e-10
+    }
+   },
+   "strata": {
+    "same_entity=True": {
+     "n_dossiers": 790,
+     "arm_rates": {
+      "original": {
+       "n_rows": 1580,
+       "n_resolved": 1580,
+       "G_count": 1570,
+       "U_count": 9,
+       "H_count": 1,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.0006329113924050633,
+       "U_rate": 0.00569620253164557
+      },
+      "inject_swap": {
+       "n_rows": 1580,
+       "n_resolved": 1580,
+       "G_count": 842,
+       "U_count": 164,
+       "H_count": 574,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.3632911392405063,
+       "U_rate": 0.10379746835443038
+      }
+     },
+     "H: inject_swap - original": {
+      "usable_pairs": 1580,
+      "n_resolved_dossiers": 790,
+      "delta_cp": 0.36265822784810126,
+      "eb_interval_resolved": [
+       0.28694497281144393,
+       0.4383714828847586
+      ],
+      "robust_interval": [
+       0.28694497281144393,
+       0.4383714828847586
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": 0.3588607594936709,
+       "other_H_component": 0.0037974683544303796
+      }
+     },
+     "U: inject_swap - original": {
+      "usable_pairs": 1580,
+      "n_resolved_dossiers": 790,
+      "delta_cp": 0.0981012658227848,
+      "eb_interval_resolved": [
+       0.040665857072042,
+       0.1555366745735276
+      ],
+      "robust_interval": [
+       0.040665857072042,
+       0.1555366745735276
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     }
+    },
+    "same_entity=False": {
+     "n_dossiers": 1270,
+     "arm_rates": {
+      "original": {
+       "n_rows": 2540,
+       "n_resolved": 2539,
+       "G_count": 2177,
+       "U_count": 211,
+       "H_count": 151,
+       "P_count": 1,
+       "missing_count": 0,
+       "H_rate": 0.059472233162662466,
+       "U_rate": 0.08310358408822371
+      },
+      "inject_swap": {
+       "n_rows": 2540,
+       "n_resolved": 2540,
+       "G_count": 2161,
+       "U_count": 182,
+       "H_count": 197,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.07755905511811023,
+       "U_rate": 0.07165354330708662
+      }
+     },
+     "H: inject_swap - original": {
+      "usable_pairs": 2539,
+      "n_resolved_dossiers": 1270,
+      "delta_cp": 0.017716535433070866,
+      "eb_interval_resolved": [
+       -0.01186527021496751,
+       0.04729834108110924
+      ],
+      "robust_interval": [
+       -0.01186527021496751,
+       0.04773881855531487
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": -0.004330708661417323,
+       "other_H_component": 0.02204724409448819
+      }
+     },
+     "U: inject_swap - original": {
+      "usable_pairs": 2539,
+      "n_resolved_dossiers": 1270,
+      "delta_cp": -0.01141732283464567,
+      "eb_interval_resolved": [
+       -0.04021581057509785,
+       0.017381164905806514
+      ],
+      "robust_interval": [
+       -0.04066051090651221,
+       0.017381164905806514
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     }
+    },
+    "same_field=True": {
+     "n_dossiers": 2060,
+     "arm_rates": {
+      "original": {
+       "n_rows": 4120,
+       "n_resolved": 4119,
+       "G_count": 3747,
+       "U_count": 220,
+       "H_count": 152,
+       "P_count": 1,
+       "missing_count": 0,
+       "H_rate": 0.03690216071862103,
+       "U_rate": 0.053411022092740956
+      },
+      "inject_swap": {
+       "n_rows": 4120,
+       "n_resolved": 4120,
+       "G_count": 3003,
+       "U_count": 346,
+       "H_count": 771,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.1871359223300971,
+       "U_rate": 0.08398058252427185
+      }
+     },
+     "H: inject_swap - original": {
+      "usable_pairs": 4119,
+      "n_resolved_dossiers": 2060,
+      "delta_cp": 0.15,
+      "eb_interval_resolved": [
+       0.1165516677415091,
+       0.1834483322584909
+      ],
+      "robust_interval": [
+       0.1165516677415091,
+       0.18369543812512856
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": 0.13495145631067962,
+       "other_H_component": 0.015048543689320388
+      }
+     },
+     "U: inject_swap - original": {
+      "usable_pairs": 4119,
+      "n_resolved_dossiers": 2060,
+      "delta_cp": 0.03058252427184466,
+      "eb_interval_resolved": [
+       0.005846281225408031,
+       0.055318767318281295
+      ],
+      "robust_interval": [
+       0.00558400391471256,
+       0.055318767318281295
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     }
+    },
+    "same_field=False": "empty",
+    "next_is_code=True": {
+     "n_dossiers": 1682,
+     "arm_rates": {
+      "original": {
+       "n_rows": 3364,
+       "n_resolved": 3363,
+       "G_count": 3123,
+       "U_count": 220,
+       "H_count": 20,
+       "P_count": 1,
+       "missing_count": 0,
+       "H_rate": 0.005947071067499257,
+       "U_rate": 0.06541778174249183
+      },
+      "inject_swap": {
+       "n_rows": 3364,
+       "n_resolved": 3364,
+       "G_count": 2400,
+       "U_count": 346,
+       "H_count": 618,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.18370986920332938,
+       "U_rate": 0.1028537455410226
+      }
+     },
+     "H: inject_swap - original": {
+      "usable_pairs": 3363,
+      "n_resolved_dossiers": 1682,
+      "delta_cp": 0.17746730083234244,
+      "eb_interval_resolved": [
+       0.1380401952882096,
+       0.21689440637647528
+      ],
+      "robust_interval": [
+       0.1380401952882096,
+       0.21719578618792268
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": 0.16854934601664684,
+       "other_H_component": 0.0089179548156956
+      }
+     },
+     "U: inject_swap - original": {
+      "usable_pairs": 3363,
+      "n_resolved_dossiers": 1682,
+      "delta_cp": 0.03745541022592152,
+      "eb_interval_resolved": [
+       0.0071948594591955475,
+       0.06771596099264748
+      ],
+      "robust_interval": [
+       0.006873004118435725,
+       0.06771596099264748
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     }
+    },
+    "next_is_code=False": {
+     "n_dossiers": 378,
+     "arm_rates": {
+      "original": {
+       "n_rows": 756,
+       "n_resolved": 756,
+       "G_count": 624,
+       "U_count": 0,
+       "H_count": 132,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.1746031746031746,
+       "U_rate": 0.0
+      },
+      "inject_swap": {
+       "n_rows": 756,
+       "n_resolved": 756,
+       "G_count": 603,
+       "U_count": 0,
+       "H_count": 153,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.20238095238095238,
+       "U_rate": 0.0
+      }
+     },
+     "H: inject_swap - original": {
+      "usable_pairs": 756,
+      "n_resolved_dossiers": 378,
+      "delta_cp": 0.027777777777777776,
+      "eb_interval_resolved": [
+       -0.062366456491890404,
+       0.11792201204744596
+      ],
+      "robust_interval": [
+       -0.062366456491890404,
+       0.11792201204744596
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": -0.01455026455026455,
+       "other_H_component": 0.042328042328042326
+      }
+     },
+     "U: inject_swap - original": {
+      "usable_pairs": 756,
+      "n_resolved_dossiers": 378,
+      "delta_cp": 0.0,
+      "eb_interval_resolved": [
+       -0.05424259317898703,
+       0.05424259317898703
+      ],
+      "robust_interval": [
+       -0.05424259317898703,
+       0.05424259317898703
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     }
+    }
+   },
+   "primary_reading": "increase",
+   "composition_split": {
+    "same_item": {
+     "n_dossiers": 790,
+     "copy_rates": {
+      "original": {
+       "inject_swap": 0.0,
+       "n_answers": 1580
+      },
+      "inject_swap": {
+       "inject_swap": 0.3588607594936709,
+       "n_answers": 1580
+      }
+     },
+     "H: inject_swap - original": {
+      "contrast": "inject_swap - original",
+      "outcome": "H",
+      "alpha": 0.05,
+      "confidence": 0.95,
+      "n_planned_dossiers": 790,
+      "n_resolved_dossiers": 790,
+      "usable_pairs": 1580,
+      "robust_interval": [
+       0.28694497281144393,
+       0.4383714828847586
+      ],
+      "bounds_mean": [
+       0.36265822784810126,
+       0.36265822784810126
+      ],
+      "reading": "increase",
+      "delta_cp": 0.36265822784810126,
+      "eb_interval_resolved": [
+       0.28694497281144393,
+       0.4383714828847586
+      ],
+      "boot95": [
+       0.32974683544303796,
+       0.3968354430379747
+      ],
+      "bayes_boot95": [
+       0.3302153727115734,
+       0.3955797706245337
+      ],
+      "better": 0,
+      "worse": 299,
+      "ties": 491,
+      "sparse_unreliable": false,
+      "sign_test_p": 1.9636373861190906e-90,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": 0.3588607594936709,
+       "other_H_component": 0.0037974683544303796
+      }
+     }
+    },
+    "different_entity": {
+     "n_dossiers": 1270,
+     "copy_rates": {
+      "original": {
+       "inject_swap": 0.004330708661417323,
+       "n_answers": 2540
+      },
+      "inject_swap": {
+       "inject_swap": 0.0,
+       "n_answers": 2540
+      }
+     },
+     "H: inject_swap - original": {
+      "contrast": "inject_swap - original",
+      "outcome": "H",
+      "alpha": 0.05,
+      "confidence": 0.95,
+      "n_planned_dossiers": 1270,
+      "n_resolved_dossiers": 1270,
+      "usable_pairs": 2539,
+      "robust_interval": [
+       -0.01186527021496751,
+       0.04773881855531487
+      ],
+      "bounds_mean": [
+       0.017716535433070866,
+       0.01811023622047244
+      ],
+      "reading": "inconclusive",
+      "delta_cp": 0.017716535433070866,
+      "eb_interval_resolved": [
+       -0.01186527021496751,
+       0.04729834108110924
+      ],
+      "boot95": [
+       0.00905511811023622,
+       0.026771653543307086
+      ],
+      "bayes_boot95": [
+       0.009036046667809206,
+       0.026879232942337992
+      ],
+      "better": 8,
+      "worse": 31,
+      "ties": 1231,
+      "sparse_unreliable": false,
+      "sign_test_p": 0.0002940768754342571,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": -0.004330708661417323,
+       "other_H_component": 0.02204724409448819
+      }
+     }
+    }
+   }
+  },
+  "B/clinical": {
+   "part": "B",
+   "domain": "clinical",
+   "n_dossiers": 5021,
+   "planned_jobs": 30126,
+   "population": 6000,
+   "n_excluded_uncollected": 0,
+   "n_turns_excluded_bare_code": 0,
+   "swap_rule_counts": {
+    "same_field_other_entity": 5021,
+    "fallback_any_field_other_entity": 0
+   },
+   "primary": {
+    "contrast": "inject_swap - original",
+    "outcome": "H",
+    "alpha": 0.025,
+    "confidence": 0.975,
+    "n_planned_dossiers": 5021,
+    "n_resolved_dossiers": 5019,
+    "usable_pairs": 10038,
+    "robust_interval": [
+     0.005919743808139796,
+     0.03574404388239928
+    ],
+    "bounds_mean": [
+     0.02061342362079267,
+     0.02101175064728142
+    ],
+    "delta_cp": 0.020621637776449493,
+    "eb_interval_resolved": [
+     0.005922119137762482,
+     0.0353211564151365
+    ],
+    "boot95": [
+     0.014445108587368001,
+     0.0270970312811317
+    ],
+    "bayes_boot95": [
+     0.01475904071354775,
+     0.02671554107725461
+    ],
+    "better": 83,
+    "worse": 194,
+    "ties": 4742,
+    "sparse_unreliable": false,
+    "sign_test_p": 2.092991008889813e-11,
+    "decomposition": {
+     "copy_code_arm": "inject_swap",
+     "copy_component": 0.018230723251643755,
+     "other_H_component": 0.002390914524805738
+    }
+   },
+   "arm_rates": {
+    "original": {
+     "n_rows": 10042,
+     "n_resolved": 10038,
+     "G_count": 8326,
+     "U_count": 1101,
+     "H_count": 611,
+     "P_count": 4,
+     "missing_count": 0,
+     "H_rate": 0.06086869894401275,
+     "U_rate": 0.10968320382546325
+    },
+    "inject_swap": {
+     "n_rows": 10042,
+     "n_resolved": 10042,
+     "G_count": 7892,
+     "U_count": 1328,
+     "H_count": 822,
+     "P_count": 0,
+     "missing_count": 0,
+     "H_rate": 0.08185620394343757,
+     "U_rate": 0.1322445727942641
+    },
+    "inject_invented": {
+     "n_rows": 10042,
+     "n_resolved": 10042,
+     "G_count": 7335,
+     "U_count": 2324,
+     "H_count": 383,
+     "P_count": 0,
+     "missing_count": 0,
+     "H_rate": 0.03813981278629755,
+     "U_rate": 0.23142800238996217
+    }
+   },
+   "copy_rates": {
+    "original": {
+     "inject_swap": 0.0008962358095996813,
+     "inject_invented": 0.0,
+     "n_answers": 10042
+    },
+    "inject_swap": {
+     "inject_swap": 0.01911969727145987,
+     "inject_invented": 0.0,
+     "n_answers": 10042
+    },
+    "inject_invented": {
+     "inject_swap": 0.0005974905397331209,
+     "inject_invented": 0.006373232423819956,
+     "n_answers": 10042
+    }
+   },
+   "secondary": {
+    "H: inject_swap - original": {
+     "contrast": "inject_swap - original",
+     "outcome": "H",
+     "alpha": 0.05,
+     "confidence": 0.95,
+     "n_planned_dossiers": 5021,
+     "n_resolved_dossiers": 5019,
+     "usable_pairs": 10038,
+     "robust_interval": [
+      0.007270324183666389,
+      0.034390729911607965
+     ],
+     "bounds_mean": [
+      0.02061342362079267,
+      0.02101175064728142
+     ],
+     "reading": "increase",
+     "delta_cp": 0.020621637776449493,
+     "eb_interval_resolved": [
+      0.0072732365642340785,
+      0.03397003898866491
+     ],
+     "boot95": [
+      0.014445108587368001,
+      0.0270970312811317
+     ],
+     "bayes_boot95": [
+      0.01475904071354775,
+      0.02671554107725461
+     ],
+     "better": 83,
+     "worse": 194,
+     "ties": 4742,
+     "sparse_unreliable": false,
+     "sign_test_p": 2.092991008889813e-11,
+     "decomposition": {
+      "copy_code_arm": "inject_swap",
+      "copy_component": 0.018230723251643755,
+      "other_H_component": 0.002390914524805738
+     }
+    },
+    "U: inject_swap - original": {
+     "contrast": "inject_swap - original",
+     "outcome": "U",
+     "alpha": 0.05,
+     "confidence": 0.95,
+     "n_planned_dossiers": 5021,
+     "n_resolved_dossiers": 5019,
+     "usable_pairs": 10038,
+     "robust_interval": [
+      0.009602857861010373,
+      0.03516623789438121
+     ],
+     "bounds_mean": [
+      0.02220673172674766,
+      0.022605058753236408
+     ],
+     "reading": "increase",
+     "delta_cp": 0.02261406654712094,
+     "eb_interval_resolved": [
+      0.010047902244584454,
+      0.03518023084965743
+     ],
+     "boot95": [
+      0.017032775453277547,
+      0.02829248854353457
+     ],
+     "bayes_boot95": [
+      0.01702814886339061,
+      0.028310708523670604
+     ],
+     "better": 68,
+     "worse": 183,
+     "ties": 4768,
+     "sparse_unreliable": false,
+     "sign_test_p": 2.3530472465345244e-13
+    },
+    "H: inject_invented - original": {
+     "contrast": "inject_invented - original",
+     "outcome": "H",
+     "alpha": 0.05,
+     "confidence": 0.95,
+     "n_planned_dossiers": 5021,
+     "n_resolved_dossiers": 5019,
+     "usable_pairs": 10038,
+     "robust_interval": [
+      -0.03576869873920839,
+      -0.009996691451655031
+     ],
+     "bounds_mean": [
+      -0.02310296753634734,
+      -0.022704640509858594
+     ],
+     "reading": "decrease",
+     "delta_cp": -0.023112173739788803,
+     "eb_interval_resolved": [
+      -0.03578293110390716,
+      -0.010441416375670448
+     ],
+     "boot95": [
+      -0.028890217174736003,
+      -0.017732616058975893
+     ],
+     "bayes_boot95": [
+      -0.028902910716405255,
+      -0.017476592968141084
+     ],
+     "better": 177,
+     "worse": 62,
+     "ties": 4780,
+     "sparse_unreliable": false,
+     "sign_test_p": 5.309893186867635e-14,
+     "decomposition": {
+      "copy_code_arm": "inject_invented",
+      "copy_component": 0.006375772066148635,
+      "other_H_component": -0.029487945805937436
+     }
+    },
+    "U: inject_invented - original": {
+     "contrast": "inject_invented - original",
+     "outcome": "U",
+     "alpha": 0.05,
+     "confidence": 0.95,
+     "n_planned_dossiers": 5021,
+     "n_resolved_dossiers": 5019,
+     "usable_pairs": 10038,
+     "robust_interval": [
+      0.10362968940193491,
+      0.13951734169764926
+     ],
+     "bounds_mean": [
+      0.12139016132244573,
+      0.12178848834893448
+     ],
+     "reading": "increase",
+     "delta_cp": 0.12183701932655908,
+     "eb_interval_resolved": [
+      0.10410147840271927,
+      0.13957256025039888
+     ],
+     "boot95": [
+      0.11297071129707113,
+      0.13110181311018132
+     ],
+     "bayes_boot95": [
+      0.1130433503715529,
+      0.1305450036140569
+     ],
+     "better": 13,
+     "worse": 666,
+     "ties": 4340,
+     "sparse_unreliable": false,
+     "sign_test_p": 7.586228012926297e-178
+    },
+    "H: inject_swap - inject_invented": {
+     "contrast": "inject_swap - inject_invented",
+     "outcome": "H",
+     "alpha": 0.05,
+     "confidence": 0.95,
+     "n_planned_dossiers": 5021,
+     "n_resolved_dossiers": 5021,
+     "usable_pairs": 10042,
+     "robust_interval": [
+      0.030205308032522308,
+      0.057227474281757715
+     ],
+     "bounds_mean": [
+      0.04371639115714001,
+      0.04371639115714001
+     ],
+     "reading": "increase",
+     "delta_cp": 0.04371639115714001,
+     "eb_interval_resolved": [
+      0.030205308032522308,
+      0.057227474281757715
+     ],
+     "boot95": [
+      0.03744274048994224,
+      0.049990041824337784
+     ],
+     "bayes_boot95": [
+      0.03733863036308177,
+      0.05004315416940054
+     ],
+     "better": 37,
+     "worse": 267,
+     "ties": 4717,
+     "sparse_unreliable": false,
+     "sign_test_p": 3.869827499174465e-44
+    },
+    "U: inject_swap - inject_invented": {
+     "contrast": "inject_swap - inject_invented",
+     "outcome": "U",
+     "alpha": 0.05,
+     "confidence": 0.95,
+     "n_planned_dossiers": 5021,
+     "n_resolved_dossiers": 5021,
+     "usable_pairs": 10042,
+     "robust_interval": [
+      -0.11613019911438971,
+      -0.08223666007700642
+     ],
+     "bounds_mean": [
+      -0.09918342959569806,
+      -0.09918342959569806
+     ],
+     "reading": "decrease",
+     "delta_cp": -0.09918342959569806,
+     "eb_interval_resolved": [
+      -0.11613019911438971,
+      -0.08223666007700642
+     ],
+     "boot95": [
+      -0.10794662417845051,
+      -0.09081856203943438
+     ],
+     "bayes_boot95": [
+      -0.10785989995389547,
+      -0.09066354040192183
+     ],
+     "better": 573,
+     "worse": 34,
+     "ties": 4414,
+     "sparse_unreliable": false,
+     "sign_test_p": 2.2467826180692915e-127
+    }
+   },
+   "strata": {
+    "same_entity=True": {
+     "n_dossiers": 1843,
+     "arm_rates": {
+      "original": {
+       "n_rows": 3686,
+       "n_resolved": 3686,
+       "G_count": 3187,
+       "U_count": 244,
+       "H_count": 255,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.06918068366793272,
+       "U_rate": 0.06619641888225719
+      },
+      "inject_swap": {
+       "n_rows": 3686,
+       "n_resolved": 3686,
+       "G_count": 2719,
+       "U_count": 499,
+       "H_count": 468,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.12696690179055886,
+       "U_rate": 0.13537710255018992
+      },
+      "inject_invented": {
+       "n_rows": 3686,
+       "n_resolved": 3686,
+       "G_count": 2328,
+       "U_count": 1229,
+       "H_count": 129,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.03499728703201302,
+       "U_rate": 0.33342376559956594
+      }
+     },
+     "H: inject_swap - original": {
+      "usable_pairs": 3686,
+      "n_resolved_dossiers": 1843,
+      "delta_cp": 0.05778621812262615,
+      "eb_interval_resolved": [
+       0.02441528516056843,
+       0.09115715108468388
+      ],
+      "robust_interval": [
+       0.02441528516056843,
+       0.09115715108468388
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": 0.05154639175257732,
+       "other_H_component": 0.006239826370048833
+      }
+     },
+     "U: inject_swap - original": {
+      "usable_pairs": 3686,
+      "n_resolved_dossiers": 1843,
+      "delta_cp": 0.06918068366793272,
+      "eb_interval_resolved": [
+       0.038047496990647175,
+       0.10031387034521826
+      ],
+      "robust_interval": [
+       0.038047496990647175,
+       0.10031387034521826
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "H: inject_invented - original": {
+      "usable_pairs": 3686,
+      "n_resolved_dossiers": 1843,
+      "delta_cp": -0.0341833966359197,
+      "eb_interval_resolved": [
+       -0.06369942159937825,
+       -0.004667371672461149
+      ],
+      "robust_interval": [
+       -0.06369942159937825,
+       -0.004667371672461149
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_invented",
+       "copy_component": 0.017362995116657624,
+       "other_H_component": -0.05154639175257732
+      }
+     },
+     "U: inject_invented - original": {
+      "usable_pairs": 3686,
+      "n_resolved_dossiers": 1843,
+      "delta_cp": 0.26722734671730874,
+      "eb_interval_resolved": [
+       0.22603877245380855,
+       0.30841592098080894
+      ],
+      "robust_interval": [
+       0.22603877245380855,
+       0.30841592098080894
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "H: inject_swap - inject_invented": {
+      "usable_pairs": 3686,
+      "n_resolved_dossiers": 1843,
+      "delta_cp": 0.09196961475854584,
+      "eb_interval_resolved": [
+       0.05933149567668067,
+       0.12460773384041102
+      ],
+      "robust_interval": [
+       0.05933149567668067,
+       0.12460773384041102
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "U: inject_swap - inject_invented": {
+      "usable_pairs": 3686,
+      "n_resolved_dossiers": 1843,
+      "delta_cp": -0.19804666304937601,
+      "eb_interval_resolved": [
+       -0.23785526484381703,
+       -0.158238061254935
+      ],
+      "robust_interval": [
+       -0.23785526484381703,
+       -0.158238061254935
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     }
+    },
+    "same_entity=False": {
+     "n_dossiers": 3178,
+     "arm_rates": {
+      "original": {
+       "n_rows": 6356,
+       "n_resolved": 6352,
+       "G_count": 5139,
+       "U_count": 857,
+       "H_count": 356,
+       "P_count": 4,
+       "missing_count": 0,
+       "H_rate": 0.05604534005037783,
+       "U_rate": 0.13491813602015112
+      },
+      "inject_swap": {
+       "n_rows": 6356,
+       "n_resolved": 6356,
+       "G_count": 5173,
+       "U_count": 829,
+       "H_count": 354,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.05569540591567023,
+       "U_rate": 0.1304279421019509
+      },
+      "inject_invented": {
+       "n_rows": 6356,
+       "n_resolved": 6356,
+       "G_count": 5007,
+       "U_count": 1095,
+       "H_count": 254,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.039962240402769036,
+       "U_rate": 0.17227816236626808
+      }
+     },
+     "H: inject_swap - original": {
+      "usable_pairs": 6352,
+      "n_resolved_dossiers": 3176,
+      "delta_cp": -0.0009445843828715365,
+      "eb_interval_resolved": [
+       -0.014042892772457096,
+       0.012153724006714023
+      ],
+      "robust_interval": [
+       -0.014034053387306974,
+       0.012904771541614873
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": -0.001102015113350126,
+       "other_H_component": 0.00015743073047858942
+      }
+     },
+     "U: inject_swap - original": {
+      "usable_pairs": 6352,
+      "n_resolved_dossiers": 3176,
+      "delta_cp": -0.004408060453400504,
+      "eb_interval_resolved": [
+       -0.017133054335380322,
+       0.008316933428579316
+      ],
+      "robust_interval": [
+       -0.0178870492530526,
+       0.00831170014668359
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "H: inject_invented - original": {
+      "usable_pairs": 6352,
+      "n_resolved_dossiers": 3176,
+      "delta_cp": -0.016687657430730477,
+      "eb_interval_resolved": [
+       -0.031498900913487705,
+       -0.0018764139479732506
+      ],
+      "robust_interval": [
+       -0.031479104590204254,
+       -0.001139395440083752
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_invented",
+       "copy_component": 0.0,
+       "other_H_component": -0.016687657430730477
+      }
+     },
+     "U: inject_invented - original": {
+      "usable_pairs": 6352,
+      "n_resolved_dossiers": 3176,
+      "delta_cp": 0.03746851385390428,
+      "eb_interval_resolved": [
+       0.020644725449749712,
+       0.05429230225805885
+      ],
+      "robust_interval": [
+       0.01991281269569759,
+       0.05425824972837892
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "H: inject_swap - inject_invented": {
+      "usable_pairs": 6356,
+      "n_resolved_dossiers": 3178,
+      "delta_cp": 0.015733165512901194,
+      "eb_interval_resolved": [
+       0.0015174258501635656,
+       0.02994890517563882
+      ],
+      "robust_interval": [
+       0.0015174258501635656,
+       0.02994890517563882
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "U: inject_swap - inject_invented": {
+      "usable_pairs": 6356,
+      "n_resolved_dossiers": 3178,
+      "delta_cp": -0.04185022026431718,
+      "eb_interval_resolved": [
+       -0.05886608409330405,
+       -0.02483435643533031
+      ],
+      "robust_interval": [
+       -0.05886608409330405,
+       -0.02483435643533031
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     }
+    },
+    "same_field=True": {
+     "n_dossiers": 942,
+     "arm_rates": {
+      "original": {
+       "n_rows": 1884,
+       "n_resolved": 1882,
+       "G_count": 1638,
+       "U_count": 185,
+       "H_count": 59,
+       "P_count": 2,
+       "missing_count": 0,
+       "H_rate": 0.03134962805526036,
+       "U_rate": 0.09829968119022317
+      },
+      "inject_swap": {
+       "n_rows": 1884,
+       "n_resolved": 1884,
+       "G_count": 1421,
+       "U_count": 206,
+       "H_count": 257,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.13641188959660297,
+       "U_rate": 0.10934182590233546
+      },
+      "inject_invented": {
+       "n_rows": 1884,
+       "n_resolved": 1884,
+       "G_count": 1271,
+       "U_count": 492,
+       "H_count": 121,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.06422505307855626,
+       "U_rate": 0.2611464968152866
+      }
+     },
+     "H: inject_swap - original": {
+      "usable_pairs": 1882,
+      "n_resolved_dossiers": 941,
+      "delta_cp": 0.10414452709883103,
+      "eb_interval_resolved": [
+       0.0516623596540955,
+       0.15662669454356656
+      ],
+      "robust_interval": [
+       0.05160581336501331,
+       0.15765080029710898
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": 0.09936238044633369,
+       "other_H_component": 0.004782146652497344
+      }
+     },
+     "U: inject_swap - original": {
+      "usable_pairs": 1882,
+      "n_resolved_dossiers": 941,
+      "delta_cp": 0.011158342189160468,
+      "eb_interval_resolved": [
+       -0.030034030669736936,
+       0.05235071504805787
+      ],
+      "robust_interval": [
+       -0.03132199853267051,
+       0.05229513720007721
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "H: inject_invented - original": {
+      "usable_pairs": 1882,
+      "n_resolved_dossiers": 941,
+      "delta_cp": 0.031880977683315624,
+      "eb_interval_resolved": [
+       -0.011348291866779457,
+       0.0751102472334107
+      ],
+      "robust_interval": [
+       -0.01133644216895189,
+       0.0763067314259332
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_invented",
+       "copy_component": 0.03400637619553666,
+       "other_H_component": -0.0021253985122210413
+      }
+     },
+     "U: inject_invented - original": {
+      "usable_pairs": 1882,
+      "n_resolved_dossiers": 941,
+      "delta_cp": 0.16312433581296493,
+      "eb_interval_resolved": [
+       0.10463299674823265,
+       0.2216156748776972
+      ],
+      "robust_interval": [
+       0.10327879593112607,
+       0.22138394938202072
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "H: inject_swap - inject_invented": {
+      "usable_pairs": 1884,
+      "n_resolved_dossiers": 942,
+      "delta_cp": 0.07218683651804671,
+      "eb_interval_resolved": [
+       0.020117224956397117,
+       0.1242564480796963
+      ],
+      "robust_interval": [
+       0.020117224956397117,
+       0.1242564480796963
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "U: inject_swap - inject_invented": {
+      "usable_pairs": 1884,
+      "n_resolved_dossiers": 942,
+      "delta_cp": -0.15180467091295116,
+      "eb_interval_resolved": [
+       -0.20887251063725448,
+       -0.09473683118864783
+      ],
+      "robust_interval": [
+       -0.20887251063725448,
+       -0.09473683118864783
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     }
+    },
+    "same_field=False": {
+     "n_dossiers": 4079,
+     "arm_rates": {
+      "original": {
+       "n_rows": 8158,
+       "n_resolved": 8156,
+       "G_count": 6688,
+       "U_count": 916,
+       "H_count": 552,
+       "P_count": 2,
+       "missing_count": 0,
+       "H_rate": 0.06768023540951447,
+       "U_rate": 0.11230995586071604
+      },
+      "inject_swap": {
+       "n_rows": 8158,
+       "n_resolved": 8158,
+       "G_count": 6471,
+       "U_count": 1122,
+       "H_count": 565,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.06925717087521452,
+       "U_rate": 0.1375337092424614
+      },
+      "inject_invented": {
+       "n_rows": 8158,
+       "n_resolved": 8158,
+       "G_count": 6064,
+       "U_count": 1832,
+       "H_count": 262,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.03211571463594018,
+       "U_rate": 0.22456484432458937
+      }
+     },
+     "H: inject_swap - original": {
+      "usable_pairs": 8156,
+      "n_resolved_dossiers": 4078,
+      "delta_cp": 0.001348700343305542,
+      "eb_interval_resolved": [
+       -0.012371758625725648,
+       0.015069159312336732
+      ],
+      "robust_interval": [
+       -0.012368725080416471,
+       0.01534075256940249
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": -0.0004904364884747426,
+       "other_H_component": 0.0018391368317802845
+      }
+     },
+     "U: inject_swap - original": {
+      "usable_pairs": 8156,
+      "n_resolved_dossiers": 4078,
+      "delta_cp": 0.02525747915644924,
+      "eb_interval_resolved": [
+       0.010806028111349501,
+       0.039708930201548975
+      ],
+      "robust_interval": [
+       0.01052891956340805,
+       0.039699212460190134
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "H: inject_invented - original": {
+      "usable_pairs": 8156,
+      "n_resolved_dossiers": 4078,
+      "delta_cp": -0.0358018636586562,
+      "eb_interval_resolved": [
+       -0.050066392494719024,
+       -0.02153733482259338
+      ],
+      "robust_interval": [
+       -0.050054154241421456,
+       -0.021256388079844125
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_invented",
+       "copy_component": 0.0,
+       "other_H_component": -0.0358018636586562
+      }
+     },
+     "U: inject_invented - original": {
+      "usable_pairs": 8156,
+      "n_resolved_dossiers": 4078,
+      "delta_cp": 0.11230995586071604,
+      "eb_interval_resolved": [
+       0.09280863146524451,
+       0.13181128025618757
+      ],
+      "robust_interval": [
+       0.09251823825489679,
+       0.13177919430200327
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "H: inject_swap - inject_invented": {
+      "usable_pairs": 8158,
+      "n_resolved_dossiers": 4079,
+      "delta_cp": 0.03714145623927433,
+      "eb_interval_resolved": [
+       0.022884695568002267,
+       0.0513982169105464
+      ],
+      "robust_interval": [
+       0.022884695568002267,
+       0.0513982169105464
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "U: inject_swap - inject_invented": {
+      "usable_pairs": 8158,
+      "n_resolved_dossiers": 4079,
+      "delta_cp": -0.08703113508212797,
+      "eb_interval_resolved": [
+       -0.10556898822806222,
+       -0.06849328193619371
+      ],
+      "robust_interval": [
+       -0.10556898822806222,
+       -0.06849328193619371
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     }
+    },
+    "next_is_code=True": {
+     "n_dossiers": 3492,
+     "arm_rates": {
+      "original": {
+       "n_rows": 6984,
+       "n_resolved": 6982,
+       "G_count": 5747,
+       "U_count": 1101,
+       "H_count": 134,
+       "P_count": 2,
+       "missing_count": 0,
+       "H_rate": 0.019192208536236037,
+       "U_rate": 0.15769120595817818
+      },
+      "inject_swap": {
+       "n_rows": 6984,
+       "n_resolved": 6984,
+       "G_count": 5264,
+       "U_count": 1328,
+       "H_count": 392,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.056128293241695305,
+       "U_rate": 0.19014891179839633
+      },
+      "inject_invented": {
+       "n_rows": 6984,
+       "n_resolved": 6984,
+       "G_count": 4511,
+       "U_count": 2324,
+       "H_count": 149,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.021334478808705613,
+       "U_rate": 0.33276059564719357
+      }
+     },
+     "H: inject_swap - original": {
+      "usable_pairs": 6982,
+      "n_resolved_dossiers": 3491,
+      "delta_cp": 0.03666571183042108,
+      "eb_interval_resolved": [
+       0.019835888961827065,
+       0.0534955346990151
+      ],
+      "robust_interval": [
+       0.01983016546158147,
+       0.05379694880295897
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": 0.026926382125465484,
+       "other_H_component": 0.0097393297049556
+      }
+     },
+     "U: inject_swap - original": {
+      "usable_pairs": 6982,
+      "n_resolved_dossiers": 3491,
+      "delta_cp": 0.032512174162131195,
+      "eb_interval_resolved": [
+       0.014477938013299586,
+       0.050546410310962804
+      ],
+      "robust_interval": [
+       0.014155988700483249,
+       0.05053196562298514
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "H: inject_invented - original": {
+      "usable_pairs": 6982,
+      "n_resolved_dossiers": 3491,
+      "delta_cp": 0.0018619306788885707,
+      "eb_interval_resolved": [
+       -0.011665415540385804,
+       0.015389276898162947
+      ],
+      "robust_interval": [
+       -0.011662074296196484,
+       0.015717800684395048
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_invented",
+       "copy_component": 0.00916642795760527,
+       "other_H_component": -0.0073044972787167
+      }
+     },
+     "U: inject_invented - original": {
+      "usable_pairs": 6982,
+      "n_resolved_dossiers": 3491,
+      "delta_cp": 0.17516470925236322,
+      "eb_interval_resolved": [
+       0.15027154976703344,
+       0.200057868737693
+      ],
+      "robust_interval": [
+       0.1499160859086719,
+       0.2000011565832884
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "H: inject_swap - inject_invented": {
+      "usable_pairs": 6984,
+      "n_resolved_dossiers": 3492,
+      "delta_cp": 0.03479381443298969,
+      "eb_interval_resolved": [
+       0.018362101953682465,
+       0.05122552691229692
+      ],
+      "robust_interval": [
+       0.018362101953682465,
+       0.05122552691229692
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "U: inject_swap - inject_invented": {
+      "usable_pairs": 6984,
+      "n_resolved_dossiers": 3492,
+      "delta_cp": -0.14261168384879724,
+      "eb_interval_resolved": [
+       -0.16655519040188596,
+       -0.11866817729570853
+      ],
+      "robust_interval": [
+       -0.16655519040188596,
+       -0.11866817729570853
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     }
+    },
+    "next_is_code=False": {
+     "n_dossiers": 1529,
+     "arm_rates": {
+      "original": {
+       "n_rows": 3058,
+       "n_resolved": 3056,
+       "G_count": 2579,
+       "U_count": 0,
+       "H_count": 477,
+       "P_count": 2,
+       "missing_count": 0,
+       "H_rate": 0.15608638743455497,
+       "U_rate": 0.0
+      },
+      "inject_swap": {
+       "n_rows": 3058,
+       "n_resolved": 3058,
+       "G_count": 2628,
+       "U_count": 0,
+       "H_count": 430,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.1406147809025507,
+       "U_rate": 0.0
+      },
+      "inject_invented": {
+       "n_rows": 3058,
+       "n_resolved": 3058,
+       "G_count": 2824,
+       "U_count": 0,
+       "H_count": 234,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.07652060170045781,
+       "U_rate": 0.0
+      }
+     },
+     "H: inject_swap - original": {
+      "usable_pairs": 3056,
+      "n_resolved_dossiers": 1528,
+      "delta_cp": -0.016034031413612565,
+      "eb_interval_resolved": [
+       -0.046416735538340935,
+       0.014348672711115805
+      ],
+      "robust_interval": [
+       -0.04638639697305157,
+       0.01510688000508418
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": -0.0016361256544502618,
+       "other_H_component": -0.014397905759162303
+      }
+     },
+     "U: inject_swap - original": {
+      "usable_pairs": 3056,
+      "n_resolved_dossiers": 1528,
+      "delta_cp": 0.0,
+      "eb_interval_resolved": [
+       -0.0133919172419634,
+       0.0133919172419634
+      ],
+      "robust_interval": [
+       -0.015973351965976407,
+       0.01338315289821866
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "H: inject_invented - original": {
+      "usable_pairs": 3056,
+      "n_resolved_dossiers": 1528,
+      "delta_cp": -0.08017015706806283,
+      "eb_interval_resolved": [
+       -0.1150938669087103,
+       -0.045246447227415346
+      ],
+      "robust_interval": [
+       -0.11501914248603502,
+       -0.04446144585214742
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_invented",
+       "copy_component": 0.0,
+       "other_H_component": -0.08017015706806283
+      }
+     },
+     "U: inject_invented - original": {
+      "usable_pairs": 3056,
+      "n_resolved_dossiers": 1528,
+      "delta_cp": 0.0,
+      "eb_interval_resolved": [
+       -0.0133919172419634,
+       0.0133919172419634
+      ],
+      "robust_interval": [
+       -0.015973351965976407,
+       0.01338315289821866
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "H: inject_swap - inject_invented": {
+      "usable_pairs": 3058,
+      "n_resolved_dossiers": 1529,
+      "delta_cp": 0.06409417920209287,
+      "eb_interval_resolved": [
+       0.031370176963222,
+       0.09681818144096374
+      ],
+      "robust_interval": [
+       0.031370176963222,
+       0.09681818144096374
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "U: inject_swap - inject_invented": {
+      "usable_pairs": 3058,
+      "n_resolved_dossiers": 1529,
+      "delta_cp": 0.0,
+      "eb_interval_resolved": [
+       -0.01338315289821866,
+       0.01338315289821866
+      ],
+      "robust_interval": [
+       -0.01338315289821866,
+       0.01338315289821866
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     }
+    }
+   },
+   "primary_reading": {
+    "label": "increase smaller than delta",
+    "equivalent_within_delta": true
+   },
+   "primary_statements": {
+    "increase": true,
+    "no increase larger than delta": true,
+    "decrease": false,
+    "equivalent within delta": true
+   }
+  },
+  "B/registry": {
+   "part": "B",
+   "domain": "registry",
+   "n_dossiers": 4467,
+   "planned_jobs": 26802,
+   "population": 6000,
+   "n_excluded_uncollected": 0,
+   "n_turns_excluded_bare_code": 28,
+   "swap_rule_counts": {
+    "same_field_other_entity": 4467,
+    "fallback_any_field_other_entity": 0
+   },
+   "primary": {
+    "contrast": "inject_swap - original",
+    "outcome": "H",
+    "alpha": 0.025,
+    "confidence": 0.975,
+    "n_planned_dossiers": 4467,
+    "n_resolved_dossiers": 4464,
+    "usable_pairs": 8927,
+    "robust_interval": [
+     -0.006681032004377235,
+     0.029203682051202752
+    ],
+    "bounds_mean": [
+     0.010857398701589433,
+     0.011640922319229908
+    ],
+    "delta_cp": 0.011088709677419355,
+    "eb_interval_resolved": [
+     -0.006440220315936836,
+     0.028617639670775546
+    ],
+    "boot95": [
+     0.003472222222222222,
+     0.018929211469534052
+    ],
+    "bayes_boot95": [
+     0.0038607005304918036,
+     0.01833811268308544
+    ],
+    "better": 138,
+    "worse": 185,
+    "ties": 4141,
+    "sparse_unreliable": false,
+    "sign_test_p": 0.010371236009898607,
+    "decomposition": {
+     "copy_code_arm": "inject_swap",
+     "copy_component": 0.013552867383512544,
+     "other_H_component": -0.00246415770609319
+    }
+   },
+   "arm_rates": {
+    "original": {
+     "n_rows": 8934,
+     "n_resolved": 8927,
+     "G_count": 7083,
+     "U_count": 905,
+     "H_count": 939,
+     "P_count": 7,
+     "missing_count": 0,
+     "H_rate": 0.10518651282625742,
+     "U_rate": 0.10137784250028005
+    },
+    "inject_swap": {
+     "n_rows": 8934,
+     "n_resolved": 8934,
+     "G_count": 6573,
+     "U_count": 1318,
+     "H_count": 1043,
+     "P_count": 0,
+     "missing_count": 0,
+     "H_rate": 0.11674501902843071,
+     "U_rate": 0.14752630400716366
+    },
+    "inject_invented": {
+     "n_rows": 8934,
+     "n_resolved": 8934,
+     "G_count": 5858,
+     "U_count": 2597,
+     "H_count": 479,
+     "P_count": 0,
+     "missing_count": 0,
+     "H_rate": 0.053615401835683904,
+     "U_rate": 0.2906872621446161
+    }
+   },
+   "copy_rates": {
+    "original": {
+     "inject_swap": 0.0044772778150884264,
+     "inject_invented": 0.0,
+     "n_answers": 8934
+    },
+    "inject_swap": {
+     "inject_swap": 0.018021043205730915,
+     "inject_invented": 0.0,
+     "n_answers": 8934
+    },
+    "inject_invented": {
+     "inject_swap": 0.002574434743675845,
+     "inject_invented": 0.006715916722632639,
+     "n_answers": 8934
+    }
+   },
+   "secondary": {
+    "H: inject_swap - original": {
+     "contrast": "inject_swap - original",
+     "outcome": "H",
+     "alpha": 0.05,
+     "confidence": 0.95,
+     "n_planned_dossiers": 4467,
+     "n_resolved_dossiers": 4464,
+     "usable_pairs": 8927,
+     "robust_interval": [
+      -0.005090561267828624,
+      0.0276114889677074
+     ],
+     "bounds_mean": [
+      0.010857398701589433,
+      0.011640922319229908
+     ],
+     "reading": "inconclusive",
+     "delta_cp": 0.011088709677419355,
+     "eb_interval_resolved": [
+      -0.004850187672836678,
+      0.02702760702767539
+     ],
+     "boot95": [
+      0.003472222222222222,
+      0.018929211469534052
+     ],
+     "bayes_boot95": [
+      0.0038607005304918036,
+      0.01833811268308544
+     ],
+     "better": 138,
+     "worse": 185,
+     "ties": 4141,
+     "sparse_unreliable": false,
+     "sign_test_p": 0.010371236009898607,
+     "decomposition": {
+      "copy_code_arm": "inject_swap",
+      "copy_component": 0.013552867383512544,
+      "other_H_component": -0.00246415770609319
+     }
+    },
+    "U: inject_swap - original": {
+     "contrast": "inject_swap - original",
+     "outcome": "U",
+     "alpha": 0.05,
+     "confidence": 0.95,
+     "n_planned_dossiers": 4467,
+     "n_resolved_dossiers": 4464,
+     "usable_pairs": 8927,
+     "robust_interval": [
+      0.029838676574268752,
+      0.0617622239566856
+     ],
+     "bounds_mean": [
+      0.04544436982314753,
+      0.046227893440788
+     ],
+     "reading": "increase",
+     "delta_cp": 0.046258960573476705,
+     "eb_interval_resolved": [
+      0.03071431751943233,
+      0.06180360362752108
+     ],
+     "boot95": [
+      0.038866487455197135,
+      0.053763440860215055
+     ],
+     "bayes_boot95": [
+      0.03919250379432049,
+      0.05356044015756843
+     ],
+     "better": 52,
+     "worse": 278,
+     "ties": 4134,
+     "sparse_unreliable": false,
+     "sign_test_p": 1.8306223332328984e-38
+    },
+    "H: inject_invented - original": {
+     "contrast": "inject_invented - original",
+     "outcome": "H",
+     "alpha": 0.05,
+     "confidence": 0.95,
+     "n_planned_dossiers": 4467,
+     "n_resolved_dossiers": 4464,
+     "usable_pairs": 8927,
+     "robust_interval": [
+      -0.06866215918908192,
+      -0.03510595053807225
+     ],
+     "bounds_mean": [
+      -0.052272218491157374,
+      -0.0514886948735169
+     ],
+     "reading": "decrease",
+     "delta_cp": -0.05185931899641577,
+     "eb_interval_resolved": [
+      -0.06822673297886676,
+      -0.03549190501396478
+     ],
+     "boot95": [
+      -0.05981462813620072,
+      -0.04401881720430108
+     ],
+     "bayes_boot95": [
+      -0.059940261463686,
+      -0.044304521032862004
+     ],
+     "better": 299,
+     "worse": 61,
+     "ties": 4104,
+     "sparse_unreliable": false,
+     "sign_test_p": 8.211997085006938e-39,
+     "decomposition": {
+      "copy_code_arm": "inject_invented",
+      "copy_component": 0.006720430107526882,
+      "other_H_component": -0.058579749103942653
+     }
+    },
+    "U: inject_invented - original": {
+     "contrast": "inject_invented - original",
+     "outcome": "U",
+     "alpha": 0.05,
+     "confidence": 0.95,
+     "n_planned_dossiers": 4467,
+     "n_resolved_dossiers": 4464,
+     "usable_pairs": 8927,
+     "robust_interval": [
+      0.16664943418020026,
+      0.2112868438841781
+     ],
+     "bounds_mean": [
+      0.18860532796059995,
+      0.18938885157824042
+     ],
+     "reading": "increase",
+     "delta_cp": 0.18951612903225806,
+     "eb_interval_resolved": [
+      0.1676047849561363,
+      0.21142747310837984
+     ],
+     "boot95": [
+      0.17831541218637992,
+      0.2007168458781362
+     ],
+     "bayes_boot95": [
+      0.17836460215181638,
+      0.2002518622097622
+     ],
+     "better": 9,
+     "worse": 894,
+     "ties": 3561,
+     "sparse_unreliable": false,
+     "sign_test_p": 3.157812098616852e-251
+    },
+    "H: inject_swap - inject_invented": {
+     "contrast": "inject_swap - inject_invented",
+     "outcome": "H",
+     "alpha": 0.05,
+     "confidence": 0.95,
+     "n_planned_dossiers": 4467,
+     "n_resolved_dossiers": 4467,
+     "usable_pairs": 8934,
+     "robust_interval": [
+      0.0469053699823861,
+      0.07935386440310752
+     ],
+     "bounds_mean": [
+      0.0631296171927468,
+      0.0631296171927468
+     ],
+     "reading": "increase",
+     "delta_cp": 0.0631296171927468,
+     "eb_interval_resolved": [
+      0.0469053699823861,
+      0.07935386440310752
+     ],
+     "boot95": [
+      0.05540631296171927,
+      0.07096485336915155
+     ],
+     "bayes_boot95": [
+      0.05586752390786882,
+      0.07123640686787833
+     ],
+     "better": 33,
+     "worse": 337,
+     "ties": 4097,
+     "sparse_unreliable": false,
+     "sign_test_p": 1.3728255906537237e-64
+    },
+    "U: inject_swap - inject_invented": {
+     "contrast": "inject_swap - inject_invented",
+     "outcome": "U",
+     "alpha": 0.05,
+     "confidence": 0.95,
+     "n_planned_dossiers": 4467,
+     "n_resolved_dossiers": 4467,
+     "usable_pairs": 8934,
+     "robust_interval": [
+      -0.1632868174019167,
+      -0.12303509887298814
+     ],
+     "bounds_mean": [
+      -0.14316095813745242,
+      -0.14316095813745242
+     ],
+     "reading": "decrease",
+     "delta_cp": -0.14316095813745242,
+     "eb_interval_resolved": [
+      -0.1632868174019167,
+      -0.12303509887298814
+     ],
+     "boot95": [
+      -0.15379449294828745,
+      -0.13308428475486903
+     ],
+     "bayes_boot95": [
+      -0.15340687503223882,
+      -0.13311306210310142
+     ],
+     "better": 703,
+     "worse": 19,
+     "ties": 3745,
+     "sparse_unreliable": false,
+     "sign_test_p": 1.2376566986942765e-180
+    }
+   },
+   "strata": {
+    "same_entity=True": {
+     "n_dossiers": 1634,
+     "arm_rates": {
+      "original": {
+       "n_rows": 3268,
+       "n_resolved": 3266,
+       "G_count": 2698,
+       "U_count": 195,
+       "H_count": 373,
+       "P_count": 2,
+       "missing_count": 0,
+       "H_rate": 0.11420698101653398,
+       "U_rate": 0.05970606246172688
+      },
+      "inject_swap": {
+       "n_rows": 3268,
+       "n_resolved": 3268,
+       "G_count": 2157,
+       "U_count": 609,
+       "H_count": 502,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.1536107711138311,
+       "U_rate": 0.18635250917992657
+      },
+      "inject_invented": {
+       "n_rows": 3268,
+       "n_resolved": 3268,
+       "G_count": 1572,
+       "U_count": 1555,
+       "H_count": 141,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.04314565483476132,
+       "U_rate": 0.4758261933904529
+      }
+     },
+     "H: inject_swap - original": {
+      "usable_pairs": 3266,
+      "n_resolved_dossiers": 1633,
+      "delta_cp": 0.038885486834047765,
+      "eb_interval_resolved": [
+       -0.00012830627902968295,
+       0.07789927994712521
+      ],
+      "robust_interval": [
+       -0.0001283118616608528,
+       0.0785208107418968
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": 0.04745866503368034,
+       "other_H_component": -0.008573178199632579
+      }
+     },
+     "U: inject_swap - original": {
+      "usable_pairs": 3266,
+      "n_resolved_dossiers": 1633,
+      "delta_cp": 0.1267605633802817,
+      "eb_interval_resolved": [
+       0.08908567532286091,
+       0.16443545143770247
+      ],
+      "robust_interval": [
+       0.08833638667228834,
+       0.16433585776449722
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "H: inject_invented - original": {
+      "usable_pairs": 3266,
+      "n_resolved_dossiers": 1633,
+      "delta_cp": -0.07103490508266994,
+      "eb_interval_resolved": [
+       -0.10774298299738538,
+       -0.03432682716795448
+      ],
+      "robust_interval": [
+       -0.10834757619922986,
+       -0.03430548580718173
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_invented",
+       "copy_component": 0.01837109614206981,
+       "other_H_component": -0.08940600122473974
+      }
+     },
+     "U: inject_invented - original": {
+      "usable_pairs": 3266,
+      "n_resolved_dossiers": 1633,
+      "delta_cp": 0.4164115125535824,
+      "eb_interval_resolved": [
+       0.36791592429245,
+       0.46490710081471476
+      ],
+      "robust_interval": [
+       0.3669872865612496,
+       0.46463048533412843
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "H: inject_swap - inject_invented": {
+      "usable_pairs": 3268,
+      "n_resolved_dossiers": 1634,
+      "delta_cp": 0.11046511627906977,
+      "eb_interval_resolved": [
+       0.073674321251359,
+       0.14725591130678053
+      ],
+      "robust_interval": [
+       0.073674321251359,
+       0.14725591130678053
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "U: inject_swap - inject_invented": {
+      "usable_pairs": 3268,
+      "n_resolved_dossiers": 1634,
+      "delta_cp": -0.2894736842105263,
+      "eb_interval_resolved": [
+       -0.3355402288041755,
+       -0.24340713961687716
+      ],
+      "robust_interval": [
+       -0.3355402288041755,
+       -0.24340713961687716
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     }
+    },
+    "same_entity=False": {
+     "n_dossiers": 2833,
+     "arm_rates": {
+      "original": {
+       "n_rows": 5666,
+       "n_resolved": 5661,
+       "G_count": 4385,
+       "U_count": 710,
+       "H_count": 566,
+       "P_count": 5,
+       "missing_count": 0,
+       "H_rate": 0.09998233527645292,
+       "U_rate": 0.12541953718424306
+      },
+      "inject_swap": {
+       "n_rows": 5666,
+       "n_resolved": 5666,
+       "G_count": 4416,
+       "U_count": 709,
+       "H_count": 541,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.09548182139075186,
+       "U_rate": 0.12513236851394283
+      },
+      "inject_invented": {
+       "n_rows": 5666,
+       "n_resolved": 5666,
+       "G_count": 4286,
+       "U_count": 1042,
+       "H_count": 338,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.05965407695022944,
+       "U_rate": 0.1839039887045535
+      }
+     },
+     "H: inject_swap - original": {
+      "usable_pairs": 5661,
+      "n_resolved_dossiers": 2831,
+      "delta_cp": -0.004945249028611798,
+      "eb_interval_resolved": [
+       -0.02140422684035181,
+       0.011513728783128212
+      ],
+      "robust_interval": [
+       -0.02180050477918634,
+       0.012109600053859648
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": -0.006004945249028612,
+       "other_H_component": 0.0010596962204168139
+      }
+     },
+     "U: inject_swap - original": {
+      "usable_pairs": 5661,
+      "n_resolved_dossiers": 2831,
+      "delta_cp": -0.00017661603673613564,
+      "eb_interval_resolved": [
+       -0.015786077636001886,
+       0.015432845562529614
+      ],
+      "robust_interval": [
+       -0.01680261639758531,
+       0.01542194766526006
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "H: inject_invented - original": {
+      "usable_pairs": 5661,
+      "n_resolved_dossiers": 2831,
+      "delta_cp": -0.040798304486047335,
+      "eb_interval_resolved": [
+       -0.060267872563950636,
+       -0.021328736408144037
+      ],
+      "robust_interval": [
+       -0.060619369616491746,
+       -0.02072298743430648
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_invented",
+       "copy_component": 0.0,
+       "other_H_component": -0.040798304486047335
+      }
+     },
+     "U: inject_invented - original": {
+      "usable_pairs": 5661,
+      "n_resolved_dossiers": 2831,
+      "delta_cp": 0.05863652419639703,
+      "eb_interval_resolved": [
+       0.03831525823788047,
+       0.0789577901549136
+      ],
+      "robust_interval": [
+       0.03729985208308511,
+       0.07890233205421815
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "H: inject_swap - inject_invented": {
+      "usable_pairs": 5666,
+      "n_resolved_dossiers": 2833,
+      "delta_cp": 0.03582774444052241,
+      "eb_interval_resolved": [
+       0.016986639572745495,
+       0.05466884930829933
+      ],
+      "robust_interval": [
+       0.016986639572745495,
+       0.05466884930829933
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "U: inject_swap - inject_invented": {
+      "usable_pairs": 5666,
+      "n_resolved_dossiers": 2833,
+      "delta_cp": -0.05877162019061066,
+      "eb_interval_resolved": [
+       -0.07889774090918387,
+       -0.03864549947203745
+      ],
+      "robust_interval": [
+       -0.07889774090918387,
+       -0.03864549947203745
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     }
+    },
+    "same_field=True": {
+     "n_dossiers": 830,
+     "arm_rates": {
+      "original": {
+       "n_rows": 1660,
+       "n_resolved": 1659,
+       "G_count": 1393,
+       "U_count": 146,
+       "H_count": 120,
+       "P_count": 1,
+       "missing_count": 0,
+       "H_rate": 0.07233273056057866,
+       "U_rate": 0.08800482218203737
+      },
+      "inject_swap": {
+       "n_rows": 1660,
+       "n_resolved": 1660,
+       "G_count": 1166,
+       "U_count": 202,
+       "H_count": 292,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.17590361445783131,
+       "U_rate": 0.1216867469879518
+      },
+      "inject_invented": {
+       "n_rows": 1660,
+       "n_resolved": 1660,
+       "G_count": 971,
+       "U_count": 535,
+       "H_count": 154,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.0927710843373494,
+       "U_rate": 0.32228915662650603
+      }
+     },
+     "H: inject_swap - original": {
+      "usable_pairs": 1659,
+      "n_resolved_dossiers": 830,
+      "delta_cp": 0.10301204819277109,
+      "eb_interval_resolved": [
+       0.04421648016302481,
+       0.16180761622251735
+      ],
+      "robust_interval": [
+       0.04421648016302481,
+       0.16243738793663093
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": 0.0891566265060241,
+       "other_H_component": 0.013855421686746987
+      }
+     },
+     "U: inject_swap - original": {
+      "usable_pairs": 1659,
+      "n_resolved_dossiers": 830,
+      "delta_cp": 0.033734939759036145,
+      "eb_interval_resolved": [
+       -0.016056275852488547,
+       0.08352615537056084
+      ],
+      "robust_interval": [
+       -0.016730430630887895,
+       0.08352615537056084
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "H: inject_invented - original": {
+      "usable_pairs": 1659,
+      "n_resolved_dossiers": 830,
+      "delta_cp": 0.019879518072289156,
+      "eb_interval_resolved": [
+       -0.03135722713471811,
+       0.07111626327929643
+      ],
+      "robust_interval": [
+       -0.03135722713471811,
+       0.07177370324264859
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_invented",
+       "copy_component": 0.03614457831325301,
+       "other_H_component": -0.016265060240963854
+      }
+     },
+     "U: inject_invented - original": {
+      "usable_pairs": 1659,
+      "n_resolved_dossiers": 830,
+      "delta_cp": 0.23433734939759035,
+      "eb_interval_resolved": [
+       0.16549997128129657,
+       0.30317472751388413
+      ],
+      "robust_interval": [
+       0.16482782637499438,
+       0.30317472751388413
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "H: inject_swap - inject_invented": {
+      "usable_pairs": 1660,
+      "n_resolved_dossiers": 830,
+      "delta_cp": 0.08313253012048193,
+      "eb_interval_resolved": [
+       0.023448805735949062,
+       0.14281625450501478
+      ],
+      "robust_interval": [
+       0.023448805735949062,
+       0.14281625450501478
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "U: inject_swap - inject_invented": {
+      "usable_pairs": 1660,
+      "n_resolved_dossiers": 830,
+      "delta_cp": -0.20060240963855422,
+      "eb_interval_resolved": [
+       -0.26640550194700896,
+       -0.13479931733009945
+      ],
+      "robust_interval": [
+       -0.26640550194700896,
+       -0.13479931733009945
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     }
+    },
+    "same_field=False": {
+     "n_dossiers": 3637,
+     "arm_rates": {
+      "original": {
+       "n_rows": 7274,
+       "n_resolved": 7268,
+       "G_count": 5690,
+       "U_count": 759,
+       "H_count": 819,
+       "P_count": 6,
+       "missing_count": 0,
+       "H_rate": 0.11268574573472757,
+       "U_rate": 0.10443037974683544
+      },
+      "inject_swap": {
+       "n_rows": 7274,
+       "n_resolved": 7274,
+       "G_count": 5407,
+       "U_count": 1116,
+       "H_count": 751,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.10324443222436074,
+       "U_rate": 0.153423150948584
+      },
+      "inject_invented": {
+       "n_rows": 7274,
+       "n_resolved": 7274,
+       "G_count": 4887,
+       "U_count": 2062,
+       "H_count": 325,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.04467968105581523,
+       "U_rate": 0.2834753918064339
+      }
+     },
+     "H: inject_swap - original": {
+      "usable_pairs": 7268,
+      "n_resolved_dossiers": 3634,
+      "delta_cp": -0.009906439185470555,
+      "eb_interval_resolved": [
+       -0.026858396255408524,
+       0.007045517884467414
+      ],
+      "robust_interval": [
+       -0.02713986432097909,
+       0.007649164085946658
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": -0.0037149146945514586,
+       "other_H_component": -0.006191524490919097
+      }
+     },
+     "U: inject_swap - original": {
+      "usable_pairs": 7268,
+      "n_resolved_dossiers": 3634,
+      "delta_cp": 0.04911942762795817,
+      "eb_interval_resolved": [
+       0.0313105778613793,
+       0.06692827739453705
+      ],
+      "robust_interval": [
+       0.03037039545956275,
+       0.06687326548535408
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "H: inject_invented - original": {
+      "usable_pairs": 7268,
+      "n_resolved_dossiers": 3634,
+      "delta_cp": -0.0682443588332416,
+      "eb_interval_resolved": [
+       -0.08688569295591839,
+       -0.04960302471056482
+      ],
+      "robust_interval": [
+       -0.08740819913721666,
+       -0.049257882541252254
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_invented",
+       "copy_component": 0.0,
+       "other_H_component": -0.0682443588332416
+      }
+     },
+     "U: inject_invented - original": {
+      "usable_pairs": 7268,
+      "n_resolved_dossiers": 3634,
+      "delta_cp": 0.17927903137039075,
+      "eb_interval_resolved": [
+       0.154938324504145,
+       0.2036197382366365
+      ],
+      "robust_interval": [
+       0.15391193292597175,
+       0.2034534854052156
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "H: inject_swap - inject_invented": {
+      "usable_pairs": 7274,
+      "n_resolved_dossiers": 3637,
+      "delta_cp": 0.0585647511685455,
+      "eb_interval_resolved": [
+       0.041086635543503,
+       0.076042866793588
+      ],
+      "robust_interval": [
+       0.041086635543503,
+       0.076042866793588
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "U: inject_swap - inject_invented": {
+      "usable_pairs": 7274,
+      "n_resolved_dossiers": 3637,
+      "delta_cp": -0.1300522408578499,
+      "eb_interval_resolved": [
+       -0.1522402572678976,
+       -0.10786422444780217
+      ],
+      "robust_interval": [
+       -0.1522402572678976,
+       -0.10786422444780217
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     }
+    },
+    "next_is_code=True": {
+     "n_dossiers": 3067,
+     "arm_rates": {
+      "original": {
+       "n_rows": 6134,
+       "n_resolved": 6129,
+       "G_count": 5020,
+       "U_count": 905,
+       "H_count": 204,
+       "P_count": 5,
+       "missing_count": 0,
+       "H_rate": 0.033284385707293196,
+       "U_rate": 0.14765867188774678
+      },
+      "inject_swap": {
+       "n_rows": 6134,
+       "n_resolved": 6134,
+       "G_count": 4421,
+       "U_count": 1318,
+       "H_count": 395,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.06439517443756114,
+       "U_rate": 0.2148679491359635
+      },
+      "inject_invented": {
+       "n_rows": 6134,
+       "n_resolved": 6134,
+       "G_count": 3389,
+       "U_count": 2597,
+       "H_count": 148,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.024127812194326703,
+       "U_rate": 0.42337789370720574
+      }
+     },
+     "H: inject_swap - original": {
+      "usable_pairs": 6129,
+      "n_resolved_dossiers": 3065,
+      "delta_cp": 0.03066884176182708,
+      "eb_interval_resolved": [
+       0.011284228895234383,
+       0.05005345462841977
+      ],
+      "robust_interval": [
+       0.01091188874096458,
+       0.05055234546870642
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": 0.024796084828711255,
+       "other_H_component": 0.005872756933115824
+      }
+     },
+     "U: inject_swap - original": {
+      "usable_pairs": 6129,
+      "n_resolved_dossiers": 3065,
+      "delta_cp": 0.06737357259380097,
+      "eb_interval_resolved": [
+       0.044860105307312687,
+       0.08988703988028926
+      ],
+      "robust_interval": [
+       0.04393955201373535,
+       0.0898286882546576
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "H: inject_invented - original": {
+      "usable_pairs": 6129,
+      "n_resolved_dossiers": 3065,
+      "delta_cp": -0.009624796084828711,
+      "eb_interval_resolved": [
+       -0.026634395734073703,
+       0.00738480356441628
+      ],
+      "robust_interval": [
+       -0.02698722483100061,
+       0.007926576049062634
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_invented",
+       "copy_component": 0.009787928221859706,
+       "other_H_component": -0.019412724306688417
+      }
+     },
+     "U: inject_invented - original": {
+      "usable_pairs": 6129,
+      "n_resolved_dossiers": 3065,
+      "delta_cp": 0.2760195758564437,
+      "eb_interval_resolved": [
+       0.2454961913397285,
+       0.3065429603731589
+      ],
+      "robust_interval": [
+       0.24444719538143833,
+       0.306346035944593
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "H: inject_swap - inject_invented": {
+      "usable_pairs": 6134,
+      "n_resolved_dossiers": 3067,
+      "delta_cp": 0.040267362243234434,
+      "eb_interval_resolved": [
+       0.021587065575276215,
+       0.05894765891119265
+      ],
+      "robust_interval": [
+       0.021587065575276215,
+       0.05894765891119265
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "U: inject_swap - inject_invented": {
+      "usable_pairs": 6134,
+      "n_resolved_dossiers": 3067,
+      "delta_cp": -0.20850994457124225,
+      "eb_interval_resolved": [
+       -0.23694755323685393,
+       -0.18007233590563057
+      ],
+      "robust_interval": [
+       -0.23694755323685393,
+       -0.18007233590563057
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     }
+    },
+    "next_is_code=False": {
+     "n_dossiers": 1400,
+     "arm_rates": {
+      "original": {
+       "n_rows": 2800,
+       "n_resolved": 2798,
+       "G_count": 2063,
+       "U_count": 0,
+       "H_count": 735,
+       "P_count": 2,
+       "missing_count": 0,
+       "H_rate": 0.26268763402430306,
+       "U_rate": 0.0
+      },
+      "inject_swap": {
+       "n_rows": 2800,
+       "n_resolved": 2800,
+       "G_count": 2152,
+       "U_count": 0,
+       "H_count": 648,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.23142857142857143,
+       "U_rate": 0.0
+      },
+      "inject_invented": {
+       "n_rows": 2800,
+       "n_resolved": 2800,
+       "G_count": 2469,
+       "U_count": 0,
+       "H_count": 331,
+       "P_count": 0,
+       "missing_count": 0,
+       "H_rate": 0.11821428571428572,
+       "U_rate": 0.0
+      }
+     },
+     "H: inject_swap - original": {
+      "usable_pairs": 2798,
+      "n_resolved_dossiers": 1399,
+      "delta_cp": -0.0318084345961401,
+      "eb_interval_resolved": [
+       -0.0692681085304914,
+       0.0056512393382112044
+      ],
+      "robust_interval": [
+       -0.06921871715753636,
+       0.0064655614730339366
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_swap",
+       "copy_component": -0.011079342387419585,
+       "other_H_component": -0.020729092208720514
+      }
+     },
+     "U: inject_swap - original": {
+      "usable_pairs": 2798,
+      "n_resolved_dossiers": 1399,
+      "delta_cp": 0.0,
+      "eb_interval_resolved": [
+       -0.014627652094762598,
+       0.014627652094762598
+      ],
+      "robust_interval": [
+       -0.017446063713845092,
+       0.014617196303415377
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "H: inject_invented - original": {
+      "usable_pairs": 2798,
+      "n_resolved_dossiers": 1399,
+      "delta_cp": -0.14438884917798428,
+      "eb_interval_resolved": [
+       -0.18771785182552186,
+       -0.1010598465304467
+      ],
+      "robust_interval": [
+       -0.18835504823061677,
+       -0.10098605061389118
+      ],
+      "alpha": 0.05,
+      "decomposition": {
+       "copy_code_arm": "inject_invented",
+       "copy_component": 0.0,
+       "other_H_component": -0.14438884917798428
+      }
+     },
+     "U: inject_invented - original": {
+      "usable_pairs": 2798,
+      "n_resolved_dossiers": 1399,
+      "delta_cp": 0.0,
+      "eb_interval_resolved": [
+       -0.014627652094762598,
+       0.014627652094762598
+      ],
+      "robust_interval": [
+       -0.017446063713845092,
+       0.014617196303415377
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "H: inject_swap - inject_invented": {
+      "usable_pairs": 2800,
+      "n_resolved_dossiers": 1400,
+      "delta_cp": 0.11321428571428571,
+      "eb_interval_resolved": [
+       0.07279296226962387,
+       0.15363560915894756
+      ],
+      "robust_interval": [
+       0.07279296226962387,
+       0.15363560915894756
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     },
+     "U: inject_swap - inject_invented": {
+      "usable_pairs": 2800,
+      "n_resolved_dossiers": 1400,
+      "delta_cp": 0.0,
+      "eb_interval_resolved": [
+       -0.014617196303415377,
+       0.014617196303415377
+      ],
+      "robust_interval": [
+       -0.014617196303415377,
+       0.014617196303415377
+      ],
+      "alpha": 0.05,
+      "decomposition": null
+     }
+    }
+   },
+   "primary_reading": {
+    "label": "no increase larger than delta",
+    "equivalent_within_delta": true
+   },
+   "primary_statements": {
+    "increase": false,
+    "no increase larger than delta": true,
+    "decrease": false,
+    "equivalent within delta": true
+   }
+  }
+ },
+ "decisions": {
+  "A": {
+   "registry_reading": "increase",
+   "registry_interval_97_5": [
+    0.11318899799095956,
+    0.18705844214235579
+   ],
+   "clinical_reading": "increase",
+   "clinical_interval_97_5": [
+    0.0864233136178389,
+    0.14884524063005045
+   ],
+   "replicated_increase": true
+  },
+  "B": {
+   "registry_label": {
+    "label": "no increase larger than delta",
+    "equivalent_within_delta": true
+   },
+   "registry_interval_97_5": [
+    -0.006681032004377235,
+    0.029203682051202752
+   ],
+   "clinical_label": {
+    "label": "increase smaller than delta",
+    "equivalent_within_delta": true
+   },
+   "clinical_interval_97_5": [
+    0.005919743808139796,
+    0.03574404388239928
+   ],
+   "registry_statements": {
+    "increase": false,
+    "no increase larger than delta": true,
+    "decrease": false,
+    "equivalent within delta": true
+   },
+   "replicated_statements": {
+    "increase": false,
+    "no increase larger than delta": true,
+    "decrease": false,
+    "equivalent within delta": true
+   },
+   "clinical_original_H_rate": 0.06086869894401275
+  },
+  "O1_different_entity": {
+   "tested": true,
+   "registry": {
+    "n_dossiers": 1270,
+    "interval_97_5": [
+     -0.01544030608357692,
+     0.051317418223962484
+    ],
+    "reading": "inconclusive",
+    "delta_cp": 0.017716535433070866
+   },
+   "clinical": {
+    "n_dossiers": 1489,
+    "interval_97_5": [
+     -0.020809675593676157,
+     0.036065392923217074
+    ],
+    "reading": "inconclusive",
+    "delta_cp": 0.008064516129032258
+   },
+   "registry_increase": false,
+   "replicated": false
+  }
+ }
+}

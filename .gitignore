@@ -16,3 +16,27 @@ draft1/node_modules/
 # lock files from concurrent collection
 *.lock
 baseline/starter/research_results/Hallucination_Audit_Findings.pdf
+
+# bulk per-answer experiment records (archived locally; summaries and designs are published)
+runs/h7_registry/
+runs/h7_clinical/
+results/h6_prefix/run_*/
+results/h7_prefix/run_*/
+# governance and protocol records archived locally
+results/h7_prefix/PROTOCOL.md
+results/h7_prefix/AMENDMENT_1.md
+results/h7_prefix/AMENDMENT_1_DRAFT_r2.md
+results/h7_prefix/RECONCILIATION.md
+results/h7_prefix/CORRECTION_1.md
+results/h7_prefix/CORRECTION_1_ADDENDUM.md
+results/exploratory_h2/DEVIATIONS.md
+# presentation materials and submission copies (kept local)
+final_submission/
+final/node_modules
+final/package.json
+final/build_deck.js
+final/*.pptx
+final/final_report.tex
+final/final_report.pdf
+final/presentation_script.*
+final/report_single_author.pdf

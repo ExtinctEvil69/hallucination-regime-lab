@@ -1,0 +1,19 @@
+{
+ "analysis": "H2 hierarchical dynamic logit, sampler kernel v1",
+ "status": "FAILED_VALIDATION",
+ "real_data_analysed": false,
+ "exploratory": true,
+ "reason": "Registry scenarios i-iv fail the locked bias criterion (|bias| >= 2 MCSE); tau never mixes (0% R-hat<=1.01 at 4x(1000+1000) in a 30-rep diagnostic).",
+ "protocol_deviation": "validation fits used 2 chains x (500 warm-up + 500 draws) instead of the pre-registered 4 x (1000 + 1000).",
+ "passed_components": [
+  "PG(1,z) sampler checks",
+  "exact 2-D grid check",
+  "full-rank designs",
+  "SBC (gamma p=.335, tau p=.342, APE p=.575)"
+ ],
+ "files": {
+  "validation.json": "ef73d68de4c122b2bae784a8de10b5bd5acc6f2cd9ed30e0c7c834fe2c639831",
+  "bias_diagnostic.json": "30-rep diagnostic at 4x(1000+1000), scenarios i, ii, vi"
+ },
+ "next": "PREREG_v2.md (sampler-only amendment, written before any v2 output)"
+}

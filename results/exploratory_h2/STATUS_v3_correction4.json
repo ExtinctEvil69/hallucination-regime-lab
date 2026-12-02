@@ -1,0 +1,24 @@
+{
+ "corrects": [
+  "STATUS_v3_correction3.json"
+ ],
+ "corrects_sha256": "5fcb70ba42fa95be4178dbd54add4c006270e7c6fce31725ce155e2b4ce890d3",
+ "date": "2026-11-26",
+ "kind": "append-only record after review round 14; verdict and numbers unchanged",
+ "verdict_unchanged": "FAILED_VALIDATION",
+ "corrections": [
+  {
+   "field": "auditor scope",
+   "now": "The r3 auditor still accepted non-positive R-hat as valid diagnostic evidence (an overall-PASS path) and raised OverflowError on JSON integers too large for a float (review round 14). Both are fixed with tests: impossible diagnostics (R-hat <= 0, ESS < 0) are invalid evidence and block PASS; oversized integers are non-finite. audit_v3_protocol_r3.json's specific FAILED result stands; audit_v3_protocol_r4.json is the re-audit (no saved fit has invalid diagnostic evidence)."
+  }
+ ],
+ "audit_v3_protocol_r4_sha256": "e6840ea8d18c6ace1dc2bad8a4e680d290c706c0f37c54302bc1058148041ddf",
+ "audit_v3_protocol_r4_summary": {
+  "overall": "FAILED",
+  "numeric_status": "FAILED",
+  "protocol_conformance": "CONFORMS",
+  "kernel_checks": "PASS",
+  "z_arithmetic": "VERIFIED",
+  "cells_with_invalid_diagnostic_evidence": []
+ }
+}

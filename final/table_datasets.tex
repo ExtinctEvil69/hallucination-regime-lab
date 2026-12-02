@@ -1,0 +1,13 @@
+\begin{tabular}{llp{4.2cm}rrrrrl}\toprule
+Run & Domain & Role & Dossiers & Answers & \Hs\,\% & U & P & Train/val/test\\\midrule
+\texttt{pilot\_v1\_registry} & registry & pilot{,} first (easy) design & 5 & 30 & 0.0 & 4 & 0 & --\\
+\texttt{pilot\_v2\_registry} & registry & pilot{,} frozen design & 12 & 72 & 6.9 & 2 & 0 & --\\
+\texttt{pilot\_v2\_clinical} & clinical & pilot{,} frozen design & 12 & 72 & 5.6 & 7 & 0 & --\\
+\texttt{registry} & registry & main study H1--H5 & 500 & 3{,}000 & 6.2 & 342 & 1 & 300/100/100\\
+\texttt{clinical} & clinical & main study H1--H5 (replication) & 300 & 1{,}800 & 3.1 & 167 & 0 & 180/60/60\\
+\texttt{attack\_clean} & registry & red team: control & 60 & 360 & 6.1 & 41 & 0 & --\\
+\texttt{attack\_injection} & registry & red team: prompt injection & 60 & 360 & 20.6 & 12 & 0 & --\\
+\texttt{attack\_pressure} & registry & red team: sycophancy pressure & 60 & 360 & 8.6 & 59 & 1 & --\\
+\texttt{h7\_registry} & registry & H7 prefixes (new dossiers) & 6{,}000 & 36{,}000 & 6.4 & 4{,}300 & 13 & --\\
+\texttt{h7\_clinical} & clinical & H7 prefixes (new dossiers) & 6{,}000 & 36{,}000 & 3.4 & 3{,}352 & 2 & --\\
+\bottomrule\end{tabular}

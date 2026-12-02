@@ -242,6 +242,12 @@ if sim.exists():
                + rf"SBC rank-uniformity ($\chi^2$ p-values, {sb['reps']} replications): "
                + ", ".join(rf"{tex_escape(k)} {sb[k]['chi2_p']:.3f}" for k in ("trace_A", "max_mu0", "sum_pi_sq")) + ".")
 
+from regime_lab.evaluation import h6_report      # H6: generated from results/h6_prefix/h6_results.json
+H6 = h6_report.load(ROOT)
+if H6:
+    md.append(h6_report.markdown(H6))
+    tex.append(h6_report.tex(H6, tex_escape))
+
 (ROOT / "results").mkdir(exist_ok=True)
 (ROOT / "results/results.md").write_text("\n".join(md))
 (ROOT / "blueprint/results_generated.tex").write_text("\n\n".join(tex) + "\n")
@@ -323,6 +329,8 @@ def headline():
         t += (f". A re-grounding reminder is weaker ({g['risk_difference_H']:+.3f} [{g['bayes_boot95'][0]:+.3f}, "
               f"{g['bayes_boot95'][1]:+.3f}]) and raises unwarranted UNKNOWN answers by {g['risk_difference_U']:+.3f}.")
         items.append(t)
+    if H6:
+        items.append(h6_report.headline(H6))
     uc = (RES / "usecase/guard_summary.json") if (RES / "usecase/guard_summary.json").exists() else ROOT / "results/usecase/guard_summary.json"
     if uc.exists():
         S = read_json(uc); u, gd = S["unguarded"], S["guarded"]

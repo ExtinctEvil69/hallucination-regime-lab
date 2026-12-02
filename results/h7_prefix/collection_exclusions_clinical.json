@@ -1,0 +1,11 @@
+{
+ "domain": "clinical",
+ "excluded_ids": [],
+ "n_excluded": 0,
+ "collection_invocations": 1,
+ "last_failures": [],
+ "failure_history": {
+  "1": []
+ },
+ "rule": "ids still uncollected after the initial collection and at most three identical resumes, transport-class failures only (R3)"
+}

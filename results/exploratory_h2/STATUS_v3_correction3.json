@@ -1,0 +1,28 @@
+{
+ "corrects": [
+  "STATUS_v3_correction2.json"
+ ],
+ "corrects_sha256": "861def1fd98610602c5e7f4edd7966b7a45ce0f45d2b6e45654cf8358bd133ce",
+ "date": "2026-11-26",
+ "kind": "append-only wording correction after review round 13; verdict and numbers unchanged",
+ "verdict_unchanged": "FAILED_VALIDATION",
+ "corrections": [
+  {
+   "field": "audit artifact (correction2)",
+   "was": "audit_v3_protocol_r2.json is the fail-closed re-audit",
+   "now": "audit_v3_protocol_r2.json's specific saved result (overall FAILED) is valid, but the auditor that produced it still had malformed-kernel-summary paths to an overall PASS (negative SDs; partial summaries downgraded to the z-only scope) and a numeric_status that mixed in flag consistency (review round 13). Those are fixed and tested; audit_v3_protocol_r3.json is the re-audit with the repaired auditor. Earlier audits are kept unchanged."
+  },
+  {
+   "field": "convergence label",
+   "now": "The v3 per-cell field formerly named all_five_diagnostics_independently_verified is now gate_decisions_recomputed_from_saved_diagnostics (true) with diagnostics_recomputed_from_draws (false); r2 and earlier artifacts keep the old name."
+  }
+ ],
+ "audit_v3_protocol_r3_sha256": "7e7d7659c3111f9370cbc3f20b1ce7685198b7b3b937ddc65db848f1ffa9e7d1",
+ "audit_v3_protocol_r3_summary": {
+  "overall": "FAILED",
+  "numeric_status": "FAILED",
+  "protocol_conformance": "CONFORMS",
+  "kernel_checks": "PASS",
+  "z_arithmetic": "VERIFIED"
+ }
+}

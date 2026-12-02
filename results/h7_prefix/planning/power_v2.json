@@ -1,0 +1,379 @@
+{
+ "synthetic": true,
+ "purpose": "offline H7 design and power check; planning only, no H7 data",
+ "sims": 2000,
+ "model": "nonparametric resampling of H6 per-dossier swap-original differences (centred), variance rescaled for R via the H6 within/between split, plus additive theta; v1 (parametric) is invalid: its calibration reproduced 1% of the H6 variance",
+ "scenarios": [
+  {
+   "scenario": "Part B registry (locked n, R=4)",
+   "domain": "registry",
+   "n_dossiers": 2172,
+   "replicates": 4,
+   "alpha": 0.025,
+   "calibration": {
+    "h6_dossiers": 362,
+    "h6_mean_delta": -0.003453038674033149,
+    "h6_V_at_R4": 0.08222488560015917,
+    "sigma_within2": 0.007596685082872928,
+    "sigma_between2": 0.08032571432944094,
+    "V_at_R": 0.08222488560015917,
+    "share_of_V4_from_replicate_noise": 0.023097280791042604
+   },
+   "by_theta": {
+    "0.000": {
+     "P(lo>0) [increase]": 0.0,
+     "P(hi<delta) [no increase larger than 0.05]": 0.998,
+     "P(equivalent within 0.05)": 0.998,
+     "P(inconclusive label)": 0.002,
+     "median half-width": 0.030443738339859725
+    },
+    "0.010": {
+     "P(lo>0) [increase]": 0.0005,
+     "P(hi<delta) [no increase larger than 0.05]": 0.9545,
+     "P(equivalent within 0.05)": 0.9545,
+     "P(inconclusive label)": 0.045,
+     "median half-width": 0.030354089670711168
+    },
+    "0.020": {
+     "P(lo>0) [increase]": 0.033,
+     "P(hi<delta) [no increase larger than 0.05]": 0.528,
+     "P(equivalent within 0.05)": 0.528,
+     "P(inconclusive label)": 0.439,
+     "median half-width": 0.030264028206370166
+    },
+    "0.030": {
+     "P(lo>0) [increase]": 0.412,
+     "P(hi<delta) [no increase larger than 0.05]": 0.064,
+     "P(equivalent within 0.05)": 0.064,
+     "P(inconclusive label)": 0.524,
+     "median half-width": 0.03018508416649731
+    },
+    "0.050": {
+     "P(lo>0) [increase]": 0.998,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.002,
+     "median half-width": 0.03004243843291142
+    }
+   }
+  },
+  {
+   "scenario": "Part B clinical (locked n, R=4)",
+   "domain": "clinical",
+   "n_dossiers": 2500,
+   "replicates": 4,
+   "alpha": 0.025,
+   "calibration": {
+    "h6_dossiers": 250,
+    "h6_mean_delta": 0.024,
+    "h6_V_at_R4": 0.07472289156626506,
+    "sigma_within2": 0.004,
+    "sigma_between2": 0.07372289156626506,
+    "V_at_R": 0.07472289156626506,
+    "share_of_V4_from_replicate_noise": 0.013382779748468236
+   },
+   "by_theta": {
+    "0.000": {
+     "P(lo>0) [increase]": 0.0,
+     "P(hi<delta) [no increase larger than 0.05]": 1.0,
+     "P(equivalent within 0.05)": 1.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.026683392901212223
+    },
+    "0.010": {
+     "P(lo>0) [increase]": 0.001,
+     "P(hi<delta) [no increase larger than 0.05]": 0.9895,
+     "P(equivalent within 0.05)": 0.9895,
+     "P(inconclusive label)": 0.0095,
+     "median half-width": 0.026765949321196813
+    },
+    "0.020": {
+     "P(lo>0) [increase]": 0.1045,
+     "P(hi<delta) [no increase larger than 0.05]": 0.7055,
+     "P(equivalent within 0.05)": 0.7055,
+     "P(inconclusive label)": 0.19,
+     "median half-width": 0.0268506984128765
+    },
+    "0.030": {
+     "P(lo>0) [increase]": 0.708,
+     "P(hi<delta) [no increase larger than 0.05]": 0.122,
+     "P(equivalent within 0.05)": 0.122,
+     "P(inconclusive label)": 0.17,
+     "median half-width": 0.026809154520388283
+    },
+    "0.050": {
+     "P(lo>0) [increase]": 1.0,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.026602824550505944
+    }
+   }
+  },
+  {
+   "scenario": "Part A registry (locked n, R=4)",
+   "domain": "registry",
+   "n_dossiers": 1026,
+   "replicates": 4,
+   "alpha": 0.025,
+   "calibration": {
+    "h6_dossiers": 64,
+    "h6_mean_delta": 0.14453125,
+    "h6_V_at_R4": 0.11866009424603174,
+    "sigma_within2": 0.009114583333333332,
+    "sigma_between2": 0.11638144841269842,
+    "V_at_R": 0.11866009424603174,
+    "share_of_V4_from_replicate_noise": 0.019203135205747877
+   },
+   "by_theta": {
+    "0.000": {
+     "P(lo>0) [increase]": 0.0,
+     "P(hi<delta) [no increase larger than 0.05]": 0.2935,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.7065,
+     "median half-width": 0.05710730587916793
+    },
+    "0.030": {
+     "P(lo>0) [increase]": 0.0025,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.9975,
+     "median half-width": 0.05712981308786204
+    },
+    "0.050": {
+     "P(lo>0) [increase]": 0.2215,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.7785,
+     "median half-width": 0.05709203756319879
+    },
+    "0.070": {
+     "P(lo>0) [increase]": 0.9195,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.0805,
+     "median half-width": 0.057093979653723426
+    },
+    "0.100": {
+     "P(lo>0) [increase]": 1.0,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.05707251768102421
+    }
+   }
+  },
+  {
+   "scenario": "Part A clinical (locked n, R=4)",
+   "domain": "clinical",
+   "n_dossiers": 1120,
+   "replicates": 4,
+   "alpha": 0.025,
+   "calibration": {
+    "h6_dossiers": 48,
+    "h6_mean_delta": 0.140625,
+    "h6_V_at_R4": 0.1194315159574468,
+    "sigma_within2": 0.005208333333333333,
+    "sigma_between2": 0.11812943262411348,
+    "V_at_R": 0.1194315159574468,
+    "share_of_V4_from_replicate_noise": 0.01090234284388773
+   },
+   "by_theta": {
+    "0.000": {
+     "P(lo>0) [increase]": 0.0,
+     "P(hi<delta) [no increase larger than 0.05]": 0.3465,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.6535,
+     "median half-width": 0.05376421325124519
+    },
+    "0.030": {
+     "P(lo>0) [increase]": 0.005,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0005,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.9945,
+     "median half-width": 0.05371025779003631
+    },
+    "0.050": {
+     "P(lo>0) [increase]": 0.327,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.673,
+     "median half-width": 0.0536766682683222
+    },
+    "0.070": {
+     "P(lo>0) [increase]": 0.967,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.033,
+     "median half-width": 0.053678475412949636
+    },
+    "0.100": {
+     "P(lo>0) [increase]": 1.0,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.05371556223326074
+    }
+   }
+  },
+  {
+   "scenario": "Part A registry, R=8 (replicate budget check)",
+   "domain": "registry",
+   "n_dossiers": 1026,
+   "replicates": 8,
+   "alpha": 0.025,
+   "calibration": {
+    "h6_dossiers": 64,
+    "h6_mean_delta": 0.14453125,
+    "h6_V_at_R4": 0.11866009424603174,
+    "sigma_within2": 0.009114583333333332,
+    "sigma_between2": 0.11638144841269842,
+    "V_at_R": 0.11752077132936509,
+    "share_of_V4_from_replicate_noise": 0.019203135205747877
+   },
+   "by_theta": {
+    "0.000": {
+     "P(lo>0) [increase]": 0.0,
+     "P(hi<delta) [no increase larger than 0.05]": 0.2965,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.7035,
+     "median half-width": 0.05694368156681413
+    },
+    "0.030": {
+     "P(lo>0) [increase]": 0.0025,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.9975,
+     "median half-width": 0.05696608046264491
+    },
+    "0.050": {
+     "P(lo>0) [increase]": 0.223,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.777,
+     "median half-width": 0.056928486727527206
+    },
+    "0.070": {
+     "P(lo>0) [increase]": 0.9215,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.0785,
+     "median half-width": 0.05693041947200683
+    },
+    "0.100": {
+     "P(lo>0) [increase]": 1.0,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.05690906078211569
+    }
+   }
+  },
+  {
+   "scenario": "Part A registry, n=2000 (dossier budget check)",
+   "domain": "registry",
+   "n_dossiers": 2000,
+   "replicates": 4,
+   "alpha": 0.025,
+   "calibration": {
+    "h6_dossiers": 64,
+    "h6_mean_delta": 0.14453125,
+    "h6_V_at_R4": 0.11866009424603174,
+    "sigma_within2": 0.009114583333333332,
+    "sigma_between2": 0.11638144841269842,
+    "V_at_R": 0.11866009424603174,
+    "share_of_V4_from_replicate_noise": 0.019203135205747877
+   },
+   "by_theta": {
+    "0.000": {
+     "P(lo>0) [increase]": 0.0,
+     "P(hi<delta) [no increase larger than 0.05]": 0.9505,
+     "P(equivalent within 0.05)": 0.921,
+     "P(inconclusive label)": 0.0495,
+     "median half-width": 0.03621618259823041
+    },
+    "0.030": {
+     "P(lo>0) [increase]": 0.1885,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0225,
+     "P(equivalent within 0.05)": 0.0225,
+     "P(inconclusive label)": 0.789,
+     "median half-width": 0.03618111705151335
+    },
+    "0.050": {
+     "P(lo>0) [increase]": 0.973,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.027,
+     "median half-width": 0.03618185637014192
+    },
+    "0.070": {
+     "P(lo>0) [increase]": 1.0,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.036181006192587205
+    },
+    "0.100": {
+     "P(lo>0) [increase]": 1.0,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.036194620898380166
+    }
+   }
+  },
+  {
+   "scenario": "Part B registry, R=8 (replicate budget check)",
+   "domain": "registry",
+   "n_dossiers": 2172,
+   "replicates": 8,
+   "alpha": 0.025,
+   "calibration": {
+    "h6_dossiers": 362,
+    "h6_mean_delta": -0.003453038674033149,
+    "h6_V_at_R4": 0.08222488560015917,
+    "sigma_within2": 0.007596685082872928,
+    "sigma_between2": 0.08032571432944094,
+    "V_at_R": 0.08127529996480005,
+    "share_of_V4_from_replicate_noise": 0.023097280791042604
+   },
+   "by_theta": {
+    "0.000": {
+     "P(lo>0) [increase]": 0.0,
+     "P(hi<delta) [no increase larger than 0.05]": 0.998,
+     "P(equivalent within 0.05)": 0.998,
+     "P(inconclusive label)": 0.002,
+     "median half-width": 0.030359997259168936
+    },
+    "0.010": {
+     "P(lo>0) [increase]": 0.0005,
+     "P(hi<delta) [no increase larger than 0.05]": 0.9515,
+     "P(equivalent within 0.05)": 0.9515,
+     "P(inconclusive label)": 0.048,
+     "median half-width": 0.030290640295812906
+    },
+    "0.020": {
+     "P(lo>0) [increase]": 0.0365,
+     "P(hi<delta) [no increase larger than 0.05]": 0.517,
+     "P(equivalent within 0.05)": 0.517,
+     "P(inconclusive label)": 0.4465,
+     "median half-width": 0.03019933523879783
+    },
+    "0.030": {
+     "P(lo>0) [increase]": 0.432,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0615,
+     "P(equivalent within 0.05)": 0.0615,
+     "P(inconclusive label)": 0.5065,
+     "median half-width": 0.030121812025876524
+    },
+    "0.050": {
+     "P(lo>0) [increase]": 0.9995,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.0005,
+     "median half-width": 0.029977591923971807
+    }
+   }
+  }
+ ]
+}

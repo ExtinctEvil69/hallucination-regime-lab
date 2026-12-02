@@ -1,0 +1,857 @@
+{
+  "audit_version": 1,
+  "exploratory": true,
+  "synthetic": true,
+  "real_data_authorized": false,
+  "real_data_readiness": "UNKNOWN",
+  "artifacts": {
+    "validation": {
+      "path": "results/exploratory_h2/validation_v3.json",
+      "sha256": "fd065c817e014cee276b0e4a937c361994d1f9f346c3bc68d3d44ac583b95eed",
+      "status": "AVAILABLE"
+    },
+    "kernel_checks": {
+      "path": "results/exploratory_h2/v3_kernel_checks.json",
+      "sha256": "1f0ca36f2f54f4436d5b902906b855878e02c9e52a681a9aa4da63df80584b3e",
+      "status": "AVAILABLE"
+    }
+  },
+  "sources": {
+    "audit_h2.py": {
+      "sha256": "37c2fd97811ffa1cf032884feb564d5d0617293178e10e0598c200eead5ddb8e",
+      "status": "AVAILABLE"
+    },
+    "regime_lab/evaluation/dynamic_logit.py": {
+      "sha256": "bd12e2df239789bcfe1a0f3cb91fe7e355f29e97596f8f0963873a00870c9938",
+      "status": "AVAILABLE"
+    },
+    "regime_lab/evaluation/dynamic_validation.py": {
+      "sha256": "778aa4ace909f47bdd68474c90f1f3731d926ad81cbf92b709c7554203c2f1b6",
+      "status": "AVAILABLE"
+    },
+    "regime_lab/evaluation/dynamic_reference.py": {
+      "sha256": "ab56f30b68aa8f0c3635731901a8731948c4b89e517d5576b071388fb8e436b3",
+      "status": "AVAILABLE"
+    },
+    "regime_lab/models/diagnostics.py": {
+      "sha256": "6499edbdb2003edb47d9e4edcb234112671e6f7c8baf1ae62d29b0f7635682f2",
+      "status": "AVAILABLE"
+    },
+    "regime_lab/models/polyagamma.py": {
+      "sha256": "ece203779855d9bc374cadadf7f52501e04615801137ff689c190b327f005db2",
+      "status": "AVAILABLE"
+    },
+    "validate_h2.py": {
+      "sha256": "492261e05bfc2d48a15fb470511e64d7fe2a2cf103131a5bc3ca5b94d1a106a7",
+      "status": "AVAILABLE"
+    },
+    "kernel_checks_h2.py": {
+      "sha256": "d0c79f15f8525efe485d71a758c6b1484e791172483d1872868dcb49df891b38",
+      "status": "AVAILABLE"
+    },
+    "reviews/consult/maintainer-response-and-prereg.md": {
+      "sha256": "832350be966b498e7ee518c2cf80ba3d940849f783d842b9d5527f6427fb446d",
+      "status": "AVAILABLE"
+    },
+    "results/exploratory_h2/PREREG_v2.md": {
+      "sha256": "331b7e8bfc813329283ffef5ff37cd10f051f8985b91d3626d544529c27b69cb",
+      "status": "AVAILABLE"
+    }
+  },
+  "validation": {
+    "status": "FAILED",
+    "real_data_authorized": false,
+    "real_data_readiness": "UNKNOWN",
+    "metadata": {
+      "kernel": "v3",
+      "schedule": [
+        4,
+        1000,
+        8000
+      ],
+      "schedule_status": "DEVIATION",
+      "note": "Absent metadata is unknown; filename is not evidence of a schedule or kernel."
+    },
+    "cells": {
+      "registry/i_difficulty_only": {
+        "status": "FAILED",
+        "complete": true,
+        "reps_observed": 100,
+        "failed": 0,
+        "valid_rows": 100,
+        "missing_ids": [],
+        "duplicate_ids": [],
+        "metrics": {
+          "coverage": 0.96,
+          "bias": -0.08254200759763118,
+          "mcse": 0.03310156204264446,
+          "wrong_or_false_exclusion_rate": 0.04
+        },
+        "criteria": {
+          "coverage": true,
+          "bias": false,
+          "wrong_or_false_exclusion": true
+        },
+        "issues": [],
+        "convergence": {
+          "recorded_passed": 100,
+          "recorded_failed": 0,
+          "unknown": 0,
+          "rows_excluded_from_gate_tally": 0,
+          "diagnostics_recomputed": {
+            "rhat": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            },
+            "rhat_tau": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            },
+            "ess_gamma": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            },
+            "ess_tau": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            }
+          },
+          "contradictory_pass_ids": [],
+          "all_five_diagnostics_independently_verified": false,
+          "aggregate_acceptance_threshold": null,
+          "note": "Recorded per-fit flags and independently checked available diagnostics; counts use protocol per-fit bounds, with no new replicate-fraction threshold. Undefined diagnostics cannot establish convergence. Alpha and APE diagnostics are not retained per row, so the five-estimand gate cannot be verified."
+        }
+      },
+      "registry/ii_position_only": {
+        "status": "FAILED",
+        "complete": true,
+        "reps_observed": 100,
+        "failed": 0,
+        "valid_rows": 100,
+        "missing_ids": [],
+        "duplicate_ids": [],
+        "metrics": {
+          "coverage": 0.96,
+          "bias": -0.26384568798281033,
+          "mcse": 0.026916280455639922,
+          "wrong_or_false_exclusion_rate": 0.04
+        },
+        "criteria": {
+          "coverage": true,
+          "bias": false,
+          "wrong_or_false_exclusion": true
+        },
+        "issues": [],
+        "convergence": {
+          "recorded_passed": 97,
+          "recorded_failed": 3,
+          "unknown": 0,
+          "rows_excluded_from_gate_tally": 0,
+          "diagnostics_recomputed": {
+            "rhat": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            },
+            "rhat_tau": {
+              "within_bound": 97,
+              "outside_bound": 3,
+              "undefined": 0,
+              "absent": 0
+            },
+            "ess_gamma": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            },
+            "ess_tau": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            }
+          },
+          "contradictory_pass_ids": [],
+          "all_five_diagnostics_independently_verified": false,
+          "aggregate_acceptance_threshold": null,
+          "note": "Recorded per-fit flags and independently checked available diagnostics; counts use protocol per-fit bounds, with no new replicate-fraction threshold. Undefined diagnostics cannot establish convergence. Alpha and APE diagnostics are not retained per row, so the five-estimand gate cannot be verified."
+        }
+      },
+      "registry/iii_true_dependence": {
+        "status": "FAILED",
+        "complete": true,
+        "reps_observed": 100,
+        "failed": 0,
+        "valid_rows": 100,
+        "missing_ids": [],
+        "duplicate_ids": [],
+        "metrics": {
+          "coverage": 0.96,
+          "bias": -0.1517381414579927,
+          "mcse": 0.031108540947203094,
+          "wrong_or_false_exclusion_rate": 0.0
+        },
+        "criteria": {
+          "coverage": true,
+          "bias": false,
+          "wrong_or_false_exclusion": true
+        },
+        "issues": [],
+        "convergence": {
+          "recorded_passed": 99,
+          "recorded_failed": 1,
+          "unknown": 0,
+          "rows_excluded_from_gate_tally": 0,
+          "diagnostics_recomputed": {
+            "rhat": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            },
+            "rhat_tau": {
+              "within_bound": 99,
+              "outside_bound": 1,
+              "undefined": 0,
+              "absent": 0
+            },
+            "ess_gamma": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            },
+            "ess_tau": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            }
+          },
+          "contradictory_pass_ids": [],
+          "all_five_diagnostics_independently_verified": false,
+          "aggregate_acceptance_threshold": null,
+          "note": "Recorded per-fit flags and independently checked available diagnostics; counts use protocol per-fit bounds, with no new replicate-fraction threshold. Undefined diagnostics cannot establish convergence. Alpha and APE diagnostics are not retained per row, so the five-estimand gate cannot be verified."
+        }
+      },
+      "registry/iv_both_nuisances": {
+        "status": "FAILED",
+        "complete": true,
+        "reps_observed": 100,
+        "failed": 0,
+        "valid_rows": 100,
+        "missing_ids": [],
+        "duplicate_ids": [],
+        "metrics": {
+          "coverage": 0.98,
+          "bias": -0.07436157602359467,
+          "mcse": 0.03210645217652987,
+          "wrong_or_false_exclusion_rate": 0.02
+        },
+        "criteria": {
+          "coverage": true,
+          "bias": false,
+          "wrong_or_false_exclusion": true
+        },
+        "issues": [],
+        "convergence": {
+          "recorded_passed": 100,
+          "recorded_failed": 0,
+          "unknown": 0,
+          "rows_excluded_from_gate_tally": 0,
+          "diagnostics_recomputed": {
+            "rhat": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            },
+            "rhat_tau": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            },
+            "ess_gamma": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            },
+            "ess_tau": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            }
+          },
+          "contradictory_pass_ids": [],
+          "all_five_diagnostics_independently_verified": false,
+          "aggregate_acceptance_threshold": null,
+          "note": "Recorded per-fit flags and independently checked available diagnostics; counts use protocol per-fit bounds, with no new replicate-fraction threshold. Undefined diagnostics cannot establish convergence. Alpha and APE diagnostics are not retained per row, so the five-estimand gate cannot be verified."
+        }
+      },
+      "registry/v_negative": {
+        "status": "NOT_GATED",
+        "complete": true,
+        "reps_observed": 100,
+        "failed": 0,
+        "valid_rows": 100,
+        "missing_ids": [],
+        "duplicate_ids": [],
+        "metrics": {
+          "coverage": 0.94,
+          "bias": -0.00218048612788313,
+          "mcse": 0.03711753512301625,
+          "wrong_or_false_exclusion_rate": 0.0
+        },
+        "criteria": null,
+        "issues": [],
+        "convergence": {
+          "recorded_passed": 100,
+          "recorded_failed": 0,
+          "unknown": 0,
+          "rows_excluded_from_gate_tally": 0,
+          "diagnostics_recomputed": {
+            "rhat": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            },
+            "rhat_tau": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            },
+            "ess_gamma": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            },
+            "ess_tau": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            }
+          },
+          "contradictory_pass_ids": [],
+          "all_five_diagnostics_independently_verified": false,
+          "aggregate_acceptance_threshold": null,
+          "note": "Recorded per-fit flags and independently checked available diagnostics; counts use protocol per-fit bounds, with no new replicate-fraction threshold. Undefined diagnostics cannot establish convergence. Alpha and APE diagnostics are not retained per row, so the five-estimand gate cannot be verified."
+        }
+      },
+      "registry/vi_tau_zero": {
+        "status": "NOT_GATED",
+        "complete": true,
+        "reps_observed": 100,
+        "failed": 0,
+        "valid_rows": 100,
+        "missing_ids": [],
+        "duplicate_ids": [],
+        "metrics": {
+          "coverage": 0.89,
+          "bias": -0.3598859083601858,
+          "mcse": 0.03438751559175699,
+          "wrong_or_false_exclusion_rate": 0.11
+        },
+        "criteria": null,
+        "issues": [],
+        "convergence": {
+          "recorded_passed": 100,
+          "recorded_failed": 0,
+          "unknown": 0,
+          "rows_excluded_from_gate_tally": 0,
+          "diagnostics_recomputed": {
+            "rhat": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            },
+            "rhat_tau": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            },
+            "ess_gamma": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            },
+            "ess_tau": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            }
+          },
+          "contradictory_pass_ids": [],
+          "all_five_diagnostics_independently_verified": false,
+          "aggregate_acceptance_threshold": null,
+          "note": "Recorded per-fit flags and independently checked available diagnostics; counts use protocol per-fit bounds, with no new replicate-fraction threshold. Undefined diagnostics cannot establish convergence. Alpha and APE diagnostics are not retained per row, so the five-estimand gate cannot be verified."
+        }
+      },
+      "clinical/i_difficulty_only": {
+        "status": "NOT_GATED",
+        "complete": true,
+        "reps_observed": 100,
+        "failed": 0,
+        "valid_rows": 100,
+        "missing_ids": [],
+        "duplicate_ids": [],
+        "metrics": {
+          "coverage": 0.98,
+          "bias": -0.01928227819253447,
+          "mcse": 0.05680904065166381,
+          "wrong_or_false_exclusion_rate": 0.02
+        },
+        "criteria": null,
+        "issues": [],
+        "convergence": {
+          "recorded_passed": 98,
+          "recorded_failed": 2,
+          "unknown": 0,
+          "rows_excluded_from_gate_tally": 0,
+          "diagnostics_recomputed": {
+            "rhat": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            },
+            "rhat_tau": {
+              "within_bound": 98,
+              "outside_bound": 2,
+              "undefined": 0,
+              "absent": 0
+            },
+            "ess_gamma": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            },
+            "ess_tau": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            }
+          },
+          "contradictory_pass_ids": [],
+          "all_five_diagnostics_independently_verified": false,
+          "aggregate_acceptance_threshold": null,
+          "note": "Recorded per-fit flags and independently checked available diagnostics; counts use protocol per-fit bounds, with no new replicate-fraction threshold. Undefined diagnostics cannot establish convergence. Alpha and APE diagnostics are not retained per row, so the five-estimand gate cannot be verified."
+        }
+      },
+      "clinical/ii_position_only": {
+        "status": "NOT_GATED",
+        "complete": false,
+        "reps_observed": 100,
+        "failed": 10,
+        "valid_rows": 90,
+        "missing_ids": [],
+        "duplicate_ids": [],
+        "metrics": {
+          "coverage": 1.0,
+          "bias": -0.40610986262043397,
+          "mcse": 0.046379530675393264,
+          "wrong_or_false_exclusion_rate": 0.0
+        },
+        "criteria": null,
+        "issues": [],
+        "convergence": {
+          "recorded_passed": 90,
+          "recorded_failed": 0,
+          "unknown": 10,
+          "rows_excluded_from_gate_tally": 10,
+          "diagnostics_recomputed": {
+            "rhat": {
+              "within_bound": 90,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 10
+            },
+            "rhat_tau": {
+              "within_bound": 90,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 10
+            },
+            "ess_gamma": {
+              "within_bound": 90,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 10
+            },
+            "ess_tau": {
+              "within_bound": 90,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 10
+            }
+          },
+          "contradictory_pass_ids": [],
+          "all_five_diagnostics_independently_verified": false,
+          "aggregate_acceptance_threshold": null,
+          "note": "Recorded per-fit flags and independently checked available diagnostics; counts use protocol per-fit bounds, with no new replicate-fraction threshold. Undefined diagnostics cannot establish convergence. Alpha and APE diagnostics are not retained per row, so the five-estimand gate cannot be verified."
+        }
+      },
+      "clinical/iii_true_dependence": {
+        "status": "NOT_GATED",
+        "complete": true,
+        "reps_observed": 100,
+        "failed": 0,
+        "valid_rows": 100,
+        "missing_ids": [],
+        "duplicate_ids": [],
+        "metrics": {
+          "coverage": 0.9,
+          "bias": -0.5205930485959447,
+          "mcse": 0.04871163564731265,
+          "wrong_or_false_exclusion_rate": 0.0
+        },
+        "criteria": null,
+        "issues": [],
+        "convergence": {
+          "recorded_passed": 99,
+          "recorded_failed": 1,
+          "unknown": 0,
+          "rows_excluded_from_gate_tally": 0,
+          "diagnostics_recomputed": {
+            "rhat": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            },
+            "rhat_tau": {
+              "within_bound": 99,
+              "outside_bound": 1,
+              "undefined": 0,
+              "absent": 0
+            },
+            "ess_gamma": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            },
+            "ess_tau": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            }
+          },
+          "contradictory_pass_ids": [],
+          "all_five_diagnostics_independently_verified": false,
+          "aggregate_acceptance_threshold": null,
+          "note": "Recorded per-fit flags and independently checked available diagnostics; counts use protocol per-fit bounds, with no new replicate-fraction threshold. Undefined diagnostics cannot establish convergence. Alpha and APE diagnostics are not retained per row, so the five-estimand gate cannot be verified."
+        }
+      },
+      "clinical/iv_both_nuisances": {
+        "status": "NOT_GATED",
+        "complete": false,
+        "reps_observed": 100,
+        "failed": 6,
+        "valid_rows": 94,
+        "missing_ids": [],
+        "duplicate_ids": [],
+        "metrics": {
+          "coverage": 1.0,
+          "bias": -0.030287006215506156,
+          "mcse": 0.05256370652513669,
+          "wrong_or_false_exclusion_rate": 0.0
+        },
+        "criteria": null,
+        "issues": [],
+        "convergence": {
+          "recorded_passed": 92,
+          "recorded_failed": 2,
+          "unknown": 6,
+          "rows_excluded_from_gate_tally": 6,
+          "diagnostics_recomputed": {
+            "rhat": {
+              "within_bound": 94,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 6
+            },
+            "rhat_tau": {
+              "within_bound": 92,
+              "outside_bound": 2,
+              "undefined": 0,
+              "absent": 6
+            },
+            "ess_gamma": {
+              "within_bound": 94,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 6
+            },
+            "ess_tau": {
+              "within_bound": 94,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 6
+            }
+          },
+          "contradictory_pass_ids": [],
+          "all_five_diagnostics_independently_verified": false,
+          "aggregate_acceptance_threshold": null,
+          "note": "Recorded per-fit flags and independently checked available diagnostics; counts use protocol per-fit bounds, with no new replicate-fraction threshold. Undefined diagnostics cannot establish convergence. Alpha and APE diagnostics are not retained per row, so the five-estimand gate cannot be verified."
+        }
+      },
+      "clinical/v_negative": {
+        "status": "NOT_GATED",
+        "complete": true,
+        "reps_observed": 100,
+        "failed": 0,
+        "valid_rows": 100,
+        "missing_ids": [],
+        "duplicate_ids": [],
+        "metrics": {
+          "coverage": 1.0,
+          "bias": 0.09609229953930098,
+          "mcse": 0.04940230439311437,
+          "wrong_or_false_exclusion_rate": 0.0
+        },
+        "criteria": null,
+        "issues": [],
+        "convergence": {
+          "recorded_passed": 97,
+          "recorded_failed": 3,
+          "unknown": 0,
+          "rows_excluded_from_gate_tally": 0,
+          "diagnostics_recomputed": {
+            "rhat": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            },
+            "rhat_tau": {
+              "within_bound": 97,
+              "outside_bound": 3,
+              "undefined": 0,
+              "absent": 0
+            },
+            "ess_gamma": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            },
+            "ess_tau": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            }
+          },
+          "contradictory_pass_ids": [],
+          "all_five_diagnostics_independently_verified": false,
+          "aggregate_acceptance_threshold": null,
+          "note": "Recorded per-fit flags and independently checked available diagnostics; counts use protocol per-fit bounds, with no new replicate-fraction threshold. Undefined diagnostics cannot establish convergence. Alpha and APE diagnostics are not retained per row, so the five-estimand gate cannot be verified."
+        }
+      },
+      "clinical/vi_tau_zero": {
+        "status": "NOT_GATED",
+        "complete": true,
+        "reps_observed": 100,
+        "failed": 0,
+        "valid_rows": 100,
+        "missing_ids": [],
+        "duplicate_ids": [],
+        "metrics": {
+          "coverage": 1.0,
+          "bias": -0.4659292840030595,
+          "mcse": 0.04008445846646971,
+          "wrong_or_false_exclusion_rate": 0.0
+        },
+        "criteria": null,
+        "issues": [],
+        "convergence": {
+          "recorded_passed": 99,
+          "recorded_failed": 1,
+          "unknown": 0,
+          "rows_excluded_from_gate_tally": 0,
+          "diagnostics_recomputed": {
+            "rhat": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            },
+            "rhat_tau": {
+              "within_bound": 99,
+              "outside_bound": 1,
+              "undefined": 0,
+              "absent": 0
+            },
+            "ess_gamma": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            },
+            "ess_tau": {
+              "within_bound": 100,
+              "outside_bound": 0,
+              "undefined": 0,
+              "absent": 0
+            }
+          },
+          "contradictory_pass_ids": [],
+          "all_five_diagnostics_independently_verified": false,
+          "aggregate_acceptance_threshold": null,
+          "note": "Recorded per-fit flags and independently checked available diagnostics; counts use protocol per-fit bounds, with no new replicate-fraction threshold. Undefined diagnostics cannot establish convergence. Alpha and APE diagnostics are not retained per row, so the five-estimand gate cannot be verified."
+        }
+      }
+    },
+    "issues": [],
+    "sbc": {
+      "completeness": "COMPLETE",
+      "requested": 200,
+      "failed": 0,
+      "parameters": {
+        "gamma": {
+          "histogram_valid": true,
+          "count_matches": true,
+          "ranks_represented": 200,
+          "chi2_statistic": 3.6,
+          "recorded_p_value": 0.9357164109139732,
+          "p_value_verification": "NOT_INDEPENDENTLY_RECOMPUTED"
+        },
+        "tau": {
+          "histogram_valid": true,
+          "count_matches": true,
+          "ranks_represented": 200,
+          "chi2_statistic": 11.4,
+          "recorded_p_value": 0.24928389397664918,
+          "p_value_verification": "NOT_INDEPENDENTLY_RECOMPUTED"
+        },
+        "ape_existing": {
+          "histogram_valid": true,
+          "count_matches": true,
+          "ranks_represented": 200,
+          "chi2_statistic": 2.4,
+          "recorded_p_value": 0.9834529512295069,
+          "p_value_verification": "NOT_INDEPENDENTLY_RECOMPUTED"
+        }
+      },
+      "gate_role": "DIAGNOSTIC_ONLY",
+      "limitations": [
+        "Only histograms are saved; individual ranks and their independence cannot be verified.",
+        "Uniformity does not prove convergence or fixed-truth bias control.",
+        "The v2 kernel-check heading says must pass before full validation, but the original SBC specification is diagnostic-only with no cutoff. No cutoff is invented here."
+      ]
+    },
+    "limitations": [
+      "Scenario PASS concerns only the three locked operating-characteristic criteria.",
+      "Current source uses population APE pop_reps=4 in simulation gates versus 20 in the protocol; saved artifacts do not independently bind that setting.",
+      "SBC pop_reps=1 computes a discarded population APE; existing-dossier ranks are unaffected.",
+      "summarize_fit (real-data summary) skipped undefined R-hat until the post-v2 fix (DEVIATIONS.md); the simulation gate never did. This audit neither calls nor repairs either function; see source_binding for the code version audited."
+    ]
+  },
+  "kernel_checks": {
+    "status": "PENDING",
+    "gig": {
+      "sum_a2=0.5,N=40": {
+        "ks_p": 0.6630976078677737,
+        "status": "PASS"
+      },
+      "sum_a2=40.0,N=40": {
+        "ks_p": 0.3719755873334448,
+        "status": "PASS"
+      },
+      "sum_a2=300.0,N=499": {
+        "ks_p": 0.797916544375807,
+        "status": "PASS"
+      }
+    },
+    "kernels": {
+      "v1": {
+        "status": "PENDING",
+        "checks": {
+          "tau0_gamma0/alpha": "PENDING",
+          "tau0_gamma0/gamma": "PENDING",
+          "tau0_gamma0/tau": "PENDING",
+          "tau0.3_gamma0/alpha": "PENDING",
+          "tau0.3_gamma0/gamma": "PENDING",
+          "tau0.3_gamma0/tau": "PENDING",
+          "tau1_gamma1/alpha": "PENDING",
+          "tau1_gamma1/gamma": "PENDING",
+          "tau1_gamma1/tau": "PENDING",
+          "tau1.5_gamma0/alpha": "PENDING",
+          "tau1.5_gamma0/gamma": "PENDING",
+          "tau1.5_gamma0/tau": "PENDING"
+        },
+        "max_abs_z": null,
+        "gate_role": "NOT_GATED"
+      },
+      "v2": {
+        "status": "PENDING",
+        "checks": {
+          "tau0_gamma0/alpha": "PENDING",
+          "tau0_gamma0/gamma": "PENDING",
+          "tau0_gamma0/tau": "PENDING",
+          "tau0.3_gamma0/alpha": "PENDING",
+          "tau0.3_gamma0/gamma": "PENDING",
+          "tau0.3_gamma0/tau": "PENDING",
+          "tau1_gamma1/alpha": "PENDING",
+          "tau1_gamma1/gamma": "PENDING",
+          "tau1_gamma1/tau": "PENDING",
+          "tau1.5_gamma0/alpha": "PENDING",
+          "tau1.5_gamma0/gamma": "PENDING",
+          "tau1.5_gamma0/tau": "PENDING"
+        },
+        "max_abs_z": null,
+        "gate_role": "V2_REFERENCE_CHECK"
+      }
+    },
+    "issues": [],
+    "reference_metadata": {
+      "tau0_gamma0": {
+        "recorded_acceptance": 0.26930714285714286,
+        "mixing_verified": false
+      },
+      "tau0.3_gamma0": {
+        "recorded_acceptance": 0.22074285714285713,
+        "mixing_verified": false
+      },
+      "tau1_gamma1": {
+        "recorded_acceptance": 0.2596,
+        "mixing_verified": false
+      },
+      "tau1.5_gamma0": {
+        "recorded_acceptance": 0.2849785714285714,
+        "mixing_verified": false
+      }
+    },
+    "scope": "GIG and small-panel reference checks only; not full validation or SBC.",
+    "limitations": [
+      "Finite quadrature is approximate; quadrature-order sensitivity is not recorded.",
+      "The reference is one segmented trajectory, not four independent chains.",
+      "Agreement does not isolate the cause of full-design bias."
+    ]
+  },
+  "source_binding": "Hashes describe files at audit time, not proven versions used by historical fits."
+}

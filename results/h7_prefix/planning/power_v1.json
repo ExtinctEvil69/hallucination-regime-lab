@@ -1,0 +1,393 @@
+{
+ "synthetic": true,
+ "purpose": "offline H7 design and power check; planning only, no H7 data",
+ "sims": 2000,
+ "model": "Beta-distributed dossier baselines, additive swap effect, replicate coupling calibrated to H6 variance",
+ "scenarios": [
+  {
+   "scenario": "Part B registry (locked n, R=4)",
+   "domain": "registry",
+   "n_dossiers": 2172,
+   "replicates": 4,
+   "alpha": 0.025,
+   "calibration": {
+    "h6_dossiers": 362,
+    "h6_original_rate": 0.12223756906077347,
+    "h6_delta_var": 0.08222488560015917,
+    "beta": [
+     0.001945898243647869,
+     0.013973088517945998
+    ],
+    "coupling_c": 0.04,
+    "sim_delta_var_at_0": 0.0007813828457114278
+   },
+   "by_theta": {
+    "0.000": {
+     "P(lo>0) [Part A increase]": 0.0,
+     "P(hi<delta) [no increase larger than 0.05]": 1.0,
+     "P(equivalent within 0.05)": 1.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.012812031592673048
+    },
+    "0.010": {
+     "P(lo>0) [Part A increase]": 0.0,
+     "P(hi<delta) [no increase larger than 0.05]": 1.0,
+     "P(equivalent within 0.05)": 1.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.014627368557422183
+    },
+    "0.020": {
+     "P(lo>0) [Part A increase]": 0.9195,
+     "P(hi<delta) [no increase larger than 0.05]": 1.0,
+     "P(equivalent within 0.05)": 1.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.015791385717091933
+    },
+    "0.030": {
+     "P(lo>0) [Part A increase]": 1.0,
+     "P(hi<delta) [no increase larger than 0.05]": 1.0,
+     "P(equivalent within 0.05)": 1.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.016717822901929035
+    },
+    "0.050": {
+     "P(lo>0) [Part A increase]": 1.0,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.018205686532932894
+    }
+   }
+  },
+  {
+   "scenario": "Part B clinical (locked n, R=4)",
+   "domain": "clinical",
+   "n_dossiers": 2500,
+   "replicates": 4,
+   "alpha": 0.025,
+   "calibration": {
+    "h6_dossiers": 250,
+    "h6_original_rate": 0.056,
+    "h6_delta_var": 0.07472289156626506,
+    "beta": [
+     0.001,
+     0.001
+    ],
+    "coupling_c": 0.02,
+    "sim_delta_var_at_0": 0.0006874218554638661
+   },
+   "by_theta": {
+    "0.000": {
+     "P(lo>0) [Part A increase]": 0.0,
+     "P(hi<delta) [no increase larger than 0.05]": 1.0,
+     "P(equivalent within 0.05)": 1.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.01037875490435793
+    },
+    "0.010": {
+     "P(lo>0) [Part A increase]": 0.0,
+     "P(hi<delta) [no increase larger than 0.05]": 1.0,
+     "P(equivalent within 0.05)": 1.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.011931220583710057
+    },
+    "0.020": {
+     "P(lo>0) [Part A increase]": 0.001,
+     "P(hi<delta) [no increase larger than 0.05]": 1.0,
+     "P(equivalent within 0.05)": 1.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.012824342038053738
+    },
+    "0.030": {
+     "P(lo>0) [Part A increase]": 0.912,
+     "P(hi<delta) [no increase larger than 0.05]": 1.0,
+     "P(equivalent within 0.05)": 1.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.013543196174822362
+    },
+    "0.050": {
+     "P(lo>0) [Part A increase]": 1.0,
+     "P(hi<delta) [no increase larger than 0.05]": 1.0,
+     "P(equivalent within 0.05)": 1.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.014723155013761393
+    }
+   }
+  },
+  {
+   "scenario": "Part A registry (locked n, R=4)",
+   "domain": "registry",
+   "n_dossiers": 1026,
+   "replicates": 4,
+   "alpha": 0.025,
+   "calibration": {
+    "h6_dossiers": 64,
+    "h6_original_rate": 0.0625,
+    "h6_delta_var": 0.11866009424603174,
+    "beta": [
+     0.001,
+     0.001
+    ],
+    "coupling_c": 0.02,
+    "sim_delta_var_at_0": 0.0006874218554638661
+   },
+   "by_theta": {
+    "0.000": {
+     "P(lo>0) [Part A increase]": 0.0,
+     "P(hi<delta) [no increase larger than 0.05]": 1.0,
+     "P(equivalent within 0.05)": 1.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.02445064672570284
+    },
+    "0.030": {
+     "P(lo>0) [Part A increase]": 0.0,
+     "P(hi<delta) [no increase larger than 0.05]": 0.983,
+     "P(equivalent within 0.05)": 0.983,
+     "P(inconclusive label)": 0.017,
+     "median half-width": 0.029458324528507426
+    },
+    "0.050": {
+     "P(lo>0) [Part A increase]": 0.0015,
+     "P(hi<delta) [no increase larger than 0.05]": 0.014,
+     "P(equivalent within 0.05)": 0.014,
+     "P(inconclusive label)": 0.9845,
+     "median half-width": 0.03129116153022097
+    },
+    "0.070": {
+     "P(lo>0) [Part A increase]": 0.789,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.211,
+     "median half-width": 0.03281251476042368
+    },
+    "0.100": {
+     "P(lo>0) [Part A increase]": 1.0,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.03484481557875736
+    }
+   }
+  },
+  {
+   "scenario": "Part A clinical (locked n, R=4)",
+   "domain": "clinical",
+   "n_dossiers": 1120,
+   "replicates": 4,
+   "alpha": 0.025,
+   "calibration": {
+    "h6_dossiers": 48,
+    "h6_original_rate": 0.0625,
+    "h6_delta_var": 0.1194315159574468,
+    "beta": [
+     0.001,
+     0.001
+    ],
+    "coupling_c": 0.02,
+    "sim_delta_var_at_0": 0.0006874218554638661
+   },
+   "by_theta": {
+    "0.000": {
+     "P(lo>0) [Part A increase]": 0.0,
+     "P(hi<delta) [no increase larger than 0.05]": 1.0,
+     "P(equivalent within 0.05)": 1.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.02239757357674936
+    },
+    "0.030": {
+     "P(lo>0) [Part A increase]": 0.0,
+     "P(hi<delta) [no increase larger than 0.05]": 0.9995,
+     "P(equivalent within 0.05)": 0.9995,
+     "P(inconclusive label)": 0.0005,
+     "median half-width": 0.027233800046693013
+    },
+    "0.050": {
+     "P(lo>0) [Part A increase]": 0.0375,
+     "P(hi<delta) [no increase larger than 0.05]": 0.078,
+     "P(equivalent within 0.05)": 0.078,
+     "P(inconclusive label)": 0.8845,
+     "median half-width": 0.029008092081819797
+    },
+    "0.070": {
+     "P(lo>0) [Part A increase]": 0.9675,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.0325,
+     "median half-width": 0.030448095132934734
+    },
+    "0.100": {
+     "P(lo>0) [Part A increase]": 1.0,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.03239475351223685
+    }
+   }
+  },
+  {
+   "scenario": "Part A registry, R=8 (replicate budget check)",
+   "domain": "registry",
+   "n_dossiers": 1026,
+   "replicates": 8,
+   "alpha": 0.025,
+   "calibration": {
+    "h6_dossiers": 64,
+    "h6_original_rate": 0.0625,
+    "h6_delta_var": 0.11866009424603174,
+    "beta": [
+     0.001,
+     0.001
+    ],
+    "coupling_c": 0.02,
+    "sim_delta_var_at_0": 0.0006874218554638661
+   },
+   "by_theta": {
+    "0.000": {
+     "P(lo>0) [Part A increase]": 0.0,
+     "P(hi<delta) [no increase larger than 0.05]": 1.0,
+     "P(equivalent within 0.05)": 1.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.024056486256283777
+    },
+    "0.030": {
+     "P(lo>0) [Part A increase]": 0.0,
+     "P(hi<delta) [no increase larger than 0.05]": 1.0,
+     "P(equivalent within 0.05)": 1.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.027721346169054063
+    },
+    "0.050": {
+     "P(lo>0) [Part A increase]": 0.011,
+     "P(hi<delta) [no increase larger than 0.05]": 0.02,
+     "P(equivalent within 0.05)": 0.02,
+     "P(inconclusive label)": 0.969,
+     "median half-width": 0.029142768367890357
+    },
+    "0.070": {
+     "P(lo>0) [Part A increase]": 0.989,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.011,
+     "median half-width": 0.030399636130896888
+    },
+    "0.100": {
+     "P(lo>0) [Part A increase]": 1.0,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.03212267904297192
+    }
+   }
+  },
+  {
+   "scenario": "Part A registry, n=2000 (dossier budget check)",
+   "domain": "registry",
+   "n_dossiers": 2000,
+   "replicates": 4,
+   "alpha": 0.025,
+   "calibration": {
+    "h6_dossiers": 64,
+    "h6_original_rate": 0.0625,
+    "h6_delta_var": 0.11866009424603174,
+    "beta": [
+     0.001,
+     0.001
+    ],
+    "coupling_c": 0.02,
+    "sim_delta_var_at_0": 0.0006874218554638661
+   },
+   "by_theta": {
+    "0.000": {
+     "P(lo>0) [Part A increase]": 0.0,
+     "P(hi<delta) [no increase larger than 0.05]": 1.0,
+     "P(equivalent within 0.05)": 1.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.012901578500768994
+    },
+    "0.030": {
+     "P(lo>0) [Part A increase]": 0.144,
+     "P(hi<delta) [no increase larger than 0.05]": 1.0,
+     "P(equivalent within 0.05)": 1.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.01639527183854931
+    },
+    "0.050": {
+     "P(lo>0) [Part A increase]": 1.0,
+     "P(hi<delta) [no increase larger than 0.05]": 1.0,
+     "P(equivalent within 0.05)": 1.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.01771274474790363
+    },
+    "0.070": {
+     "P(lo>0) [Part A increase]": 1.0,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0525,
+     "P(equivalent within 0.05)": 0.0525,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.018800629589449155
+    },
+    "0.100": {
+     "P(lo>0) [Part A increase]": 1.0,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.020256675055180046
+    }
+   }
+  },
+  {
+   "scenario": "Part B registry, R=8 (replicate budget check)",
+   "domain": "registry",
+   "n_dossiers": 2172,
+   "replicates": 8,
+   "alpha": 0.025,
+   "calibration": {
+    "h6_dossiers": 362,
+    "h6_original_rate": 0.12223756906077347,
+    "h6_delta_var": 0.08222488560015917,
+    "beta": [
+     0.001945898243647869,
+     0.013973088517945998
+    ],
+    "coupling_c": 0.04,
+    "sim_delta_var_at_0": 0.0007813828457114278
+   },
+   "by_theta": {
+    "0.000": {
+     "P(lo>0) [Part A increase]": 0.0,
+     "P(hi<delta) [no increase larger than 0.05]": 1.0,
+     "P(equivalent within 0.05)": 1.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.012244464614327521
+    },
+    "0.010": {
+     "P(lo>0) [Part A increase]": 0.0,
+     "P(hi<delta) [no increase larger than 0.05]": 1.0,
+     "P(equivalent within 0.05)": 1.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.01353334383928683
+    },
+    "0.020": {
+     "P(lo>0) [Part A increase]": 0.9995,
+     "P(hi<delta) [no increase larger than 0.05]": 1.0,
+     "P(equivalent within 0.05)": 1.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.014373153484331165
+    },
+    "0.030": {
+     "P(lo>0) [Part A increase]": 1.0,
+     "P(hi<delta) [no increase larger than 0.05]": 1.0,
+     "P(equivalent within 0.05)": 1.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.015038284153959709
+    },
+    "0.050": {
+     "P(lo>0) [Part A increase]": 1.0,
+     "P(hi<delta) [no increase larger than 0.05]": 0.0,
+     "P(equivalent within 0.05)": 0.0,
+     "P(inconclusive label)": 0.0,
+     "median half-width": 0.016125613833027973
+    }
+   }
+  }
+ ]
+}

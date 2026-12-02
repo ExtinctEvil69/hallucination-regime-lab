@@ -1,0 +1,97 @@
+{
+ "analysis": "H2 hierarchical dynamic logit, sampler kernel v2 (PREREG_v2.md)",
+ "status": "FAILED_VALIDATION",
+ "real_data_analysed": false,
+ "exploratory": true,
+ "synthetic": true,
+ "schedule": [
+  4,
+  1000,
+  1000
+ ],
+ "failed_criteria": "bias (|bias| >= 2 MCSE) in registry i-iv. Per-fit convergence gate: passed in 0/400 fits in the four locked registry cells and 0/1184 successful fits overall; 16 clinical fits failed before diagnostics (unknown, not convergence failures). Tau bulk ESS < 400 in every successful fit.",
+ "passed": [
+  "coverage >= 0.90 in registry i-iv",
+  "wrong/false exclusion <= 0.05 in registry i-iv"
+ ],
+ "registry": {
+  "registry/i_difficulty_only": {
+   "coverage": 0.95,
+   "bias": -0.082,
+   "mcse": 0.033,
+   "wrong_or_false_exclusion_rate": 0.05,
+   "frac_conv_gate": 0.0,
+   "frac_rhat_tau_le_1.01": 0.05,
+   "median_ess_tau": 109.989,
+   "median_tau_hat": 1.477
+  },
+  "registry/ii_position_only": {
+   "coverage": 0.96,
+   "bias": -0.261,
+   "mcse": 0.027,
+   "wrong_or_false_exclusion_rate": 0.04,
+   "frac_conv_gate": 0.0,
+   "frac_rhat_tau_le_1.01": 0.03,
+   "median_ess_tau": 78.852,
+   "median_tau_hat": 0.405
+  },
+  "registry/iii_true_dependence": {
+   "coverage": 0.96,
+   "bias": -0.153,
+   "mcse": 0.031,
+   "wrong_or_false_exclusion_rate": 0.0,
+   "frac_conv_gate": 0.0,
+   "frac_rhat_tau_le_1.01": 0.0,
+   "median_ess_tau": 89.068,
+   "median_tau_hat": 1.092
+  },
+  "registry/iv_both_nuisances": {
+   "coverage": 0.98,
+   "bias": -0.077,
+   "mcse": 0.032,
+   "wrong_or_false_exclusion_rate": 0.02,
+   "frac_conv_gate": 0.0,
+   "frac_rhat_tau_le_1.01": 0.02,
+   "median_ess_tau": 105.748,
+   "median_tau_hat": 1.491
+  },
+  "registry/v_negative": {
+   "coverage": 0.95,
+   "bias": -0.002,
+   "mcse": 0.037,
+   "wrong_or_false_exclusion_rate": 0.0,
+   "frac_conv_gate": 0.0,
+   "frac_rhat_tau_le_1.01": 0.02,
+   "median_ess_tau": 86.951,
+   "median_tau_hat": 0.963
+  },
+  "registry/vi_tau_zero": {
+   "coverage": 0.89,
+   "bias": -0.36,
+   "mcse": 0.035,
+   "wrong_or_false_exclusion_rate": 0.11,
+   "frac_conv_gate": 0.0,
+   "frac_rhat_tau_le_1.01": 0.0,
+   "median_ess_tau": 88.796,
+   "median_tau_hat": 0.372
+  }
+ },
+ "validation_v2_sha256": "192aa833cd01fa37be65a65516f8b403932c101a2cb7921e4c7ec269e159ca1b",
+ "conclusion": "With v1 and v2 both failing, no real-data H2-hierarchical estimate is produced. The gamma bias is nearly identical under both kernels (differences <= 0.003 in registry i-iv), which is evidence against the v1 kernel being the sole explanation. The cause is not established: no v2 fit passed the full convergence gate, and poor mixing, prior shrinkage near tau=0, rare H->H events and the initial-condition approximation remain possible contributors (DEVIATIONS.md).",
+ "declared_deviations": "DEVIATIONS.md (D2: population APE used 4 draws, not 20, in the per-fit gate)",
+ "diagnostics_only": {
+  "sbc_chi2_p": {
+   "gamma": 0.565,
+   "tau": 0.544,
+   "ape_existing": 0.679
+  },
+  "note": "SBC is diagnostic-only under the pre-registration (no pass cutoff)."
+ },
+ "audits": {
+  "audit_v2.json": "pre-fix snapshot (its summarize_fit limitation describes the code before the fix)",
+  "audit_v2_postfix.json": "re-audit after the post-v2 fixes"
+ },
+ "corrections": [
+  "2026-11-25: wording corrected after review (explicit convergence denominators; SBC moved to diagnostics; conclusion no longer attributes the bias to the model/prior/design). Numbers unchanged."
+ ]
+}

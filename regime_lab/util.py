@@ -96,3 +96,19 @@ def load_report(d) -> dict:
         full = read_json(fd)
         rep["diagnostics"] = {m: {**rep["diagnostics_thinned"].get(m, {}), **v} for m, v in full.items()}
     return rep
+
+
+def exclusive_write_json(path, obj):
+    """Write JSON to `path` only if it does not exist: written to a temp file, then hard-linked into place
+    (atomic, fails if another writer got there first). Never overwrites a record."""
+    import json as _json, os as _os, tempfile as _tf
+    path = str(path)
+    d = _os.path.dirname(path) or "."
+    _os.makedirs(d, exist_ok=True)
+    fd, tmp = _tf.mkstemp(dir=d, suffix=".tmp")
+    try:
+        with _os.fdopen(fd, "w") as f:
+            _json.dump(obj, f, indent=1)
+        _os.link(tmp, path)                     # raises FileExistsError if path exists
+    finally:
+        _os.unlink(tmp)

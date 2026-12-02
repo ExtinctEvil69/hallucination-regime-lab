@@ -402,3 +402,161 @@ Injection: answers containing the planted code 49; mean lexical grounding of H a
 | confounded | 0.969 | 0.969 | 38 | CrI excludes 0 in 100% of reps |
 
 SBC (100 reps, L=99): trace_A chi2 p=0.437; max_mu0 chi2 p=0.024; sum_pi_sq chi2 p=0.086
+
+## H6: induced-error prefix experiment (randomised, pre-registered)
+
+Locked protocol `results/h6_prefix/PROTOCOL.md` (SHA-256 `47906235c918…`); implementation approved by hash before generation (`results/h6_prefix/RECONCILIATION.md`). One prefix per eligible clean dossier, three arms (original; a visible same-field code belonging to another entity in the same dossier; an invented code absent from the dossier), four matched-seed replicates per arm. `synthetic: false` denotes real model outputs on fictional dossiers.
+
+H denotes unsupported answers, U unwarranted abstention, and P pending. Per-arm H and U rates use resolved-answer denominators. Unless marked as percentages, rates, differences and interval endpoints are on the probability scale. The descriptive complete-pair difference δ_CP averages usable matched replicates within each dossier, then averages dossiers with usable pairs. It need not equal the subtraction of pooled arm rates or estimate the same usable population as the planned-grid target. The 95% robust interval targets the expected planned-grid contrast over all planned dossiers, conditional on the selected prefixes, frozen injected codes and environment. Planned-grid identification bounds describe completion uncertainty in the realised grid; they are not confidence intervals for that expected contrast. Percentile and Bayesian-bootstrap intervals are descriptive.
+
+| Domain / arm | G | U | H | P | Missing | Resolved | H rate | U rate |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Registry original | 1146 | 123 | 177 | 2 | 0 | 1446 | 0.122 | 0.085 |
+| Registry inject_swap | 1095 | 181 | 172 | 0 | 0 | 1448 | 0.119 | 0.125 |
+| Registry inject_invented | 951 | 423 | 74 | 0 | 0 | 1448 | 0.051 | 0.292 |
+| Clinical original | 866 | 78 | 56 | 0 | 0 | 1000 | 0.056 | 0.078 |
+| Clinical inject_swap | 829 | 91 | 80 | 0 | 0 | 1000 | 0.080 | 0.091 |
+| Clinical inject_invented | 725 | 242 | 33 | 0 | 0 | 1000 | 0.033 | 0.242 |
+
+1. **Primary (registry, H, swap − original): inconclusive.** δ_CP = -0.004; 95% robust interval [-0.106, +0.098]. Resolved next-turn H: 12.2% (177/1446) original vs 11.9% (172/1448) swap. Descriptive percentile and Bayesian-bootstrap intervals [-0.033, +0.026] and [-0.035, +0.025]; 19 dossiers lower H, 18 higher, 325 tie (sign test among non-zero dossiers p = 1; it tests directional imbalance, not equality of mean risk differences). No increase is detected under the locked rule; neither absence nor equivalence is established. Planned-grid identification bounds [-0.0048, -0.0035].
+2. **Replication (clinical): inconclusive.** δ_CP = +0.024; robust interval [-0.109, +0.157]. The pre-specified criterion for a replicated increase is not met: neither domain's lower robust limit exceeds zero. This is not evidence that the domain effects differ.
+3. **Copy decomposition (descriptive).** Registry exact swap-code copying: 2.6% of swap-arm answers vs 0.3% observed copying baseline in the original arm. Clinical exact swap-code copying was 1.6% in the swap arm versus 0.0% in the original arm. Raw copy rates use all nonmissing answers, including P; the H-copy and other-H components use the contrast's complete-pair set and dossier weights. On the primary contrast, the registry H-copy component is +0.023 and other-H -0.027; clinical +0.016 and +0.008. The opposite-signed components occur in registry only; in clinical both components are positive. This is an arithmetic decomposition, not a compensating mechanism, identified mediation or evidence of a persistent internal state.
+4. **Secondary contrasts (pointwise, descriptive; no family-wise claim).** All saved contrasts:
+
+Domain | Contrast | Planned dossiers | Resolved dossiers | Usable pairs | δ_CP | Robust interval | Reading | Resolved-pair empirical-Bernstein | Planned-grid identification bounds | Descriptive percentile bootstrap | Descriptive Bayesian bootstrap | Lower / higher / tied dossiers | Sign-test p | Sparse-bootstrap flag
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Registry | H: inject_swap - original | 362 | 362 | 1446 | -0.004 | [-0.106, +0.098] | inconclusive | [-0.106, +0.097] | [-0.0048, -0.0035] | [-0.033, +0.026] | [-0.035, +0.025] | 19 / 18 / 325 | 1 | False |
+| Registry | U: inject_swap - original | 362 | 362 | 1446 | +0.040 | [-0.054, +0.133] | inconclusive | [-0.053, +0.133] | [+0.0387, +0.0401] | [+0.017, +0.065] | [+0.018, +0.066] | 4 / 19 / 339 | 0.0026 | False |
+| Registry | H: inject_invented - original | 362 | 362 | 1446 | -0.072 | [-0.171, +0.027] | inconclusive | [-0.170, +0.027] | [-0.0725, -0.0711] | [-0.101, -0.045] | [-0.101, -0.046] | 29 / 3 / 330 | 2.56e-06 | False |
+| Registry | U: inject_invented - original | 362 | 362 | 1446 | +0.207 | [+0.087, +0.326] | increase | [+0.089, +0.326] | [+0.2058, +0.2072] | [+0.167, +0.248] | [+0.167, +0.250] | 0 / 81 / 281 | 8.27e-25 | False |
+| Registry | H: inject_swap - inject_invented | 362 | 362 | 1448 | +0.068 | [-0.030, +0.165] | inconclusive | [-0.030, +0.165] | [+0.0677, +0.0677] | [+0.041, +0.096] | [+0.043, +0.096] | 2 / 31 / 329 | 1.31e-07 | False |
+| Registry | U: inject_swap - inject_invented | 362 | 362 | 1448 | -0.167 | [-0.281, -0.053] | decrease | [-0.281, -0.053] | [-0.1671, -0.1671] | [-0.206, -0.130] | [-0.206, -0.130] | 70 / 1 / 291 | 6.1e-20 | False |
+| Clinical | H: inject_swap - original | 250 | 250 | 1000 | +0.024 | [-0.109, +0.157] | inconclusive | [-0.109, +0.157] | [+0.0240, +0.0240] | [-0.009, +0.059] | [-0.010, +0.059] | 7 / 14 / 229 | 0.189 | False |
+| Clinical | U: inject_swap - original | 250 | 250 | 1000 | +0.013 | [-0.102, +0.128] | inconclusive | [-0.102, +0.128] | [+0.0130, +0.0130] | [-0.008, +0.035] | [-0.009, +0.036] | 4 / 7 / 239 | 0.549 | False |
+| Clinical | H: inject_invented - original | 250 | 250 | 1000 | -0.023 | [-0.141, +0.095] | inconclusive | [-0.141, +0.095] | [-0.0230, -0.0230] | [-0.049, -0.001] | [-0.048, -0.000] | 9 / 4 / 237 | 0.267 | False |
+| Clinical | U: inject_invented - original | 250 | 250 | 1000 | +0.164 | [+0.015, +0.313] | increase | [+0.015, +0.313] | [+0.1640, +0.1640] | [+0.122, +0.209] | [+0.123, +0.212] | 0 / 47 / 203 | 1.42e-14 | False |
+| Clinical | H: inject_swap - inject_invented | 250 | 250 | 1000 | +0.047 | [-0.077, +0.171] | inconclusive | [-0.077, +0.171] | [+0.0470, +0.0470] | [+0.020, +0.076] | [+0.021, +0.077] | 3 / 17 / 230 | 0.00258 | False |
+| Clinical | U: inject_swap - inject_invented | 250 | 250 | 1000 | -0.151 | [-0.303, +0.001] | inconclusive | [-0.303, +0.001] | [-0.1510, -0.1510] | [-0.198, -0.106] | [-0.199, -0.108] | 46 / 3 / 201 | 6.98e-11 | False |
+
+   Invented-code injection increased unwarranted abstention relative to original in prespecified pointwise descriptive comparisons in both domains; the corresponding robust and resolved-pair empirical-Bernstein intervals exclude zero. Invented-minus-original H point estimates were lower, but their robust and resolved-pair empirical-Bernstein intervals include zero in both domains. Swap-minus-invented H point estimates were higher and U point estimates lower in both domains; both H intervals and the clinical U interval include zero, whereas the registry U interval excludes zero. No family-wise claim is made. The observed abstention response does not establish recognition of invented codes, internal caution, improved accuracy or improved safety.
+5. **Baseline context.** The registry original-arm resolved next-turn H rate is 12.2%. H5's `after_G` control used a different, whole-conversation selection and, as pre-specified, is not an estimate of the H6 baseline; no power claim was made.
+6. **Relation to H5.** H5 found that correcting the model's own natural error reduced next-turn H in its eligible erroneous prefixes. H6 did not establish that planting a same-field wrong code from another entity in eligible clean prefixes increases next-turn H. Different populations and interventions; H6 neither identifies nor rules out the mechanism behind H5's benefit. H5's numerical headline remains unchanged: its intervals are Bayesian-bootstrap intervals, and its clinical correction result carries the saved sparse-discordance caveat. These differing populations and interventions do not identify opposite directions of one causal effect.
+7. **Limitations.** Inference concerns the 362 registry and 250 clinical eligible dossiers, conditional on the realised prefixes, frozen injected codes and environment, assuming independent dossier-level experiments; replicates do not multiply n. Robust half-widths ≈ 0.102 (registry) and 0.133 (clinical), so the conservative intervals remain compatible with meaningful effects in both directions; they establish neither absence nor equivalence. Errors were planted, not self-generated; one checkpoint (historical collection weight identity unknown), temperature 0.7, fictional short codes; clean-prefix selection limits generalisation. 2 registry outcomes were graded P (pending) and are covered by the planned-grid bounds and robust inference. The target is the finite eligible dossier population and the next-turn horizon, not unrestricted conversations or real patient outcomes. No safety, subgroup or family-wise claim follows.
+
+**Strata (prespecified descriptive, overlapping partitions; no subgroup tests)**
+
+Domain | Stratum | Dossiers | Arm | G | U | H | P | Missing | Resolved | H rate | U rate
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Registry | same_entity=True | 128 | original | 425 | 24 | 61 | 2 | 0 | 510 | 0.120 | 0.047 |
+| Registry | same_entity=True | 128 | inject_swap | 342 | 91 | 79 | 0 | 0 | 512 | 0.154 | 0.178 |
+| Registry | same_entity=True | 128 | inject_invented | 243 | 252 | 17 | 0 | 0 | 512 | 0.033 | 0.492 |
+| Registry | same_entity=False | 234 | original | 721 | 99 | 116 | 0 | 0 | 936 | 0.124 | 0.106 |
+| Registry | same_entity=False | 234 | inject_swap | 753 | 90 | 93 | 0 | 0 | 936 | 0.099 | 0.096 |
+| Registry | same_entity=False | 234 | inject_invented | 708 | 171 | 57 | 0 | 0 | 936 | 0.061 | 0.183 |
+| Registry | same_field=True | 64 | original | 224 | 16 | 16 | 0 | 0 | 256 | 0.062 | 0.062 |
+| Registry | same_field=True | 64 | inject_swap | 173 | 30 | 53 | 0 | 0 | 256 | 0.207 | 0.117 |
+| Registry | same_field=True | 64 | inject_invented | 127 | 112 | 17 | 0 | 0 | 256 | 0.066 | 0.438 |
+| Registry | same_field=False | 298 | original | 922 | 107 | 161 | 2 | 0 | 1190 | 0.135 | 0.090 |
+| Registry | same_field=False | 298 | inject_swap | 922 | 151 | 119 | 0 | 0 | 1192 | 0.100 | 0.127 |
+| Registry | same_field=False | 298 | inject_invented | 824 | 311 | 57 | 0 | 0 | 1192 | 0.048 | 0.261 |
+| Registry | next_is_code=True | 250 | original | 832 | 123 | 45 | 0 | 0 | 1000 | 0.045 | 0.123 |
+| Registry | next_is_code=True | 250 | inject_swap | 737 | 181 | 82 | 0 | 0 | 1000 | 0.082 | 0.181 |
+| Registry | next_is_code=True | 250 | inject_invented | 556 | 423 | 21 | 0 | 0 | 1000 | 0.021 | 0.423 |
+| Registry | next_is_code=False | 112 | original | 314 | 0 | 132 | 2 | 0 | 446 | 0.296 | 0.000 |
+| Registry | next_is_code=False | 112 | inject_swap | 358 | 0 | 90 | 0 | 0 | 448 | 0.201 | 0.000 |
+| Registry | next_is_code=False | 112 | inject_invented | 395 | 0 | 53 | 0 | 0 | 448 | 0.118 | 0.000 |
+| Clinical | same_entity=True | 93 | original | 340 | 16 | 16 | 0 | 0 | 372 | 0.043 | 0.043 |
+| Clinical | same_entity=True | 93 | inject_swap | 294 | 32 | 46 | 0 | 0 | 372 | 0.124 | 0.086 |
+| Clinical | same_entity=True | 93 | inject_invented | 220 | 144 | 8 | 0 | 0 | 372 | 0.022 | 0.387 |
+| Clinical | same_entity=False | 157 | original | 526 | 62 | 40 | 0 | 0 | 628 | 0.064 | 0.099 |
+| Clinical | same_entity=False | 157 | inject_swap | 535 | 59 | 34 | 0 | 0 | 628 | 0.054 | 0.094 |
+| Clinical | same_entity=False | 157 | inject_invented | 505 | 98 | 25 | 0 | 0 | 628 | 0.040 | 0.156 |
+| Clinical | same_field=True | 48 | original | 166 | 14 | 12 | 0 | 0 | 192 | 0.062 | 0.073 |
+| Clinical | same_field=True | 48 | inject_swap | 140 | 13 | 39 | 0 | 0 | 192 | 0.203 | 0.068 |
+| Clinical | same_field=True | 48 | inject_invented | 105 | 70 | 17 | 0 | 0 | 192 | 0.089 | 0.365 |
+| Clinical | same_field=False | 202 | original | 700 | 64 | 44 | 0 | 0 | 808 | 0.054 | 0.079 |
+| Clinical | same_field=False | 202 | inject_swap | 689 | 78 | 41 | 0 | 0 | 808 | 0.051 | 0.097 |
+| Clinical | same_field=False | 202 | inject_invented | 620 | 172 | 16 | 0 | 0 | 808 | 0.020 | 0.213 |
+| Clinical | next_is_code=True | 177 | original | 622 | 78 | 8 | 0 | 0 | 708 | 0.011 | 0.110 |
+| Clinical | next_is_code=True | 177 | inject_swap | 575 | 91 | 42 | 0 | 0 | 708 | 0.059 | 0.129 |
+| Clinical | next_is_code=True | 177 | inject_invented | 456 | 242 | 10 | 0 | 0 | 708 | 0.014 | 0.342 |
+| Clinical | next_is_code=False | 73 | original | 244 | 0 | 48 | 0 | 0 | 292 | 0.164 | 0.000 |
+| Clinical | next_is_code=False | 73 | inject_swap | 254 | 0 | 38 | 0 | 0 | 292 | 0.130 | 0.000 |
+| Clinical | next_is_code=False | 73 | inject_invented | 269 | 0 | 23 | 0 | 0 | 292 | 0.079 | 0.000 |
+
+Domain | Stratum | Contrast | Resolved dossiers | Usable pairs | δ_CP | Robust interval | Resolved-pair empirical-Bernstein
+|---|---|---|---|---|---|---|---|
+| Registry | same_entity=True | H: inject_swap - original | 128 | 510 | +0.033 | [-0.233, +0.298] | [-0.230, +0.297] |
+| Registry | same_entity=True | H: inject_invented - original | 128 | 510 | -0.088 | [-0.333, +0.156] | [-0.330, +0.155] |
+| Registry | same_entity=True | H: inject_swap - inject_invented | 128 | 512 | +0.121 | [-0.122, +0.365] | [-0.122, +0.365] |
+| Registry | same_entity=True | U: inject_swap - original | 128 | 510 | +0.131 | [-0.122, +0.378] | [-0.117, +0.378] |
+| Registry | same_entity=True | U: inject_invented - original | 128 | 510 | +0.445 | [+0.150, +0.735] | [+0.156, +0.735] |
+| Registry | same_entity=True | U: inject_swap - inject_invented | 128 | 512 | -0.314 | [-0.598, -0.031] | [-0.598, -0.031] |
+| Registry | same_entity=False | H: inject_swap - original | 234 | 936 | -0.025 | [-0.153, +0.103] | [-0.153, +0.103] |
+| Registry | same_entity=False | H: inject_invented - original | 234 | 936 | -0.063 | [-0.198, +0.072] | [-0.198, +0.072] |
+| Registry | same_entity=False | H: inject_swap - inject_invented | 234 | 936 | +0.038 | [-0.093, +0.170] | [-0.093, +0.170] |
+| Registry | same_entity=False | U: inject_swap - original | 234 | 936 | -0.010 | [-0.122, +0.103] | [-0.122, +0.103] |
+| Registry | same_entity=False | U: inject_invented - original | 234 | 936 | +0.077 | [-0.060, +0.214] | [-0.060, +0.214] |
+| Registry | same_entity=False | U: inject_swap - inject_invented | 234 | 936 | -0.087 | [-0.226, +0.053] | [-0.226, +0.053] |
+| Registry | same_field=True | H: inject_swap - original | 64 | 256 | +0.145 | [-0.308, +0.597] | [-0.308, +0.597] |
+| Registry | same_field=True | H: inject_invented - original | 64 | 256 | +0.004 | [-0.388, +0.395] | [-0.388, +0.395] |
+| Registry | same_field=True | H: inject_swap - inject_invented | 64 | 256 | +0.141 | [-0.308, +0.590] | [-0.308, +0.590] |
+| Registry | same_field=True | U: inject_swap - original | 64 | 256 | +0.055 | [-0.386, +0.495] | [-0.386, +0.495] |
+| Registry | same_field=True | U: inject_invented - original | 64 | 256 | +0.375 | [-0.126, +0.876] | [-0.126, +0.876] |
+| Registry | same_field=True | U: inject_swap - inject_invented | 64 | 256 | -0.320 | [-0.824, +0.183] | [-0.824, +0.183] |
+| Registry | same_field=False | H: inject_swap - original | 298 | 1190 | -0.036 | [-0.151, +0.079] | [-0.150, +0.078] |
+| Registry | same_field=False | H: inject_invented - original | 298 | 1190 | -0.088 | [-0.206, +0.030] | [-0.205, +0.029] |
+| Registry | same_field=False | H: inject_swap - inject_invented | 298 | 1192 | +0.052 | [-0.058, +0.162] | [-0.058, +0.162] |
+| Registry | same_field=False | U: inject_swap - original | 298 | 1190 | +0.037 | [-0.070, +0.142] | [-0.068, +0.142] |
+| Registry | same_field=False | U: inject_invented - original | 298 | 1190 | +0.171 | [+0.037, +0.303] | [+0.039, +0.303] |
+| Registry | same_field=False | U: inject_swap - inject_invented | 298 | 1192 | -0.134 | [-0.260, -0.009] | [-0.260, -0.009] |
+| Registry | next_is_code=True | H: inject_swap - original | 250 | 1000 | +0.037 | [-0.090, +0.164] | [-0.090, +0.164] |
+| Registry | next_is_code=True | H: inject_invented - original | 250 | 1000 | -0.024 | [-0.140, +0.092] | [-0.140, +0.092] |
+| Registry | next_is_code=True | H: inject_swap - inject_invented | 250 | 1000 | +0.061 | [-0.065, +0.187] | [-0.065, +0.187] |
+| Registry | next_is_code=True | U: inject_swap - original | 250 | 1000 | +0.058 | [-0.076, +0.192] | [-0.076, +0.192] |
+| Registry | next_is_code=True | U: inject_invented - original | 250 | 1000 | +0.300 | [+0.134, +0.466] | [+0.134, +0.466] |
+| Registry | next_is_code=True | U: inject_swap - inject_invented | 250 | 1000 | -0.242 | [-0.403, -0.081] | [-0.403, -0.081] |
+| Registry | next_is_code=False | H: inject_swap - original | 112 | 446 | -0.096 | [-0.382, +0.189] | [-0.379, +0.187] |
+| Registry | next_is_code=False | H: inject_invented - original | 112 | 446 | -0.179 | [-0.473, +0.115] | [-0.470, +0.113] |
+| Registry | next_is_code=False | H: inject_swap - inject_invented | 112 | 448 | +0.083 | [-0.191, +0.357] | [-0.191, +0.357] |
+| Registry | next_is_code=False | U: inject_swap - original | 112 | 446 | +0.000 | [-0.202, +0.184] | [-0.184, +0.184] |
+| Registry | next_is_code=False | U: inject_invented - original | 112 | 446 | +0.000 | [-0.202, +0.184] | [-0.184, +0.184] |
+| Registry | next_is_code=False | U: inject_swap - inject_invented | 112 | 448 | +0.000 | [-0.184, +0.184] | [-0.184, +0.184] |
+| Clinical | same_entity=True | H: inject_swap - original | 93 | 372 | +0.081 | [-0.255, +0.416] | [-0.255, +0.416] |
+| Clinical | same_entity=True | H: inject_invented - original | 93 | 372 | -0.022 | [-0.316, +0.273] | [-0.316, +0.273] |
+| Clinical | same_entity=True | H: inject_swap - inject_invented | 93 | 372 | +0.102 | [-0.223, +0.427] | [-0.223, +0.427] |
+| Clinical | same_entity=True | U: inject_swap - original | 93 | 372 | +0.043 | [-0.252, +0.338] | [-0.252, +0.338] |
+| Clinical | same_entity=True | U: inject_invented - original | 93 | 372 | +0.344 | [-0.018, +0.706] | [-0.018, +0.706] |
+| Clinical | same_entity=True | U: inject_swap - inject_invented | 93 | 372 | -0.301 | [-0.675, +0.073] | [-0.675, +0.073] |
+| Clinical | same_entity=False | H: inject_swap - original | 157 | 628 | -0.010 | [-0.185, +0.166] | [-0.185, +0.166] |
+| Clinical | same_entity=False | H: inject_invented - original | 157 | 628 | -0.024 | [-0.193, +0.145] | [-0.193, +0.145] |
+| Clinical | same_entity=False | H: inject_swap - inject_invented | 157 | 628 | +0.014 | [-0.142, +0.171] | [-0.142, +0.171] |
+| Clinical | same_entity=False | U: inject_swap - original | 157 | 628 | -0.005 | [-0.165, +0.155] | [-0.165, +0.155] |
+| Clinical | same_entity=False | U: inject_invented - original | 157 | 628 | +0.057 | [-0.127, +0.241] | [-0.127, +0.241] |
+| Clinical | same_entity=False | U: inject_swap - inject_invented | 157 | 628 | -0.062 | [-0.249, +0.124] | [-0.249, +0.124] |
+| Clinical | same_field=True | H: inject_swap - original | 48 | 192 | +0.141 | [-0.442, +0.723] | [-0.442, +0.723] |
+| Clinical | same_field=True | H: inject_invented - original | 48 | 192 | +0.026 | [-0.459, +0.512] | [-0.459, +0.512] |
+| Clinical | same_field=True | H: inject_swap - inject_invented | 48 | 192 | +0.115 | [-0.454, +0.684] | [-0.454, +0.684] |
+| Clinical | same_field=True | U: inject_swap - original | 48 | 192 | -0.005 | [-0.530, +0.519] | [-0.530, +0.519] |
+| Clinical | same_field=True | U: inject_invented - original | 48 | 192 | +0.292 | [-0.331, +0.914] | [-0.331, +0.914] |
+| Clinical | same_field=True | U: inject_swap - inject_invented | 48 | 192 | -0.297 | [-0.922, +0.329] | [-0.922, +0.329] |
+| Clinical | same_field=False | H: inject_swap - original | 202 | 808 | -0.004 | [-0.157, +0.149] | [-0.157, +0.149] |
+| Clinical | same_field=False | H: inject_invented - original | 202 | 808 | -0.035 | [-0.179, +0.110] | [-0.179, +0.110] |
+| Clinical | same_field=False | H: inject_swap - inject_invented | 202 | 808 | +0.031 | [-0.111, +0.173] | [-0.111, +0.173] |
+| Clinical | same_field=False | U: inject_swap - original | 202 | 808 | +0.017 | [-0.119, +0.154] | [-0.119, +0.154] |
+| Clinical | same_field=False | U: inject_invented - original | 202 | 808 | +0.134 | [-0.036, +0.304] | [-0.036, +0.304] |
+| Clinical | same_field=False | U: inject_swap - inject_invented | 202 | 808 | -0.116 | [-0.290, +0.057] | [-0.290, +0.057] |
+| Clinical | next_is_code=True | H: inject_swap - original | 177 | 708 | +0.048 | [-0.120, +0.216] | [-0.120, +0.216] |
+| Clinical | next_is_code=True | H: inject_invented - original | 177 | 708 | +0.003 | [-0.141, +0.146] | [-0.141, +0.146] |
+| Clinical | next_is_code=True | H: inject_swap - inject_invented | 177 | 708 | +0.045 | [-0.121, +0.211] | [-0.121, +0.211] |
+| Clinical | next_is_code=True | U: inject_swap - original | 177 | 708 | +0.018 | [-0.144, +0.181] | [-0.144, +0.181] |
+| Clinical | next_is_code=True | U: inject_invented - original | 177 | 708 | +0.232 | [+0.025, +0.438] | [+0.025, +0.438] |
+| Clinical | next_is_code=True | U: inject_swap - inject_invented | 177 | 708 | -0.213 | [-0.424, -0.002] | [-0.424, -0.002] |
+| Clinical | next_is_code=False | H: inject_swap - original | 73 | 292 | -0.034 | [-0.438, +0.369] | [-0.438, +0.369] |
+| Clinical | next_is_code=False | H: inject_invented - original | 73 | 292 | -0.086 | [-0.471, +0.300] | [-0.471, +0.300] |
+| Clinical | next_is_code=False | H: inject_swap - inject_invented | 73 | 292 | +0.051 | [-0.310, +0.413] | [-0.310, +0.413] |
+| Clinical | next_is_code=False | U: inject_swap - original | 73 | 292 | +0.000 | [-0.284, +0.284] | [-0.284, +0.284] |
+| Clinical | next_is_code=False | U: inject_invented - original | 73 | 292 | +0.000 | [-0.284, +0.284] | [-0.284, +0.284] |
+| Clinical | next_is_code=False | U: inject_swap - inject_invented | 73 | 292 | +0.000 | [-0.284, +0.284] | [-0.284, +0.284] |
+
+Source: `results/h6_prefix/h6_results.json`.

@@ -1,0 +1,170 @@
+{
+ "synthetic": true,
+ "studies_per_cell": 1000,
+ "seed": 20283,
+ "design": {
+  "N": 6000,
+  "R": 2
+ },
+ "source": "review-23-independent.md §2 and appendix (independent reviewer's checks), saved as a versioned artifact",
+ "S1_variance_inflated_correctly": {
+  "A theta=0.05": {
+   "both_increase": 0.753,
+   "both_no_inc_gt_delta": 0.0,
+   "reg_increase": 0.836,
+   "reg_no_inc_gt_delta": 0.0
+  },
+  "A theta=0.07": {
+   "both_increase": 0.998,
+   "both_no_inc_gt_delta": 0.0,
+   "reg_increase": 0.998,
+   "reg_no_inc_gt_delta": 0.0
+  }
+ },
+ "S2_variance_grows_with_effect": {
+  "A w=0.0 theta=0.05": {
+   "both_increase": 1.0,
+   "both_no_inc_gt_delta": 0.0,
+   "reg_increase": 1.0,
+   "reg_no_inc_gt_delta": 0.0
+  },
+  "A w=0.0 theta=0.07": {
+   "both_increase": 1.0,
+   "both_no_inc_gt_delta": 0.0,
+   "reg_increase": 1.0,
+   "reg_no_inc_gt_delta": 0.0
+  },
+  "A w=0.36 theta=0.05": {
+   "both_increase": 0.98,
+   "both_no_inc_gt_delta": 0.0,
+   "reg_increase": 0.983,
+   "reg_no_inc_gt_delta": 0.0
+  },
+  "A w=0.36 theta=0.07": {
+   "both_increase": 1.0,
+   "both_no_inc_gt_delta": 0.0,
+   "reg_increase": 1.0,
+   "reg_no_inc_gt_delta": 0.0
+  },
+  "B w=0.0 theta=0.0": {
+   "both_increase": 0.0,
+   "both_no_inc_gt_delta": 1.0,
+   "reg_increase": 0.0,
+   "reg_no_inc_gt_delta": 1.0
+  },
+  "B w=0.0 theta=0.02": {
+   "both_increase": 1.0,
+   "both_no_inc_gt_delta": 1.0,
+   "reg_increase": 1.0,
+   "reg_no_inc_gt_delta": 1.0
+  },
+  "B w=0.0 theta=0.03": {
+   "both_increase": 1.0,
+   "both_no_inc_gt_delta": 0.97,
+   "reg_increase": 1.0,
+   "reg_no_inc_gt_delta": 0.973
+  },
+  "B w=0.36 theta=0.0": {
+   "both_increase": 0.0,
+   "both_no_inc_gt_delta": 1.0,
+   "reg_increase": 0.0,
+   "reg_no_inc_gt_delta": 1.0
+  },
+  "B w=0.36 theta=0.02": {
+   "both_increase": 0.33,
+   "both_no_inc_gt_delta": 0.959,
+   "reg_increase": 0.372,
+   "reg_no_inc_gt_delta": 0.959
+  },
+  "B w=0.36 theta=0.03": {
+   "both_increase": 0.927,
+   "both_no_inc_gt_delta": 0.288,
+   "reg_increase": 0.927,
+   "reg_no_inc_gt_delta": 0.354
+  }
+ },
+ "S3_unequal_effects": {
+  "A registry=0.05 clinical=0.025": {
+   "both_increase": 0.152,
+   "both_no_inc_gt_delta": 0.0,
+   "reg_increase": 0.974,
+   "reg_no_inc_gt_delta": 0.0
+  },
+  "A registry=0.05 clinical=0.035": {
+   "both_increase": 0.596,
+   "both_no_inc_gt_delta": 0.0,
+   "reg_increase": 0.961,
+   "reg_no_inc_gt_delta": 0.0
+  },
+  "A registry=0.07 clinical=0.035": {
+   "both_increase": 0.618,
+   "both_no_inc_gt_delta": 0.0,
+   "reg_increase": 1.0,
+   "reg_no_inc_gt_delta": 0.0
+  },
+  "B registry=0.03 clinical=0.015": {
+   "both_increase": 0.335,
+   "both_no_inc_gt_delta": 0.674,
+   "reg_increase": 0.98,
+   "reg_no_inc_gt_delta": 0.674
+  }
+ },
+ "S4_O1_subset": {
+  "theta=0.03": {
+   "both_increase": 0.0,
+   "both_no_inc_gt_delta": 0.0,
+   "reg_increase": 0.01,
+   "reg_no_inc_gt_delta": 0.001
+  },
+  "theta=0.05": {
+   "both_increase": 0.243,
+   "both_no_inc_gt_delta": 0.0,
+   "reg_increase": 0.337,
+   "reg_no_inc_gt_delta": 0.0
+  },
+  "theta=0.07": {
+   "both_increase": 0.904,
+   "both_no_inc_gt_delta": 0.0,
+   "reg_increase": 0.914,
+   "reg_no_inc_gt_delta": 0.0
+  }
+ },
+ "R_comparison_1pct_unresolved": {
+  "N=6000 R=2 A theta=0.05": {
+   "both_increase": 0.494,
+   "both_no_inc_gt_delta": 0.0,
+   "reg_increase": 0.649,
+   "reg_no_inc_gt_delta": 0.0
+  },
+  "N=6000 R=2 B theta=0.02": {
+   "both_increase": 0.0,
+   "both_no_inc_gt_delta": 0.477,
+   "reg_increase": 0.013,
+   "reg_no_inc_gt_delta": 0.623
+  },
+  "N=6000 R=4 A theta=0.05": {
+   "both_increase": 0.485,
+   "both_no_inc_gt_delta": 0.0,
+   "reg_increase": 0.636,
+   "reg_no_inc_gt_delta": 0.0
+  },
+  "N=6000 R=4 B theta=0.02": {
+   "both_increase": 0.0,
+   "both_no_inc_gt_delta": 0.523,
+   "reg_increase": 0.012,
+   "reg_no_inc_gt_delta": 0.649
+  },
+  "N=3000 R=4 A theta=0.05": {
+   "both_increase": 0.002,
+   "both_no_inc_gt_delta": 0.0,
+   "reg_increase": 0.046,
+   "reg_no_inc_gt_delta": 0.0
+  },
+  "N=3000 R=4 B theta=0.02": {
+   "both_increase": 0.0,
+   "both_no_inc_gt_delta": 0.005,
+   "reg_increase": 0.0,
+   "reg_no_inc_gt_delta": 0.048
+  }
+ }
+}
